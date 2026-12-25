@@ -1,0 +1,630 @@
+<svg width="450" height="175" viewBox="0 0 450 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!--
+    Copyright (c) 2026 Chamath Sandaru. All rights reserved.
+    Mobile variant (450x175) of stickman_bass.svg: Samsung 5.2 Dual-Sub 6/8 Bass Punch
+    Repository: https://github.com/ChamathSadaru/ChamathSadaru
+  -->
+  <defs>
+
+    <style>
+      .sam-shine { animation: sam-shine 5.2s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; }
+      @keyframes sam-shine {
+        0%, 58% { transform: translateX(-240px); opacity: 0; }
+        68% { opacity: 0.95; }
+        92% { opacity: 0.85; }
+        100% { transform: translateX(980px); opacity: 0; }
+      }
+      .sub-shine { animation: sub-shine 5.0s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; }
+      @keyframes sub-shine {
+        0%, 55% { transform: translateX(-180px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(200px); opacity: 0; }
+      }
+      .twr-shine { animation: twr-shine 4.8s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; }
+      @keyframes twr-shine {
+        0%, 55% { transform: translateX(-160px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(180px); opacity: 0; }
+      }
+      .cen-shine { animation: cen-shine 4.7s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; }
+      @keyframes cen-shine {
+        0%, 55% { transform: translateX(-220px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(240px); opacity: 0; }
+      }
+      .sur-shine { animation: sur-shine 4.6s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; }
+      @keyframes sur-shine {
+        0%, 55% { transform: translateX(-140px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(160px); opacity: 0; }
+      }
+    </style>
+
+    <!-- HUD & Scene Filters/Gradients -->
+    <filter id="glowSm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feComposite in="SourceGraphic" in2="b" operator="over"/>
+    </filter>
+    <filter id="glowMd" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feComposite in="SourceGraphic" in2="b" operator="over"/>
+    </filter>
+    <mask id="cardMask">
+      <rect width="450" height="175" rx="16" fill="white"/>
+    </mask>
+    <pattern id="hudGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0L0 0 0 22" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="floorLaser" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="deskTopGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#272C36"/>
+      <stop offset="100%" stop-color="#12151C"/>
+    </linearGradient>
+    <linearGradient id="deskHolo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Samsung Receiver Defs -->
+    <linearGradient id="sam-gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#353a46"/><stop offset="14%" stop-color="#14171d"/>
+      <stop offset="46%" stop-color="#06070a"/><stop offset="52%" stop-color="#2c313d"/>
+      <stop offset="58%" stop-color="#090a0e"/><stop offset="92%" stop-color="#161920"/>
+      <stop offset="100%" stop-color="#282c36"/>
+    </linearGradient>
+    <linearGradient id="sam-slot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c6372"/><stop offset="25%" stop-color="#a5adbd"/>
+      <stop offset="55%" stop-color="#707787"/><stop offset="85%" stop-color="#b4bccb"/>
+      <stop offset="100%" stop-color="#555c69"/>
+    </linearGradient>
+    <linearGradient id="sam-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sam-matte" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#23262e"/><stop offset="35%" stop-color="#16181e"/>
+      <stop offset="100%" stop-color="#0d0e12"/>
+    </linearGradient>
+    <linearGradient id="sam-curved" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#08090c"/><stop offset="24%" stop-color="#404857"/>
+      <stop offset="38%" stop-color="#161a21"/><stop offset="84%" stop-color="#08090c"/>
+      <stop offset="100%" stop-color="#22262e"/>
+    </linearGradient>
+    <linearGradient id="sam-vfd-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sam-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="sam-vfd-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="sam-face-clip"><rect x="20" y="15" width="880" height="99" rx="5.5"/></clipPath>
+
+    <!-- Subwoofer Defs -->
+    <pattern id="sub-mesh" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#464857"/><circle cx="2" cy="2" r="0.55" fill="#14151c"/>
+    </pattern>
+    <filter id="sub-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="sub-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/><stop offset="25%" stop-color="#6e7387"/>
+      <stop offset="72%" stop-color="#353846"/><stop offset="100%" stop-color="#1e2028"/>
+    </linearGradient>
+    <linearGradient id="sub-cabinet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c2f3b"/><stop offset="14%" stop-color="#101117"/>
+      <stop offset="50%" stop-color="#050508"/><stop offset="86%" stop-color="#0d0e13"/>
+      <stop offset="100%" stop-color="#222530"/>
+    </linearGradient>
+    <linearGradient id="sub-bezel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7b8194"/><stop offset="45%" stop-color="#2a2d36"/>
+      <stop offset="100%" stop-color="#121318"/>
+    </linearGradient>
+    <radialGradient id="sub-mesh-shade" cx="42%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.06)"/>
+      <stop offset="75%" stop-color="rgba(0,0,0,0.45)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.88)"/>
+    </radialGradient>
+    <radialGradient id="sub-inner-cone" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#2b2e3b"/><stop offset="55%" stop-color="#0f1016"/>
+      <stop offset="100%" stop-color="#030305"/>
+    </radialGradient>
+    <radialGradient id="sub-funnel" cx="48%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#010102"/><stop offset="38%" stop-color="#07070a"/>
+      <stop offset="62%" stop-color="#171822"/><stop offset="78%" stop-color="#303342"/>
+      <stop offset="90%" stop-color="#4e5266"/><stop offset="96%" stop-color="#171820"/>
+      <stop offset="100%" stop-color="#07070a"/>
+    </radialGradient>
+    <linearGradient id="sub-cab-hi" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="5%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="95%" stop-color="#ffffff" stop-opacity="0.03"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="sub-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="38%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sub-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="45%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.32"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="sub-body-clip"><rect x="20" y="10" width="120" height="240" rx="8"/></clipPath>
+
+    <!-- Tower Speaker Defs -->
+    <pattern id="twr-mesh" width="3.5" height="3.5" patternUnits="userSpaceOnUse">
+      <circle cx="1.75" cy="1.75" r="0.95" fill="#464857"/><circle cx="1.75" cy="1.75" r="0.45" fill="#13141a"/>
+    </pattern>
+    <filter id="twr-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="twr-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.50"/><stop offset="25%" stop-color="#767c91"/>
+      <stop offset="70%" stop-color="#383b4a"/><stop offset="100%" stop-color="#20222b"/>
+    </linearGradient>
+    <linearGradient id="twr-lacquer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a2d3a"/><stop offset="16%" stop-color="#0f1016"/>
+      <stop offset="35%" stop-color="#1b1e29"/><stop offset="52%" stop-color="#060609"/>
+      <stop offset="86%" stop-color="#0c0d12"/><stop offset="100%" stop-color="#222530"/>
+    </linearGradient>
+    <linearGradient id="twr-chrome-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4b5060"/><stop offset="30%" stop-color="#d4d8e4"/>
+      <stop offset="50%" stop-color="#ffffff"/><stop offset="75%" stop-color="#8b92a6"/>
+      <stop offset="100%" stop-color="#3b3f4d"/>
+    </linearGradient>
+    <linearGradient id="twr-base-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#262936"/><stop offset="45%" stop-color="#101219"/>
+      <stop offset="100%" stop-color="#1c1f29"/>
+    </linearGradient>
+    <linearGradient id="twr-glass-spec" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.52)"/><stop offset="20%" stop-color="rgba(255,255,255,0.68)"/>
+      <stop offset="42%" stop-color="rgba(255,255,255,0.12)"/><stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+    <radialGradient id="twr-mesh-depth" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.05)"/><stop offset="70%" stop-color="rgba(0,0,0,0.42)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.85)"/>
+    </radialGradient>
+    <radialGradient id="twr-cone-outer" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#252834"/><stop offset="70%" stop-color="#111218"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <radialGradient id="twr-amber-orb" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fef08a"/><stop offset="42%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+    <linearGradient id="twr-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/><stop offset="32%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="twr-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="45%" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.34"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="twr-body-clip"><rect x="30" y="15" width="60" height="230" rx="5.5"/></clipPath>
+
+    <!-- Center Speaker Defs -->
+    <pattern id="cen-mesh" width="3.8" height="3.8" patternUnits="userSpaceOnUse">
+      <circle cx="1.9" cy="1.9" r="0.95" fill="#464857"/><circle cx="1.9" cy="1.9" r="0.45" fill="#13141a"/>
+    </pattern>
+    <filter id="cen-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="cen-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/><stop offset="28%" stop-color="#6e7387"/>
+      <stop offset="72%" stop-color="#353846"/><stop offset="100%" stop-color="#1e2028"/>
+    </linearGradient>
+    <linearGradient id="cen-lacquer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c2f3c"/><stop offset="30%" stop-color="#111218"/>
+      <stop offset="70%" stop-color="#060609"/><stop offset="100%" stop-color="#1f212b"/>
+    </linearGradient>
+    <radialGradient id="cen-mesh-depth" cx="45%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.06)"/><stop offset="70%" stop-color="rgba(0,0,0,0.40)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.85)"/>
+    </radialGradient>
+    <radialGradient id="cen-side-cone" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#2b2e3b"/><stop offset="55%" stop-color="#0f1016"/>
+      <stop offset="100%" stop-color="#040406"/>
+    </radialGradient>
+    <radialGradient id="cen-waveguide" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#252834"/><stop offset="70%" stop-color="#111218"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <radialGradient id="cen-amber-orb" cx="36%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fef08a"/><stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+    <linearGradient id="cen-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="40%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cen-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="45%" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.34"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cen-body-clip"><rect x="10" y="15" width="180" height="70" rx="8"/></clipPath>
+
+    <!-- Surround Speaker Defs -->
+    <pattern id="sur-mesh" width="3.5" height="3.5" patternUnits="userSpaceOnUse">
+      <circle cx="1.75" cy="1.75" r="0.95" fill="#464857"/><circle cx="1.75" cy="1.75" r="0.45" fill="#13141a"/>
+    </pattern>
+    <filter id="sur-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="sur-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/><stop offset="28%" stop-color="#6b7082"/>
+      <stop offset="72%" stop-color="#353845"/><stop offset="100%" stop-color="#22242e"/>
+    </linearGradient>
+    <linearGradient id="sur-lacquer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2d3a"/><stop offset="22%" stop-color="#111218"/>
+      <stop offset="65%" stop-color="#060609"/><stop offset="100%" stop-color="#1b1d26"/>
+    </linearGradient>
+    <linearGradient id="sur-top-cap" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#3c4052"/><stop offset="45%" stop-color="#1d1f28"/>
+      <stop offset="100%" stop-color="#0e0f14"/>
+    </linearGradient>
+    <linearGradient id="sur-side-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b2e3b"/><stop offset="100%" stop-color="#0c0d12"/>
+    </linearGradient>
+    <linearGradient id="sur-side-r" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#232530"/><stop offset="100%" stop-color="#090a0e"/>
+    </linearGradient>
+    <radialGradient id="sur-mesh-depth" cx="42%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.05)"/><stop offset="65%" stop-color="rgba(0,0,0,0.38)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.85)"/>
+    </radialGradient>
+    <radialGradient id="sur-cushion" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#242733"/><stop offset="65%" stop-color="#101117"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <radialGradient id="sur-dome" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2e3140"/><stop offset="55%" stop-color="#111218"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <linearGradient id="sur-amber-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/><stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="sur-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/><stop offset="35%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sur-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="45%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.34"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="sur-body-clip">
+      <path d="M 32,18 L 68,18 L 88,34 L 88,112 L 80,118 L 20,118 L 12,112 L 12,34 Z"/>
+    </clipPath>
+
+    <!-- Reusable Subwoofer Symbol (Used on BOTH Left & Right!) -->
+    <g id="subwoofer-unit">
+      <rect x="20" y="10" width="120" height="240" rx="8" fill="url(#sub-cabinet)" stroke="url(#sub-rim)" stroke-width="2"/>
+      <rect x="21.5" y="11.5" width="117" height="237" rx="7" fill="none" stroke="url(#sub-cab-hi)" stroke-width="1.4"/>
+      <g transform="translate(80, 72)">
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1;1.26;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1;1" keyTimes="0;0.425;0.4300;0.4440;0.4530;0.4620;0.4750;0.4830;0.4900;0.5040;0.5130;0.5220;0.5350;0.5430;0.5500;0.5640;0.5730;0.5820;0.5950;0.6030;0.6100;0.6240;0.6330;0.6420;0.6550;0.6630;0.6700;0.6840;0.6930;0.7020;0.7150;0.7230;0.7300;0.7440;0.7530;0.7620;0.7750;0.7830;0.7900;0.8040;0.8130;0.8220;0.8350;0.8430;0.8500;0.8640;0.8730;0.8820;0.8950;0.9030;0.920;1" dur="15s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="52.5" fill="url(#sub-bezel)" stroke="rgba(255,255,255,0.22)" stroke-width="1.4"/>
+          <circle cx="0" cy="0" r="50.5" fill="#060609"/>
+          <circle cx="0" cy="0" r="38" fill="url(#sub-inner-cone)" opacity="0.65"/>
+          <circle cx="0" cy="0" r="16" fill="#151720" stroke="rgba(245,158,11,0.4)" stroke-width="1.2"/>
+          <circle cx="0" cy="0" r="50" fill="url(#sub-mesh)"/>
+          <circle cx="0" cy="0" r="50" fill="url(#sub-mesh-shade)"/>
+          <circle cx="0" cy="0" r="51" fill="none" stroke="#f59e0b" stroke-width="2.8" filter="url(#sub-audio-glow)" opacity="0.3">
+            <animate attributeName="opacity" values="0.25;0.25;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;0.25;0.25" keyTimes="0;0.425;0.4300;0.4440;0.4530;0.4620;0.4750;0.4830;0.4900;0.5040;0.5130;0.5220;0.5350;0.5430;0.5500;0.5640;0.5730;0.5820;0.5950;0.6030;0.6100;0.6240;0.6330;0.6420;0.6550;0.6630;0.6700;0.6840;0.6930;0.7020;0.7150;0.7230;0.7300;0.7440;0.7530;0.7620;0.7750;0.7830;0.7900;0.8040;0.8130;0.8220;0.8350;0.8430;0.8500;0.8640;0.8730;0.8820;0.8950;0.9030;0.920;1" dur="15s" repeatCount="indefinite"/>
+          </circle>
+        </g>
+      </g>
+      <circle cx="80" cy="192" r="42" fill="url(#sub-funnel)" stroke="url(#sub-rim)" stroke-width="1.8"/>
+      <circle cx="80" cy="192" r="20" fill="#020204" stroke="rgba(255,255,255,0.20)" stroke-width="1"/>
+      <g opacity="0.15">
+        <animate attributeName="opacity" values="0.15;0.15;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;0.15;0.15" keyTimes="0;0.425;0.4300;0.4440;0.4530;0.4620;0.4750;0.4830;0.4900;0.5040;0.5130;0.5220;0.5350;0.5430;0.5500;0.5640;0.5730;0.5820;0.5950;0.6030;0.6100;0.6240;0.6330;0.6420;0.6550;0.6630;0.6700;0.6840;0.6930;0.7020;0.7150;0.7230;0.7300;0.7440;0.7530;0.7620;0.7750;0.7830;0.7900;0.8040;0.8130;0.8220;0.8350;0.8430;0.8500;0.8640;0.8730;0.8820;0.8950;0.9030;0.920;1" dur="15s" repeatCount="indefinite"/>
+        <path d="M 62,204 Q 80,215 98,204" fill="none" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M 52,212 Q 80,227 108,212" fill="none" stroke="#f59e0b" stroke-width="2.8" stroke-linecap="round" opacity="0.75"/>
+      </g>
+      <g clip-path="url(#sub-body-clip)" pointer-events="none">
+        <polygon points="20,10 92,10 54,250 20,250" fill="url(#sub-gloss-static)"/>
+        <g class="sub-shine"><polygon points="10,0 56,0 -4,260 -50,260" fill="url(#sub-sweep-grad)"/></g>
+      </g>
+    </g>
+
+    <!-- Reusable Tower Speaker Symbol -->
+    <g id="tower-unit">
+      <path d="M 10,265 L 15,270 L 105,270 L 110,265 L 110,271 L 105,276 L 15,276 L 10,271 Z"
+        fill="#07080b" stroke="url(#twr-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 25,235 L 95,235 L 110,265 L 105,270 L 15,270 L 10,265 Z"
+        fill="url(#twr-base-glass)" stroke="url(#twr-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 11,265 L 16,270 L 104,270 L 109,265" fill="none" stroke="rgba(255,255,255,0.48)" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M 32,235 L 58,235 L 95,270 L 70,270 Z" fill="url(#twr-glass-spec)" opacity="0.72"/>
+      <rect x="30" y="15" width="60" height="230" rx="5.5" fill="url(#twr-lacquer)" stroke="url(#twr-rim)" stroke-width="1.9"/>
+      <rect x="33" y="18" width="54" height="105" rx="3.5" fill="url(#twr-mesh)" stroke="rgba(255,255,255,0.14)" stroke-width="1.1"/>
+      <rect x="33" y="18" width="54" height="105" rx="3.5" fill="url(#twr-mesh-depth)"/>
+      <circle cx="60" cy="45" r="16.2" fill="url(#twr-cone-outer)" stroke="url(#twr-amber-orb)" stroke-width="1.2"/>
+      <circle cx="60" cy="45" r="7.5" fill="url(#twr-amber-orb)" filter="url(#twr-audio-glow)"/>
+      <circle cx="60" cy="85" r="16.2" fill="url(#twr-cone-outer)" stroke="url(#twr-amber-orb)" stroke-width="1.2"/>
+      <circle cx="60" cy="85" r="7.5" fill="url(#twr-amber-orb)" filter="url(#twr-audio-glow)"/>
+      <ellipse cx="57.4" cy="42.4" rx="2.4" ry="1.2" transform="rotate(-32 57.4 42.4)" fill="#ffffff" opacity="0.82"/>
+      <ellipse cx="57.4" cy="82.4" rx="2.4" ry="1.2" transform="rotate(-32 57.4 82.4)" fill="#ffffff" opacity="0.82"/>
+      <rect x="30.5" y="121.6" width="59" height="3.2" rx="1" fill="url(#twr-chrome-bar)"/>
+      <rect x="51" y="137" width="18" height="3.5" rx="1.75" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.22)" stroke-width="0.5"/>
+      <g clip-path="url(#twr-body-clip)" pointer-events="none">
+        <polygon points="30,15 62,15 44,245 30,245" fill="url(#twr-gloss-static)"/>
+        <g class="twr-shine"><polygon points="20,10 52,10 12,250 -20,250" fill="url(#twr-sweep-grad)"/></g>
+      </g>
+    </g>
+
+    <!-- Reusable Surround Speaker Symbol -->
+    <g id="surround-unit">
+      <path d="M 12,109 L 20,115 L 80,115 L 88,109 L 88,112 L 80,118 L 20,118 L 12,112 Z"
+        fill="#07070a" stroke="url(#sur-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 20,40 L 12,34 L 12,109 L 20,115 Z" fill="url(#sur-side-l)" stroke="url(#sur-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 80,40 L 88,34 L 88,109 L 80,115 Z" fill="url(#sur-side-r)" stroke="url(#sur-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <rect x="20" y="40" width="60" height="75" rx="2.5" fill="url(#sur-lacquer)" stroke="url(#sur-rim)" stroke-width="1.8"/>
+      <rect x="22" y="42" width="56" height="71" rx="2" fill="url(#sur-mesh)" stroke="rgba(255,255,255,0.14)" stroke-width="1.1"/>
+      <rect x="22" y="42" width="56" height="71" rx="2" fill="url(#sur-mesh-depth)"/>
+      <circle cx="50" cy="65" r="20.5" fill="url(#sur-cushion)" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+      <circle cx="50" cy="65" r="12" fill="none" stroke="url(#sur-amber-ring)" stroke-width="2.2" filter="url(#sur-audio-glow)"/>
+      <circle cx="50" cy="65" r="9.2" fill="url(#sur-dome)" stroke="rgba(255,255,255,0.15)" stroke-width="0.7"/>
+      <ellipse cx="46.6" cy="61.5" rx="3.4" ry="1.8" transform="rotate(-30 46.6 61.5)" fill="#ffffff" opacity="0.72"/>
+      <rect x="30" y="93" width="40" height="12" rx="5" fill="#050508" stroke="rgba(255,255,255,0.24)" stroke-width="1"/>
+      <rect x="32.5" y="95.2" width="35" height="7.6" rx="3.5" fill="#000000"/>
+      <path d="M 20,40 L 80,40 L 88,34 L 68,18 L 32,18 L 12,34 Z" fill="url(#sur-top-cap)" stroke="url(#sur-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <g clip-path="url(#sur-body-clip)" pointer-events="none">
+        <polygon points="10,20 44,18 28,118 10,118" fill="url(#sur-gloss-static)"/>
+        <g class="sur-shine"><polygon points="10,10 34,10 10,124 -14,124" fill="url(#sur-sweep-grad)"/></g>
+      </g>
+    </g>
+  
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="450" height="175" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect width="450" height="175" rx="16" fill="url(#hudGrid)" mask="url(#cardMask)"/>
+
+  <!-- Watermark -->
+  <text x="225" y="92" fill="none" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"
+    font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="900"
+    text-anchor="middle" dominant-baseline="central" letter-spacing="0.16em">SAMSUNG 5.2</text>
+
+  <!-- Floor Line (y=148) + Laser -->
+  <line x1="20" y1="148" x2="430" y2="148" stroke="#30363D" stroke-width="1.3"/>
+  <g mask="url(#cardMask)">
+    <rect y="147" width="95" height="2" fill="url(#floorLaser)">
+      <animate attributeName="x" from="-95" to="455" dur="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Top-left Status Pill -->
+  <g transform="translate(14, 12)">
+    <rect width="150" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="10" cy="9" r="2.8" fill="#F59E0B">
+      <animate attributeName="fill" values="#2EA043;#2EA043;#F59E0B;#F85149;#F59E0B" keyTimes="0;0.24;0.30;0.43;1" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="1.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="19" y="12.5" fill="#8B949E" font-family="'Fira Code', monospace" font-size="7.4" font-weight="600">5.2_DUAL_SUB // LIVE</text>
+  </g>
+
+  <!-- Top-right Mode Pill -->
+  <g transform="translate(320, 12)">
+    <rect width="116" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1">
+      <animate attributeName="stroke" values="#30363D;#30363D;#F59E0B;#F85149;#F85149;#F59E0B;#30363D" keyTimes="0;0.24;0.28;0.43;0.60;0.66;1" dur="15s" repeatCount="indefinite"/>
+    </rect>
+    <text x="58" y="12.5" fill="#58A6FF" font-family="'Fira Code', monospace" font-size="7.2" font-weight="600" text-anchor="middle">
+      AUX 1 // STANDBY
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.23;0.25;1" dur="15s" repeatCount="indefinite"/>
+    </text>
+    <text x="58" y="12.5" fill="#F59E0B" font-family="'Fira Code', monospace" font-size="7.2" font-weight="700" text-anchor="middle" opacity="0">
+      CHECKING SUB...
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.23;0.26;0.42;0.44;1" dur="15s" repeatCount="indefinite"/>
+    </text>
+    <text x="58" y="12.5" fill="#FF7B72" font-family="'Fira Code', monospace" font-size="7.2" font-weight="800" text-anchor="middle" opacity="0">
+      6/8 BASS DROP!! 💥
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.42;0.44;0.64;0.66;1" dur="15s" repeatCount="indefinite"/>
+    </text>
+    <text x="58" y="12.5" fill="#F59E0B" font-family="'Fira Code', monospace" font-size="7.2" font-weight="700" text-anchor="middle" opacity="0">
+      KO'D BY SUB 😵
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.64;0.66;0.91;0.95;1" dur="15s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- SAMSUNG 5.2 DUAL-SUBWOOFER RIG (Compact Right: x=190..432, floor y=148) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.91;0.96;1" dur="15s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 0;3 0;-2 0;4 -1;-2 0;2 0;0 0;2 0;0 0;2 0;0 0"
+        keyTimes="0;0.425;0.44;0.46;0.48;0.51;0.54;0.57;0.66;0.71;0.79;1"
+        dur="15s" repeatCount="indefinite"/>
+
+      <ellipse cx="312" cy="149" rx="122" ry="3.2" fill="#F59E0B" fill-opacity="0.14"/>
+
+      <!-- Sleek Media Desk (x=254..370, tabletop y=118) -->
+      <rect x="258" y="123" width="108" height="25" fill="url(#deskHolo)"/>
+      <rect x="258" y="122" width="4.5" height="26" rx="1" fill="#21262D" stroke="#30363D" stroke-width="0.7"/>
+      <rect x="361" y="122" width="4.5" height="26" rx="1" fill="#21262D" stroke="#30363D" stroke-width="0.7"/>
+      <rect x="254" y="118" width="116" height="4.5" rx="2" fill="url(#deskTopGrad)" stroke="#484F58" stroke-width="1"/>
+
+      <!-- 1. Left Subwoofer (6/8 Shake!) -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;-4.5 -2.2;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;0 0;0 0" keyTimes="0;0.425;0.4300;0.4440;0.4530;0.4620;0.4750;0.4830;0.4900;0.5040;0.5130;0.5220;0.5350;0.5430;0.5500;0.5640;0.5730;0.5820;0.5950;0.6030;0.6100;0.6240;0.6330;0.6420;0.6550;0.6630;0.6700;0.6840;0.6930;0.7020;0.7150;0.7230;0.7300;0.7440;0.7530;0.7620;0.7750;0.7830;0.7900;0.8040;0.8130;0.8220;0.8350;0.8430;0.8500;0.8640;0.8730;0.8820;0.8950;0.9030;0.920;1" dur="15s" repeatCount="indefinite"/>
+        <svg x="190" y="76" width="36" height="73" viewBox="0 0 160 260"><use href="#subwoofer-unit"/></svg>
+      </g>
+      <!-- 2. Left Tower (Tall!) -->
+      <svg x="226" y="48" width="28" height="101" viewBox="0 0 120 280" preserveAspectRatio="none"><use href="#tower-unit"/></svg>
+      <!-- 3. Left Surround -->
+      <svg x="255" y="96" width="17" height="23" viewBox="0 0 100 130"><use href="#surround-unit"/></svg>
+      <!-- 4. Right Surround -->
+      <svg x="352" y="96" width="17" height="23" viewBox="0 0 100 130"><use href="#surround-unit"/></svg>
+      <!-- 5. Samsung Receiver on Desk -->
+      <svg x="272" y="102" width="80" height="16" viewBox="0 0 920 135">
+        <rect x="20" y="15" width="880" height="99" rx="5.5" fill="#0c0d10" stroke="#4b5260" stroke-width="1.3"/>
+        <path d="M 21 19 Q 21 16 24 16 L 896 16 Q 899 16 899 19 L 899 79 L 21 79 Z" fill="url(#sam-gloss)"/>
+        <rect x="382" y="44" width="136" height="29" rx="3.5" fill="#050709" stroke="#313642" stroke-width="1"/>
+        <g filter="url(#sam-vfd-glow)">
+          <text x="450" y="63.5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-weight="700" font-size="14.5" fill="#46e8c8">AUX 1
+            <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.24;0.26;1" dur="15s" repeatCount="indefinite"/>
+          </text>
+          <text x="450" y="63.5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-weight="800" font-size="14.5" fill="#f59e0b" opacity="0">VOL 99
+            <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.24;0.26;0.91;0.95;1" dur="15s" repeatCount="indefinite"/>
+          </text>
+        </g>
+        <path d="M 21 79 L 899 79 L 896 111 Q 895 113 891 113 L 29 113 Q 25 113 24 111 Z" fill="url(#sam-matte)"/>
+      </svg>
+      <!-- 6. Center Speaker on Receiver -->
+      <svg x="292" y="84" width="40" height="20" viewBox="0 0 200 100">
+        <rect x="10" y="15" width="180" height="70" rx="8" fill="url(#cen-lacquer)" stroke="url(#cen-rim)" stroke-width="2"/>
+        <rect x="13" y="18" width="174" height="64" rx="5.5" fill="url(#cen-mesh)"/>
+        <circle cx="45" cy="50" r="15.5" fill="url(#cen-side-cone)"/>
+        <circle cx="155" cy="50" r="15.5" fill="url(#cen-side-cone)"/>
+        <circle cx="100" cy="50" r="24.5" fill="url(#cen-waveguide)"/>
+        <circle cx="100" cy="50" r="15.2" fill="url(#cen-amber-orb)" filter="url(#cen-audio-glow)"/>
+      </svg>
+      <!-- 7. Right Tower (Tall!) -->
+      <svg x="370" y="48" width="28" height="101" viewBox="0 0 120 280" preserveAspectRatio="none"><use href="#tower-unit"/></svg>
+      <!-- 8. Right Subwoofer (6/8 Shake!) -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;4.5 -2.2;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;0 0;0 0" keyTimes="0;0.425;0.4300;0.4440;0.4530;0.4620;0.4750;0.4830;0.4900;0.5040;0.5130;0.5220;0.5350;0.5430;0.5500;0.5640;0.5730;0.5820;0.5950;0.6030;0.6100;0.6240;0.6330;0.6420;0.6550;0.6630;0.6700;0.6840;0.6930;0.7020;0.7150;0.7230;0.7300;0.7440;0.7530;0.7620;0.7750;0.7830;0.7900;0.8040;0.8130;0.8220;0.8350;0.8430;0.8500;0.8640;0.8730;0.8820;0.8950;0.9030;0.920;1" dur="15s" repeatCount="indefinite"/>
+        <svg x="398" y="76" width="36" height="73" viewBox="0 0 160 260"><use href="#subwoofer-unit"/></svg>
+      </g>
+    </g>
+  </g>
+
+  <!-- BASS PUNCH SHOCKWAVE FROM LEFT SUB (x=192) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0.9;0;0" keyTimes="0;0.425;0.44;0.52;0.56;1" dur="15s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="192 108;192 108;65 108;30 108;30 108" keyTimes="0;0.425;0.52;0.56;1" dur="15s" repeatCount="indefinite"/>
+      <path d="M0 -28 Q-18 0 0 28" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" fill="none" filter="url(#glowMd)"/>
+      <path d="M10 -18 Q-2 0 10 18" stroke="#F85149" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.43;0.445;0.51;0.54;1" dur="15s" repeatCount="indefinite"/>
+    <text x="176" y="64" fill="#F59E0B" font-family="'Fira Code', monospace" font-size="13" font-weight="900" text-anchor="middle" filter="url(#glowMd)">💥 BOOM!!</text>
+  </g>
+
+  <!-- 1. WALKING STICKMAN (x=28 -> 166) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.20;0.215;1" dur="15s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="28 148;28 148;166 148;166 148;28 148" keyTimes="0;0.03;0.205;0.96;1" dur="15s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="1.5" rx="12" ry="2.2" fill="#58A6FF" fill-opacity="0.14"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0;0 -2.5;0 0" dur="0.66s" repeatCount="indefinite"/>
+        <g transform="translate(0, -35)">
+          <g><animateTransform attributeName="transform" type="rotate" values="-24;24;-24" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="18" stroke="#1F6FEB" stroke-width="2.4" stroke-linecap="round"/>
+            <line x1="0" y1="18" x2="0" y2="35" stroke="#1F6FEB" stroke-width="2.2" stroke-linecap="round"/>
+          </g>
+        </g>
+        <line x1="0" y1="-35" x2="2" y2="-59" stroke="#E6EDF3" stroke-width="2.6" stroke-linecap="round"/>
+        <g transform="translate(3, -69)">
+          <circle cx="0" cy="0" r="8.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.1" filter="url(#glowSm)"/>
+          <rect x="2.2" y="-2" width="5" height="2.2" rx="1.1" fill="#58A6FF"/>
+        </g>
+        <g transform="translate(0, -35)">
+          <g><animateTransform attributeName="transform" type="rotate" values="24;-24;24" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="18" stroke="#58A6FF" stroke-width="2.6" stroke-linecap="round"/>
+            <line x1="0" y1="18" x2="0" y2="35" stroke="#58A6FF" stroke-width="2.3" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g transform="translate(2, -58)">
+          <g><animateTransform attributeName="transform" type="rotate" values="-24;24;-24" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="14" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
+            <line x1="0" y1="14" x2="2" y2="26" stroke="#C9D1D9" stroke-width="2.1" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 2. VOLUME MAX -> BEND DOWN & PEER AT SUB (x=166) -->
+  <g transform="translate(166, 148)" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.205;0.215;0.43;0.44;1" dur="15s" repeatCount="indefinite"/>
+    <ellipse cx="0" cy="1.5" rx="13" ry="2.2" fill="#F59E0B" fill-opacity="0.15"/>
+    <path d="M-2 -34 L-6 -17 L-5 0 L2 0" stroke="#1F6FEB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M2 -34 L8 -17 L5 0 L12 0" stroke="#58A6FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g transform="translate(0, -34)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="2;2;4;45;48;45;45" keyTimes="0;0.22;0.285;0.33;0.38;0.43;1" dur="15s" repeatCount="indefinite"/>
+        <line x1="0" y1="0" x2="0" y2="-24" stroke="#E6EDF3" stroke-width="2.6" stroke-linecap="round"/>
+        <g transform="translate(1, -34)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="0;0;0;-25;-21;-25;-25" keyTimes="0;0.22;0.285;0.33;0.38;0.43;1" dur="15s" repeatCount="indefinite"/>
+            <circle cx="0" cy="0" r="8.5" fill="#0D1117" stroke="#F59E0B" stroke-width="2.1" filter="url(#glowSm)"/>
+            <rect x="2.2" y="-2" width="5" height="2.2" rx="1.1" fill="#F59E0B"/>
+          </g>
+        </g>
+        <g transform="translate(0, -22)">
+          <g><animateTransform attributeName="transform" type="rotate" values="-20;-85;-85;-18;-18" keyTimes="0;0.23;0.28;0.33;1" dur="15s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="14" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
+            <line x1="0" y1="14" x2="5" y2="25" stroke="#E6EDF3" stroke-width="2.1" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+    <text x="14" y="-60" fill="#F59E0B" font-family="'Fira Code', monospace" font-size="12" font-weight="900" opacity="0">?
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.32;0.34;0.41;0.43;1" dur="15s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- 3. LAUNCHED FLYING BACKWARD (170 -> 58) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.43;0.44;0.635;0.65;1" dur="15s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="170 112;170 112;115 68;80 100;58 135;58 135" keyTimes="0;0.435;0.51;0.58;0.64;1" dur="15s" repeatCount="indefinite"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="35;35;-140;-255;-270;-270" keyTimes="0;0.435;0.51;0.59;0.64;1" dur="15s" repeatCount="indefinite"/>
+        <line x1="0" y1="10" x2="0" y2="-13" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="0" cy="-22" r="8.5" fill="#0D1117" stroke="#FF7B72" stroke-width="2.1" filter="url(#glowSm)"/>
+        <path d="M0 -12 L-12 -21 L-18 -14" stroke="#E6EDF3" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+        <path d="M0 10 L-11 20 L-18 15" stroke="#58A6FF" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+        <path d="M0 10 L12 19 L18 25" stroke="#1F6FEB" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 4. KNOCKED OUT ON FLOOR (x=58, y=148) -->
+  <g transform="translate(58, 148)" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.635;0.65;0.91;0.95;1" dur="15s" repeatCount="indefinite"/>
+    <ellipse cx="4" cy="1.5" rx="30" ry="2.4" fill="#F59E0B" fill-opacity="0.14"/>
+    <path d="M10 -4 L28 -3 L30 -9" stroke="#1F6FEB" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+    <path d="M10 -4 L20 -14 L27 -2 L33 -2" stroke="#58A6FF" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <line x1="-12" y1="-5" x2="10" y2="-4" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="-21" cy="-9" r="8.5" fill="#0D1117" stroke="#F59E0B" stroke-width="2.1" filter="url(#glowSm)"/>
+    <path d="M-23 -11 L-19 -7 M-19 -11 L-23 -7" stroke="#FF7B72" stroke-width="1.4" stroke-linecap="round"/>
+    <g transform="translate(-21, -23)">
+      <text x="-10" y="2" fill="#F59E0B" font-size="8" font-weight="900">✦<animate attributeName="x" values="-10;10;-10" dur="1.4s" repeatCount="indefinite"/></text>
+      <text x="10" y="2" fill="#58A6FF" font-size="7" font-weight="900">★<animate attributeName="x" values="10;-10;10" dur="1.4s" repeatCount="indefinite"/></text>
+    </g>
+  </g>
+
+  <!-- THOUGHT BUBBLES -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.31;0.33;0.415;0.43;1" dur="15s" repeatCount="indefinite"/>
+    <rect x="20" y="42" width="150" height="23" rx="10" fill="#161B22" stroke="#F59E0B" stroke-width="1.2" filter="url(#glowSm)"/>
+    <text x="95" y="57" fill="#FDE68A" font-family="Inter, system-ui, sans-serif" font-size="9.2" font-weight="700" text-anchor="middle">"Wait... is it even on? 🤔"</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.68;0.71;0.89;0.92;1" dur="15s" repeatCount="indefinite"/>
+    <rect x="18" y="76" width="154" height="23" rx="10" fill="#161B22" stroke="#F59E0B" stroke-width="1.2" filter="url(#glowSm)"/>
+    <text x="95" y="91" fill="#FDE68A" font-family="Inter, system-ui, sans-serif" font-size="9.2" font-weight="800" text-anchor="middle">"Yep... definitely on 😵‍💫🎶"</text>
+  </g>
+</svg>

@@ -181,7 +181,10 @@
   <br>
   <sub>© 2026 Chamath Sandaru. All custom SVGs & graphic assets are proprietary and cannot be reused without permission.</sub>
   <br><br>
-  <img src="./stickman_trilogy.svg" alt="Developer Life Simulator — 3-Act Animation" width="850">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./stickman_trilogy_mobile.svg">
+    <img src="./stickman_trilogy.svg" alt="Developer Life Simulator — 3-Act Animation" width="850">
+  </picture>
 </div>
 
 

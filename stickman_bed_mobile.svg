@@ -1,0 +1,291 @@
+<svg width="450" height="175" viewBox="0 0 450 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!--
+    Copyright (c) 2026 Chamath Sandaru. All rights reserved.
+    Mobile variant (450x175) of stickman_bed.svg: PC Compiling -> Sleeping on Bed
+    Repository: https://github.com/ChamathSadaru/ChamathSadaru
+  -->
+  <defs>
+    <filter id="glowSm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feComposite in="SourceGraphic" in2="b" operator="over"/>
+    </filter>
+    <mask id="cardMask">
+      <rect width="450" height="175" rx="16" fill="white"/>
+    </mask>
+    <pattern id="hudGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0L0 0 0 20" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="floorLaser" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#79C0FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pcGlow" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="holoDesk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="450" height="175" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect width="450" height="175" rx="16" fill="url(#hudGrid)" mask="url(#cardMask)"/>
+
+  <!-- Watermark -->
+  <text x="225" y="92" fill="none" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"
+    font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="900"
+    text-anchor="middle" dominant-baseline="central" letter-spacing="0.16em">CHAMATHZ AFK</text>
+
+  <!-- Floor line (y=148) + laser -->
+  <line x1="20" y1="148" x2="430" y2="148" stroke="#30363D" stroke-width="1.3"/>
+  <g mask="url(#cardMask)">
+    <rect y="147" width="95" height="2" fill="url(#floorLaser)">
+      <animate attributeName="x" from="-95" to="455" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Top-left Status Pill -->
+  <g transform="translate(14, 12)">
+    <rect width="150" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="10" cy="9" r="2.8" fill="#58A6FF">
+      <animate attributeName="fill" values="#58A6FF;#58A6FF;#2EA043;#A371F7;#A371F7" keyTimes="0;0.24;0.28;0.50;1" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="19" y="12.5" fill="#8B949E" font-family="'Fira Code', monospace" font-size="7.5" font-weight="600">AFK_SIMULATOR // LIVE</text>
+  </g>
+
+  <!-- Top-right Mode Pill -->
+  <g transform="translate(324, 12)">
+    <rect width="112" height="18" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="56" y="12.5" fill="#58A6FF" font-family="'Fira Code', monospace" font-size="7.2" font-weight="600" text-anchor="middle">
+      PC: STANDBY
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.25;0.27;1" dur="15s" repeatCount="indefinite"/>
+    </text>
+    <text x="56" y="12.5" fill="#7EE787" font-family="'Fira Code', monospace" font-size="7.2" font-weight="700" text-anchor="middle" opacity="0">
+      PC: COMPILING...
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.28;0.50;0.52;1" dur="15s" repeatCount="indefinite"/>
+    </text>
+    <text x="56" y="12.5" fill="#D2A8FF" font-family="'Fira Code', monospace" font-size="7.2" font-weight="700" text-anchor="middle" opacity="0">
+      DEV: SLEEPING 😴
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.52;0.91;0.95;1" dur="15s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- COZY CYBER BED (Left: x=30..202, floor y=148) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.91;0.96;1" dur="15s" repeatCount="indefinite"/>
+    <ellipse cx="116" cy="149" rx="88" ry="2.8" fill="#1F6FEB" fill-opacity="0.14"/>
+    <rect x="36" y="138" width="5.5" height="10" rx="1.5" fill="#30363D"/>
+    <rect x="192" y="138" width="5.5" height="10" rx="1.5" fill="#30363D"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 2.5;0 0;0 0" keyTimes="0;0.48;0.505;0.535;1" dur="15s" repeatCount="indefinite"/>
+      <rect x="30" y="90" width="11" height="50" rx="3.5" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+      <line x1="33" y1="96" x2="33" y2="122" stroke="#A371F7" stroke-width="1.8" stroke-linecap="round" filter="url(#glowSm)">
+        <animate attributeName="stroke" values="#58A6FF;#A371F7;#58A6FF" dur="4s" repeatCount="indefinite"/>
+      </line>
+      <rect x="194" y="118" width="7.5" height="22" rx="2.5" fill="#161B22" stroke="#30363D" stroke-width="1.4"/>
+      <rect x="34" y="130" width="166" height="9" rx="2.5" fill="#161B22" stroke="#30363D" stroke-width="1.4"/>
+      <rect x="39" y="121" width="156" height="10" rx="3.5" fill="#1B2230" stroke="#58A6FF" stroke-width="1.1" stroke-opacity="0.55"/>
+      <path d="M43 121 Q42 108 56 107 Q71 107 73 118 Q73 122 65 122 Z" fill="#21262D" stroke="#79C0FF" stroke-width="1.1" stroke-opacity="0.65"/>
+    </g>
+  </g>
+
+  <!-- CYBER DESK + PC (Right: x=306..414, floor y=148) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.91;0.96;1" dur="15s" repeatCount="indefinite"/>
+    <rect x="312" y="110" width="96" height="38" fill="url(#holoDesk)" opacity="0.2">
+      <animate attributeName="opacity" values="0.15;0.15;0.95;0.95;0.15" keyTimes="0;0.25;0.28;0.91;1" dur="15s" repeatCount="indefinite"/>
+    </rect>
+    <line x1="316" y1="110" x2="312" y2="148" stroke="#30363D" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="404" y1="110" x2="408" y2="148" stroke="#30363D" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="314" y1="136" x2="406" y2="136" stroke="#30363D" stroke-width="1.2"/>
+    <rect x="306" y="106" width="108" height="4" rx="2" fill="#161B22" stroke="#30363D" stroke-width="1.2">
+      <animate attributeName="stroke" values="#30363D;#30363D;#58A6FF;#58A6FF;#30363D" keyTimes="0;0.25;0.28;0.91;1" dur="15s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- PC Screen Beam -->
+    <polygon points="356,102 366,75 282,64 282,106" fill="url(#pcGlow)" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.9;0.75;0.95;0.8;0" keyTimes="0;0.255;0.28;0.50;0.72;0.90;1" dur="15s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Laptop -->
+    <rect x="318" y="102.5" width="39" height="3.5" rx="1.5" fill="#C9D1D9"/>
+    <line x1="356" y1="104" x2="366" y2="76" stroke="#E6EDF3" stroke-width="3" stroke-linecap="round"/>
+    <line x1="354.5" y1="102" x2="364" y2="77.5" stroke="#30363D" stroke-width="2" stroke-linecap="round" filter="url(#glowSm)">
+      <animate attributeName="stroke" values="#30363D;#30363D;#58A6FF;#7EE787;#58A6FF;#7EE787;#30363D" keyTimes="0;0.255;0.28;0.50;0.70;0.90;1" dur="15s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="324" cy="104.2" r="1.2" fill="#484F58">
+      <animate attributeName="fill" values="#484F58;#484F58;#2EA043;#2EA043;#484F58" keyTimes="0;0.255;0.27;0.91;1" dur="15s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Coffee Mug -->
+    <rect x="382" y="94" width="11" height="12" rx="2" fill="#161B22" stroke="#D18859" stroke-width="1.2"/>
+    <path d="M393 96.5 C398 96.5 398 103 393 103" stroke="#D18859" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+
+    <!-- BUILDING HUD ABOVE PC -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.265;0.29;0.90;0.94;1" dur="15s" repeatCount="indefinite"/>
+      <rect x="314" y="46" width="102" height="22" rx="6" fill="#161B22" stroke="#58A6FF" stroke-width="1" filter="url(#glowSm)"/>
+      <text x="321" y="55.5" fill="#79C0FF" font-family="'Fira Code', monospace" font-size="6.8" font-weight="700">BUILDING PROJECT...</text>
+      <rect x="321" y="60" width="88" height="3.8" rx="2" fill="#0D1117"/>
+      <rect x="321" y="60" width="8" height="3.8" rx="2" fill="#2EA043">
+        <animate attributeName="width" values="6;6;28;54;76;84;84" keyTimes="0;0.27;0.45;0.65;0.82;0.91;1" dur="15s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- 1. WALK RIGHT TO DESK (x=28 -> 286, floor y=148) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.21;0.225;1" dur="15s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="28 148;28 148;286 148;286 148;28 148" keyTimes="0;0.03;0.215;0.96;1" dur="15s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="1.5" rx="12" ry="2.2" fill="#58A6FF" fill-opacity="0.14"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -2.5;0 0;0 -2.5;0 0" dur="0.66s" repeatCount="indefinite"/>
+        <g transform="translate(2, -58)">
+          <g><animateTransform attributeName="transform" type="rotate" values="24;-24;24" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="14" stroke="#6E7681" stroke-width="2.2" stroke-linecap="round"/>
+            <line x1="0" y1="14" x2="2" y2="26" stroke="#6E7681" stroke-width="2" stroke-linecap="round"/>
+          </g>
+        </g>
+        <g transform="translate(0, -35)">
+          <g><animateTransform attributeName="transform" type="rotate" values="-24;24;-24" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="18" stroke="#1F6FEB" stroke-width="2.4" stroke-linecap="round"/>
+            <g transform="translate(0, 18)">
+              <g><animateTransform attributeName="transform" type="rotate" values="8;38;8" dur="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="17" stroke="#1F6FEB" stroke-width="2.2" stroke-linecap="round"/>
+                <line x1="-1" y1="17" x2="7" y2="17" stroke="#388BFD" stroke-width="2.2" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <line x1="0" y1="-35" x2="2" y2="-59" stroke="#E6EDF3" stroke-width="2.6" stroke-linecap="round"/>
+        <g transform="translate(3, -69)">
+          <circle cx="0" cy="0" r="8.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.1" filter="url(#glowSm)"/>
+          <rect x="2.2" y="-2" width="5" height="2.2" rx="1.1" fill="#58A6FF"/>
+        </g>
+        <g transform="translate(0, -35)">
+          <g><animateTransform attributeName="transform" type="rotate" values="24;-24;24" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="18" stroke="#58A6FF" stroke-width="2.6" stroke-linecap="round"/>
+            <g transform="translate(0, 18)">
+              <g><animateTransform attributeName="transform" type="rotate" values="38;8;38" dur="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="17" stroke="#58A6FF" stroke-width="2.3" stroke-linecap="round"/>
+                <line x1="-1" y1="17" x2="7.5" y2="17" stroke="#79C0FF" stroke-width="2.3" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(2, -58)">
+          <g><animateTransform attributeName="transform" type="rotate" values="-24;24;-24" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="14" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
+            <line x1="0" y1="14" x2="2" y2="26" stroke="#C9D1D9" stroke-width="2.1" stroke-linecap="round"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 2. TURN ON PC POSE (x=286, y=148) -->
+  <g transform="translate(286, 148)" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.215;0.225;0.295;0.31;1" dur="15s" repeatCount="indefinite"/>
+    <ellipse cx="0" cy="1.5" rx="12" ry="2.2" fill="#58A6FF" fill-opacity="0.15"/>
+    <path d="M0 -35 L-4 -18 L-5 0 L2 0" stroke="#1F6FEB" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M0 -35 L5 -18 L4 0 L11 0" stroke="#58A6FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <line x1="0" y1="-35" x2="6" y2="-58" stroke="#E6EDF3" stroke-width="2.6" stroke-linecap="round"/>
+    <g transform="translate(9, -67)">
+      <circle cx="0" cy="0" r="8.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.1" filter="url(#glowSm)"/>
+      <rect x="2.2" y="-1.5" width="5" height="2.2" rx="1.1" fill="#7EE787"/>
+    </g>
+    <g transform="translate(6, -57)">
+      <g><animateTransform attributeName="transform" type="rotate" values="-25;-25;-58;-50;-25" keyTimes="0;0.22;0.255;0.28;1" dur="15s" repeatCount="indefinite"/>
+        <line x1="0" y1="0" x2="0" y2="16" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
+        <line x1="0" y1="16" x2="11" y2="27" stroke="#E6EDF3" stroke-width="2.1" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 3. WALK BACK LEFT TO BED (286 -> 208) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.30;0.31;0.435;0.45;1" dur="15s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="286 148;286 148;208 148;208 148" keyTimes="0;0.305;0.44;1" dur="15s" repeatCount="indefinite"/>
+      <g transform="scale(-1, 1)">
+        <ellipse cx="0" cy="1.5" rx="12" ry="2.2" fill="#58A6FF" fill-opacity="0.14"/>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -2.2;0 0;0 -2.2;0 0" dur="0.68s" repeatCount="indefinite"/>
+          <g transform="translate(0, -35)">
+            <g><animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.68s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="18" stroke="#1F6FEB" stroke-width="2.4" stroke-linecap="round"/>
+              <line x1="0" y1="18" x2="0" y2="35" stroke="#1F6FEB" stroke-width="2.2" stroke-linecap="round"/>
+            </g>
+          </g>
+          <line x1="0" y1="-35" x2="2" y2="-59" stroke="#E6EDF3" stroke-width="2.6" stroke-linecap="round"/>
+          <g transform="translate(3, -69)">
+            <circle cx="0" cy="0" r="8.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.1" filter="url(#glowSm)"/>
+            <rect x="2.2" y="-1.5" width="5" height="1.5" rx="0.7" fill="#D2A8FF"/>
+          </g>
+          <g transform="translate(0, -35)">
+            <g><animateTransform attributeName="transform" type="rotate" values="22;-22;22" dur="0.68s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="18" stroke="#58A6FF" stroke-width="2.6" stroke-linecap="round"/>
+              <line x1="0" y1="18" x2="0" y2="35" stroke="#58A6FF" stroke-width="2.3" stroke-linecap="round"/>
+            </g>
+          </g>
+          <g transform="translate(2, -58)">
+            <g><animateTransform attributeName="transform" type="rotate" values="-22;22;-22" dur="0.68s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="14" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
+              <line x1="0" y1="14" x2="2" y2="26" stroke="#C9D1D9" stroke-width="2.1" stroke-linecap="round"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- 4. SLEEPING ON BED -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.44;0.46;0.91;0.95;1" dur="15s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="48 -20;48 -20;16 -24;0 2.5;0 0;0 0" keyTimes="0;0.445;0.475;0.50;0.53;1" dur="15s" repeatCount="indefinite"/>
+      <g transform="translate(60, 111)">
+        <circle cx="0" cy="0" r="8.5" fill="#0D1117" stroke="#A371F7" stroke-width="2.1" filter="url(#glowSm)"/>
+        <path d="M-2 -1 Q1 2 4 -1" stroke="#D2A8FF" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      </g>
+      <path d="M76 117 Q70 111 66 115" stroke="#E6EDF3" stroke-width="2.1" stroke-linecap="round" fill="none"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.4;0 0" dur="2.8s" repeatCount="indefinite"/>
+        <path d="M72 116 Q110 107 156 113 Q182 116 192 121 L192 130 L70 130 Q66 122 72 116 Z"
+          fill="#161B22" stroke="#A371F7" stroke-width="1.3"/>
+      </g>
+      <path d="M184 120 L191 115" stroke="#58A6FF" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- FLOATING Zzz -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0.7;0;0" keyTimes="0;0.54;0.59;0.72;0.77;1" dur="15s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="64 98;64 98;72 78;78 58;78 58" keyTimes="0;0.54;0.66;0.77;1" dur="15s" repeatCount="indefinite"/>
+    <text fill="#D2A8FF" font-family="'Fira Code', monospace" font-size="11" font-weight="900" filter="url(#glowSm)">Zzz</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0.9;0.6;0;0" keyTimes="0;0.70;0.75;0.86;0.91;1" dur="15s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="62 98;62 98;70 76;76 54;76 54" keyTimes="0;0.70;0.81;0.91;1" dur="15s" repeatCount="indefinite"/>
+    <text fill="#79C0FF" font-family="'Fira Code', monospace" font-size="9" font-weight="800">Zzz</text>
+  </g>
+
+  <!-- THOUGHT BUBBLES -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.22;0.24;0.31;0.33;1" dur="15s" repeatCount="indefinite"/>
+    <rect x="148" y="38" width="144" height="23" rx="10" fill="#161B22" stroke="#7EE787" stroke-width="1.2" filter="url(#glowSm)"/>
+    <text x="220" y="53" fill="#7EE787" font-family="Inter, system-ui, sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">"Starting the build... 💻"</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.54;0.57;0.88;0.91;1" dur="15s" repeatCount="indefinite"/>
+    <rect x="78" y="48" width="184" height="24" rx="10" fill="#161B22" stroke="#D2A8FF" stroke-width="1.2" filter="url(#glowSm)"/>
+    <text x="170" y="63.5" fill="#D2A8FF" font-family="Inter, system-ui, sans-serif" font-size="9.3" font-weight="700" text-anchor="middle">"Build takes 20 mins anyway... 😴"</text>
+  </g>
+</svg>
