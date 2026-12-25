@@ -1,0 +1,122 @@
+<svg viewBox="0 0 200 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .shine-sweep {
+        animation: cen-shine 4.7s cubic-bezier(0.25, 0.8, 0.25, 1) infinite;
+      }
+      @keyframes cen-shine {
+        0%, 55% { transform: translateX(-220px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(240px); opacity: 0; }
+      }
+    </style>
+
+    <pattern id="cen-mesh" width="3.8" height="3.8" patternUnits="userSpaceOnUse">
+      <circle cx="1.9" cy="1.9" r="0.95" fill="#464857" />
+      <circle cx="1.9" cy="1.9" r="0.45" fill="#13141a" />
+    </pattern>
+
+    <filter id="cen-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <linearGradient id="cen-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48" />
+      <stop offset="28%" stop-color="#6e7387" />
+      <stop offset="72%" stop-color="#353846" />
+      <stop offset="100%" stop-color="#1e2028" />
+    </linearGradient>
+
+    <linearGradient id="cen-lacquer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c2f3c" />
+      <stop offset="30%" stop-color="#111218" />
+      <stop offset="70%" stop-color="#060609" />
+      <stop offset="100%" stop-color="#1f212b" />
+    </linearGradient>
+
+    <radialGradient id="cen-mesh-depth" cx="45%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.06)" />
+      <stop offset="70%" stop-color="rgba(0,0,0,0.40)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0.85)" />
+    </radialGradient>
+
+    <radialGradient id="cen-side-cone" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#2b2e3b" />
+      <stop offset="55%" stop-color="#0f1016" />
+      <stop offset="100%" stop-color="#040406" />
+    </radialGradient>
+
+    <radialGradient id="cen-waveguide" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#252834" />
+      <stop offset="70%" stop-color="#111218" />
+      <stop offset="100%" stop-color="#050507" />
+    </radialGradient>
+
+    <radialGradient id="cen-amber-orb" cx="36%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="45%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#b45309" />
+    </radialGradient>
+
+    <linearGradient id="cen-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="cen-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.26" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="cen-body-clip">
+      <rect x="10" y="15" width="180" height="70" rx="8" />
+    </clipPath>
+  </defs>
+
+  <!-- Main Piano-Black Horizontal Cabinet -->
+  <rect x="10" y="15" width="180" height="70" rx="8"
+    fill="url(#cen-lacquer)" stroke="url(#cen-rim)" stroke-width="2" />
+  <line x1="18" y1="16.5" x2="182" y2="16.5" stroke="rgba(255,255,255,0.40)" stroke-width="1" stroke-linecap="round" />
+
+  <!-- Acoustic Mesh Grille -->
+  <rect x="13" y="18" width="174" height="64" rx="5.5"
+    fill="url(#cen-mesh)" stroke="rgba(255,255,255,0.14)" stroke-width="1.2" />
+  <rect x="13" y="18" width="174" height="64" rx="5.5"
+    fill="url(#cen-mesh-depth)" />
+
+  <!-- Left Mid-Bass Driver -->
+  <circle cx="45" cy="50" r="15.5" fill="url(#cen-side-cone)" stroke="rgba(255,255,255,0.22)" stroke-width="1.1" />
+  <circle cx="45" cy="50" r="10.5" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="0.9" />
+  <circle cx="45" cy="50" r="5.5" fill="#181a24" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" />
+  <ellipse cx="42.8" cy="47.8" rx="2.1" ry="1.1" transform="rotate(-30 42.8 47.8)" fill="#ffffff" opacity="0.55" />
+
+  <!-- Right Mid-Bass Driver -->
+  <circle cx="155" cy="50" r="15.5" fill="url(#cen-side-cone)" stroke="rgba(255,255,255,0.22)" stroke-width="1.1" />
+  <circle cx="155" cy="50" r="10.5" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="0.9" />
+  <circle cx="155" cy="50" r="5.5" fill="#181a24" stroke="rgba(255,255,255,0.16)" stroke-width="0.7" />
+  <ellipse cx="152.8" cy="47.8" rx="2.1" ry="1.1" transform="rotate(-30 152.8 47.8)" fill="#ffffff" opacity="0.55" />
+
+  <!-- Center Glowing Driver + Jewel Catchlight -->
+  <g id="cone-center" style="transform-origin: 100px 50px;">
+    <circle cx="100" cy="50" r="24.5" fill="url(#cen-waveguide)" stroke="rgba(255,255,255,0.24)" stroke-width="1.3" />
+    <circle cx="100" cy="50" r="15.2" fill="url(#cen-amber-orb)" filter="url(#cen-audio-glow)" />
+    <ellipse cx="94.5" cy="44.5" rx="4.6" ry="2.2" transform="rotate(-32 94.5 44.5)" fill="#ffffff" opacity="0.80" />
+    <circle cx="104.5" cy="54.8" r="1.4" fill="#ffffff" opacity="0.35" />
+  </g>
+
+  <!-- Clipped Static Softbox Gloss & Animated Shine Sweep -->
+  <g clip-path="url(#cen-body-clip)" pointer-events="none">
+    <polygon points="10,15 104,15 72,85 10,85" fill="url(#cen-gloss-static)" />
+    <g class="shine-sweep">
+      <polygon points="0,10 38,10 -10,90 -48,90" fill="url(#cen-sweep-grad)" />
+    </g>
+  </g>
+</svg>

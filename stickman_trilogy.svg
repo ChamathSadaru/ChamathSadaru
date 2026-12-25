@@ -1,0 +1,2076 @@
+<svg width="850" height="175" viewBox="0 0 850 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!--
+    Copyright (c) 2026 Chamath Sandaru. All rights reserved.
+    Stickman Dev Trilogy (44s Continuous 3-Act Loop):
+      Act 1 (0s-14s)  : Desk Coding + NullPointer Bug + Build Passed
+      Act 2 (14s-29s) : Samsung 5.2 Dual-Subwoofer 6/8 Bass Punch
+      Act 3 (29s-44s) : PC Compiling on Desk -> Sleeping on Bed
+    Repository: https://github.com/ChamathSadaru/ChamathSadaru
+  -->
+  <defs>
+    <style>
+
+      .sam-shine { animation: sam-shine 5.2s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; }
+      @keyframes sam-shine {
+        0%, 58% { transform: translateX(-240px); opacity: 0; }
+        68% { opacity: 0.95; }
+        92% { opacity: 0.85; }
+        100% { transform: translateX(980px); opacity: 0; }
+      }
+      .sub-shine { animation: sub-shine 5.0s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; }
+      @keyframes sub-shine {
+        0%, 55% { transform: translateX(-180px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(200px); opacity: 0; }
+      }
+      .twr-shine { animation: twr-shine 4.8s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; }
+      @keyframes twr-shine {
+        0%, 55% { transform: translateX(-160px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(180px); opacity: 0; }
+      }
+      .cen-shine { animation: cen-shine 4.7s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; }
+      @keyframes cen-shine {
+        0%, 55% { transform: translateX(-220px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(240px); opacity: 0; }
+      }
+      .sur-shine { animation: sur-shine 4.6s cubic-bezier(0.25, 0.8, 0.25, 1) infinite; }
+      @keyframes sur-shine {
+        0%, 55% { transform: translateX(-140px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(160px); opacity: 0; }
+      }
+    
+    </style>
+
+    <mask id="trilogy-card-mask">
+      <rect width="850" height="175" rx="18" fill="white"/>
+    </mask>
+    <pattern id="trilogy-grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0L0 0 0 22" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="trilogy-floor-laser" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </linearGradient>
+
+
+    <filter id="a1-glowSm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feComposite in="SourceGraphic" in2="b" operator="over"/>
+    </filter>
+    <filter id="a1-glowMd" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feComposite in="SourceGraphic" in2="b" operator="over"/>
+    </filter>
+
+    <mask id="a1-cardMask">
+      <rect width="850" height="165" rx="18" fill="white"/>
+    </mask>
+
+    <pattern id="a1-hudGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0L0 0 0 22" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+
+    <linearGradient id="a1-floorLaser" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="a1-screenBeamBlue" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="a1-screenBeamRed" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#F85149" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#F85149" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="a1-screenBeamGreen" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#7EE787" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#7EE787" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="a1-holoDesk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="a1-holoScan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#79C0FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+  
+
+    
+
+    <!-- HUD & Scene Filters/Gradients -->
+    <filter id="a2-glowSm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feComposite in="SourceGraphic" in2="b" operator="over"/>
+    </filter>
+    <filter id="a2-glowMd" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feComposite in="SourceGraphic" in2="b" operator="over"/>
+    </filter>
+    <mask id="a2-cardMask">
+      <rect width="850" height="175" rx="18" fill="white"/>
+    </mask>
+    <pattern id="a2-hudGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0L0 0 0 22" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="a2-floorLaser" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="a2-deskTopGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#272C36"/>
+      <stop offset="100%" stop-color="#12151C"/>
+    </linearGradient>
+    <linearGradient id="a2-deskHolo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Samsung Receiver Defs -->
+    <linearGradient id="a2-sam-gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#353a46"/><stop offset="14%" stop-color="#14171d"/>
+      <stop offset="46%" stop-color="#06070a"/><stop offset="52%" stop-color="#2c313d"/>
+      <stop offset="58%" stop-color="#090a0e"/><stop offset="92%" stop-color="#161920"/>
+      <stop offset="100%" stop-color="#282c36"/>
+    </linearGradient>
+    <linearGradient id="a2-sam-slot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c6372"/><stop offset="25%" stop-color="#a5adbd"/>
+      <stop offset="55%" stop-color="#707787"/><stop offset="85%" stop-color="#b4bccb"/>
+      <stop offset="100%" stop-color="#555c69"/>
+    </linearGradient>
+    <linearGradient id="a2-sam-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="a2-sam-matte" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#23262e"/><stop offset="35%" stop-color="#16181e"/>
+      <stop offset="100%" stop-color="#0d0e12"/>
+    </linearGradient>
+    <linearGradient id="a2-sam-curved" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#08090c"/><stop offset="24%" stop-color="#404857"/>
+      <stop offset="38%" stop-color="#161a21"/><stop offset="84%" stop-color="#08090c"/>
+      <stop offset="100%" stop-color="#22262e"/>
+    </linearGradient>
+    <linearGradient id="a2-sam-vfd-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="a2-sam-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="a2-sam-vfd-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="a2-sam-face-clip"><rect x="20" y="15" width="880" height="99" rx="5.5"/></clipPath>
+
+    <!-- Subwoofer Defs -->
+    <pattern id="a2-sub-mesh" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#464857"/><circle cx="2" cy="2" r="0.55" fill="#14151c"/>
+    </pattern>
+    <filter id="a2-sub-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="a2-sub-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/><stop offset="25%" stop-color="#6e7387"/>
+      <stop offset="72%" stop-color="#353846"/><stop offset="100%" stop-color="#1e2028"/>
+    </linearGradient>
+    <linearGradient id="a2-sub-cabinet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c2f3b"/><stop offset="14%" stop-color="#101117"/>
+      <stop offset="50%" stop-color="#050508"/><stop offset="86%" stop-color="#0d0e13"/>
+      <stop offset="100%" stop-color="#222530"/>
+    </linearGradient>
+    <linearGradient id="a2-sub-bezel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7b8194"/><stop offset="45%" stop-color="#2a2d36"/>
+      <stop offset="100%" stop-color="#121318"/>
+    </linearGradient>
+    <radialGradient id="a2-sub-mesh-shade" cx="42%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.06)"/>
+      <stop offset="75%" stop-color="rgba(0,0,0,0.45)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.88)"/>
+    </radialGradient>
+    <radialGradient id="a2-sub-inner-cone" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#2b2e3b"/><stop offset="55%" stop-color="#0f1016"/>
+      <stop offset="100%" stop-color="#030305"/>
+    </radialGradient>
+    <radialGradient id="a2-sub-funnel" cx="48%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#010102"/><stop offset="38%" stop-color="#07070a"/>
+      <stop offset="62%" stop-color="#171822"/><stop offset="78%" stop-color="#303342"/>
+      <stop offset="90%" stop-color="#4e5266"/><stop offset="96%" stop-color="#171820"/>
+      <stop offset="100%" stop-color="#07070a"/>
+    </radialGradient>
+    <linearGradient id="a2-sub-cab-hi" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="5%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="95%" stop-color="#ffffff" stop-opacity="0.03"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="a2-sub-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="38%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="a2-sub-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="45%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.32"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="a2-sub-body-clip"><rect x="20" y="10" width="120" height="240" rx="8"/></clipPath>
+
+    <!-- Tower Speaker Defs -->
+    <pattern id="a2-twr-mesh" width="3.5" height="3.5" patternUnits="userSpaceOnUse">
+      <circle cx="1.75" cy="1.75" r="0.95" fill="#464857"/><circle cx="1.75" cy="1.75" r="0.45" fill="#13141a"/>
+    </pattern>
+    <filter id="a2-twr-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="a2-twr-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.50"/><stop offset="25%" stop-color="#767c91"/>
+      <stop offset="70%" stop-color="#383b4a"/><stop offset="100%" stop-color="#20222b"/>
+    </linearGradient>
+    <linearGradient id="a2-twr-lacquer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a2d3a"/><stop offset="16%" stop-color="#0f1016"/>
+      <stop offset="35%" stop-color="#1b1e29"/><stop offset="52%" stop-color="#060609"/>
+      <stop offset="86%" stop-color="#0c0d12"/><stop offset="100%" stop-color="#222530"/>
+    </linearGradient>
+    <linearGradient id="a2-twr-chrome-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4b5060"/><stop offset="30%" stop-color="#d4d8e4"/>
+      <stop offset="50%" stop-color="#ffffff"/><stop offset="75%" stop-color="#8b92a6"/>
+      <stop offset="100%" stop-color="#3b3f4d"/>
+    </linearGradient>
+    <linearGradient id="a2-twr-base-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#262936"/><stop offset="45%" stop-color="#101219"/>
+      <stop offset="100%" stop-color="#1c1f29"/>
+    </linearGradient>
+    <linearGradient id="a2-twr-glass-spec" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.52)"/><stop offset="20%" stop-color="rgba(255,255,255,0.68)"/>
+      <stop offset="42%" stop-color="rgba(255,255,255,0.12)"/><stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+    <radialGradient id="a2-twr-mesh-depth" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.05)"/><stop offset="70%" stop-color="rgba(0,0,0,0.42)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.85)"/>
+    </radialGradient>
+    <radialGradient id="a2-twr-cone-outer" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#252834"/><stop offset="70%" stop-color="#111218"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <radialGradient id="a2-twr-amber-orb" cx="35%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fef08a"/><stop offset="42%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+    <linearGradient id="a2-twr-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/><stop offset="32%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="a2-twr-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="45%" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.34"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="a2-twr-body-clip"><rect x="30" y="15" width="60" height="230" rx="5.5"/></clipPath>
+
+    <!-- Center Speaker Defs -->
+    <pattern id="a2-cen-mesh" width="3.8" height="3.8" patternUnits="userSpaceOnUse">
+      <circle cx="1.9" cy="1.9" r="0.95" fill="#464857"/><circle cx="1.9" cy="1.9" r="0.45" fill="#13141a"/>
+    </pattern>
+    <filter id="a2-cen-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="a2-cen-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/><stop offset="28%" stop-color="#6e7387"/>
+      <stop offset="72%" stop-color="#353846"/><stop offset="100%" stop-color="#1e2028"/>
+    </linearGradient>
+    <linearGradient id="a2-cen-lacquer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c2f3c"/><stop offset="30%" stop-color="#111218"/>
+      <stop offset="70%" stop-color="#060609"/><stop offset="100%" stop-color="#1f212b"/>
+    </linearGradient>
+    <radialGradient id="a2-cen-mesh-depth" cx="45%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.06)"/><stop offset="70%" stop-color="rgba(0,0,0,0.40)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.85)"/>
+    </radialGradient>
+    <radialGradient id="a2-cen-side-cone" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#2b2e3b"/><stop offset="55%" stop-color="#0f1016"/>
+      <stop offset="100%" stop-color="#040406"/>
+    </radialGradient>
+    <radialGradient id="a2-cen-waveguide" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#252834"/><stop offset="70%" stop-color="#111218"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <radialGradient id="a2-cen-amber-orb" cx="36%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fef08a"/><stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </radialGradient>
+    <linearGradient id="a2-cen-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/><stop offset="40%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="a2-cen-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="45%" stop-color="#ffffff" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.34"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="a2-cen-body-clip"><rect x="10" y="15" width="180" height="70" rx="8"/></clipPath>
+
+    <!-- Surround Speaker Defs -->
+    <pattern id="a2-sur-mesh" width="3.5" height="3.5" patternUnits="userSpaceOnUse">
+      <circle cx="1.75" cy="1.75" r="0.95" fill="#464857"/><circle cx="1.75" cy="1.75" r="0.45" fill="#13141a"/>
+    </pattern>
+    <filter id="a2-sur-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="a2-sur-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48"/><stop offset="28%" stop-color="#6b7082"/>
+      <stop offset="72%" stop-color="#353845"/><stop offset="100%" stop-color="#22242e"/>
+    </linearGradient>
+    <linearGradient id="a2-sur-lacquer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2d3a"/><stop offset="22%" stop-color="#111218"/>
+      <stop offset="65%" stop-color="#060609"/><stop offset="100%" stop-color="#1b1d26"/>
+    </linearGradient>
+    <linearGradient id="a2-sur-top-cap" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#3c4052"/><stop offset="45%" stop-color="#1d1f28"/>
+      <stop offset="100%" stop-color="#0e0f14"/>
+    </linearGradient>
+    <linearGradient id="a2-sur-side-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b2e3b"/><stop offset="100%" stop-color="#0c0d12"/>
+    </linearGradient>
+    <linearGradient id="a2-sur-side-r" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#232530"/><stop offset="100%" stop-color="#090a0e"/>
+    </linearGradient>
+    <radialGradient id="a2-sur-mesh-depth" cx="42%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.05)"/><stop offset="65%" stop-color="rgba(0,0,0,0.38)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.85)"/>
+    </radialGradient>
+    <radialGradient id="a2-sur-cushion" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#242733"/><stop offset="65%" stop-color="#101117"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <radialGradient id="a2-sur-dome" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2e3140"/><stop offset="55%" stop-color="#111218"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </radialGradient>
+    <linearGradient id="a2-sur-amber-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/><stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="a2-sur-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/><stop offset="35%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="a2-sur-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/><stop offset="45%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.34"/><stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="a2-sur-body-clip">
+      <path d="M 32,18 L 68,18 L 88,34 L 88,112 L 80,118 L 20,118 L 12,112 L 12,34 Z"/>
+    </clipPath>
+
+    <!-- Reusable Subwoofer Symbol (Used on BOTH Left & Right!) -->
+    <g id="a2-subwoofer-unit">
+      <rect x="20" y="10" width="120" height="240" rx="8" fill="url(#a2-sub-cabinet)" stroke="url(#a2-sub-rim)" stroke-width="2"/>
+      <rect x="21.5" y="11.5" width="117" height="237" rx="7" fill="none" stroke="url(#a2-sub-cab-hi)" stroke-width="1.4"/>
+      <g transform="translate(80, 72)">
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1;1;1;1.26;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1.22;0.90;1.12;1.20;0.92;1.10;1;1;1" keyTimes="0;0.3182;0.4631;0.4648;0.4696;0.4726;0.4757;0.4801;0.4829;0.4852;0.4900;0.4931;0.4961;0.5006;0.5033;0.5057;0.5105;0.5135;0.5166;0.5210;0.5238;0.5261;0.5309;0.5340;0.5371;0.5415;0.5442;0.5466;0.5514;0.5544;0.5575;0.5619;0.5647;0.5671;0.5718;0.5749;0.5780;0.5824;0.5851;0.5875;0.5923;0.5954;0.5984;0.6029;0.6056;0.6080;0.6127;0.6158;0.6189;0.6233;0.6260;0.6318;0.6591;1" dur="44s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="52.5" fill="url(#a2-sub-bezel)" stroke="rgba(255,255,255,0.22)" stroke-width="1.4"/>
+          <circle cx="0" cy="0" r="50.5" fill="#060609"/>
+          <circle cx="0" cy="0" r="38" fill="url(#a2-sub-inner-cone)" opacity="0.65"/>
+          <circle cx="0" cy="0" r="16" fill="#151720" stroke="rgba(245,158,11,0.4)" stroke-width="1.2"/>
+          <circle cx="0" cy="0" r="50" fill="url(#a2-sub-mesh)"/>
+          <circle cx="0" cy="0" r="50" fill="url(#a2-sub-mesh-shade)"/>
+          <circle cx="0" cy="0" r="51" fill="none" stroke="#f59e0b" stroke-width="2.8" filter="url(#a2-sub-audio-glow)" opacity="0.3">
+            <animate attributeName="opacity" values="0.25;0.25;0.25;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;1;0.35;0.75;0.95;0.35;0.70;0.25;0.25;0.25" keyTimes="0;0.3182;0.4631;0.4648;0.4696;0.4726;0.4757;0.4801;0.4829;0.4852;0.4900;0.4931;0.4961;0.5006;0.5033;0.5057;0.5105;0.5135;0.5166;0.5210;0.5238;0.5261;0.5309;0.5340;0.5371;0.5415;0.5442;0.5466;0.5514;0.5544;0.5575;0.5619;0.5647;0.5671;0.5718;0.5749;0.5780;0.5824;0.5851;0.5875;0.5923;0.5954;0.5984;0.6029;0.6056;0.6080;0.6127;0.6158;0.6189;0.6233;0.6260;0.6318;0.6591;1" dur="44s" repeatCount="indefinite"/>
+          </circle>
+        </g>
+      </g>
+      <circle cx="80" cy="192" r="42" fill="url(#a2-sub-funnel)" stroke="url(#a2-sub-rim)" stroke-width="1.8"/>
+      <circle cx="80" cy="192" r="20" fill="#020204" stroke="rgba(255,255,255,0.20)" stroke-width="1"/>
+      <g opacity="0.15">
+        <animate attributeName="opacity" values="0.15;0.15;0.15;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;1;0.20;0.65;0.92;0.20;0.60;0.15;0.15;0.15" keyTimes="0;0.3182;0.4631;0.4648;0.4696;0.4726;0.4757;0.4801;0.4829;0.4852;0.4900;0.4931;0.4961;0.5006;0.5033;0.5057;0.5105;0.5135;0.5166;0.5210;0.5238;0.5261;0.5309;0.5340;0.5371;0.5415;0.5442;0.5466;0.5514;0.5544;0.5575;0.5619;0.5647;0.5671;0.5718;0.5749;0.5780;0.5824;0.5851;0.5875;0.5923;0.5954;0.5984;0.6029;0.6056;0.6080;0.6127;0.6158;0.6189;0.6233;0.6260;0.6318;0.6591;1" dur="44s" repeatCount="indefinite"/>
+        <path d="M 62,204 Q 80,215 98,204" fill="none" stroke="#f59e0b" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M 52,212 Q 80,227 108,212" fill="none" stroke="#f59e0b" stroke-width="2.8" stroke-linecap="round" opacity="0.75"/>
+      </g>
+      <g clip-path="url(#a2-sub-body-clip)" pointer-events="none">
+        <polygon points="20,10 92,10 54,250 20,250" fill="url(#a2-sub-gloss-static)"/>
+        <g class="sub-shine"><polygon points="10,0 56,0 -4,260 -50,260" fill="url(#a2-sub-sweep-grad)"/></g>
+      </g>
+    </g>
+
+    <!-- Reusable Tower Speaker Symbol -->
+    <g id="a2-tower-unit">
+      <path d="M 10,265 L 15,270 L 105,270 L 110,265 L 110,271 L 105,276 L 15,276 L 10,271 Z"
+        fill="#07080b" stroke="url(#a2-twr-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 25,235 L 95,235 L 110,265 L 105,270 L 15,270 L 10,265 Z"
+        fill="url(#a2-twr-base-glass)" stroke="url(#a2-twr-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 11,265 L 16,270 L 104,270 L 109,265" fill="none" stroke="rgba(255,255,255,0.48)" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M 32,235 L 58,235 L 95,270 L 70,270 Z" fill="url(#a2-twr-glass-spec)" opacity="0.72"/>
+      <rect x="30" y="15" width="60" height="230" rx="5.5" fill="url(#a2-twr-lacquer)" stroke="url(#a2-twr-rim)" stroke-width="1.9"/>
+      <rect x="33" y="18" width="54" height="105" rx="3.5" fill="url(#a2-twr-mesh)" stroke="rgba(255,255,255,0.14)" stroke-width="1.1"/>
+      <rect x="33" y="18" width="54" height="105" rx="3.5" fill="url(#a2-twr-mesh-depth)"/>
+      <circle cx="60" cy="45" r="16.2" fill="url(#a2-twr-cone-outer)" stroke="url(#a2-twr-amber-orb)" stroke-width="1.2"/>
+      <circle cx="60" cy="45" r="7.5" fill="url(#a2-twr-amber-orb)" filter="url(#a2-twr-audio-glow)"/>
+      <circle cx="60" cy="85" r="16.2" fill="url(#a2-twr-cone-outer)" stroke="url(#a2-twr-amber-orb)" stroke-width="1.2"/>
+      <circle cx="60" cy="85" r="7.5" fill="url(#a2-twr-amber-orb)" filter="url(#a2-twr-audio-glow)"/>
+      <ellipse cx="57.4" cy="42.4" rx="2.4" ry="1.2" transform="rotate(-32 57.4 42.4)" fill="#ffffff" opacity="0.82"/>
+      <ellipse cx="57.4" cy="82.4" rx="2.4" ry="1.2" transform="rotate(-32 57.4 82.4)" fill="#ffffff" opacity="0.82"/>
+      <rect x="30.5" y="121.6" width="59" height="3.2" rx="1" fill="url(#a2-twr-chrome-bar)"/>
+      <rect x="51" y="137" width="18" height="3.5" rx="1.75" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.22)" stroke-width="0.5"/>
+      <g clip-path="url(#a2-twr-body-clip)" pointer-events="none">
+        <polygon points="30,15 62,15 44,245 30,245" fill="url(#a2-twr-gloss-static)"/>
+        <g class="twr-shine"><polygon points="20,10 52,10 12,250 -20,250" fill="url(#a2-twr-sweep-grad)"/></g>
+      </g>
+    </g>
+
+    <!-- Reusable Surround Speaker Symbol -->
+    <g id="a2-surround-unit">
+      <path d="M 12,109 L 20,115 L 80,115 L 88,109 L 88,112 L 80,118 L 20,118 L 12,112 Z"
+        fill="#07070a" stroke="url(#a2-sur-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 20,40 L 12,34 L 12,109 L 20,115 Z" fill="url(#a2-sur-side-l)" stroke="url(#a2-sur-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 80,40 L 88,34 L 88,109 L 80,115 Z" fill="url(#a2-sur-side-r)" stroke="url(#a2-sur-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <rect x="20" y="40" width="60" height="75" rx="2.5" fill="url(#a2-sur-lacquer)" stroke="url(#a2-sur-rim)" stroke-width="1.8"/>
+      <rect x="22" y="42" width="56" height="71" rx="2" fill="url(#a2-sur-mesh)" stroke="rgba(255,255,255,0.14)" stroke-width="1.1"/>
+      <rect x="22" y="42" width="56" height="71" rx="2" fill="url(#a2-sur-mesh-depth)"/>
+      <circle cx="50" cy="65" r="20.5" fill="url(#a2-sur-cushion)" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+      <circle cx="50" cy="65" r="12" fill="none" stroke="url(#a2-sur-amber-ring)" stroke-width="2.2" filter="url(#a2-sur-audio-glow)"/>
+      <circle cx="50" cy="65" r="9.2" fill="url(#a2-sur-dome)" stroke="rgba(255,255,255,0.15)" stroke-width="0.7"/>
+      <ellipse cx="46.6" cy="61.5" rx="3.4" ry="1.8" transform="rotate(-30 46.6 61.5)" fill="#ffffff" opacity="0.72"/>
+      <rect x="30" y="93" width="40" height="12" rx="5" fill="#050508" stroke="rgba(255,255,255,0.24)" stroke-width="1"/>
+      <rect x="32.5" y="95.2" width="35" height="7.6" rx="3.5" fill="#000000"/>
+      <path d="M 20,40 L 80,40 L 88,34 L 68,18 L 32,18 L 12,34 Z" fill="url(#a2-sur-top-cap)" stroke="url(#a2-sur-rim)" stroke-width="1.8" stroke-linejoin="round"/>
+      <g clip-path="url(#a2-sur-body-clip)" pointer-events="none">
+        <polygon points="10,20 44,18 28,118 10,118" fill="url(#a2-sur-gloss-static)"/>
+        <g class="sur-shine"><polygon points="10,10 34,10 10,124 -14,124" fill="url(#a2-sur-sweep-grad)"/></g>
+      </g>
+    </g>
+  
+
+    <filter id="a3-glowSm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feComposite in="SourceGraphic" in2="b" operator="over"/>
+    </filter>
+    <filter id="a3-glowMd" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feComposite in="SourceGraphic" in2="b" operator="over"/>
+    </filter>
+
+    <mask id="a3-cardMask">
+      <rect width="850" height="165" rx="18" fill="white"/>
+    </mask>
+
+    <pattern id="a3-hudGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0L0 0 0 22" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
+    </pattern>
+
+    <linearGradient id="a3-floorLaser" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#79C0FF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="a3-pcGlow" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="a3-holoDesk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </linearGradient>
+  
+  </defs>
+
+  <!-- Shared Dark Cyber HUD Card Frame -->
+  <rect width="850" height="175" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect width="850" height="175" rx="18" fill="url(#trilogy-grid)" mask="url(#trilogy-card-mask)"/>
+
+  <!-- Shared Floor Line (y=148) + Laser Sweep -->
+  <line x1="34" y1="148" x2="816" y2="148" stroke="#30363D" stroke-width="1.4"/>
+  <g mask="url(#trilogy-card-mask)">
+    <rect y="147" width="140" height="2" fill="url(#trilogy-floor-laser)">
+      <animate attributeName="x" from="-140" to="860" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Subtle Bottom Scene Progress Dots (1 / 2 / 3) -->
+  <g transform="translate(405, 162)">
+    <circle cx="0" cy="0" r="3" fill="#30363D">
+      <animate attributeName="fill" values="#58A6FF;#58A6FF;#30363D;#30363D" keyTimes="0;0.315;0.320;1" dur="44s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="20" cy="0" r="3" fill="#30363D">
+      <animate attributeName="fill" values="#30363D;#30363D;#F59E0B;#F59E0B;#30363D;#30363D" keyTimes="0;0.315;0.320;0.655;0.660;1" dur="44s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="40" cy="0" r="3" fill="#30363D">
+      <animate attributeName="fill" values="#30363D;#30363D;#A371F7;#A371F7" keyTimes="0;0.655;0.660;1" dur="44s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- ==================== ACT: a1 ==================== -->
+  <g opacity="1" transform="translate(0, 10)">
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.3142;0.3182;1" dur="44s" repeatCount="indefinite"/>
+
+
+  <!-- Watermark -->
+  <text x="425" y="86" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"
+    font-family="Inter, system-ui, sans-serif" font-size="58" font-weight="900"
+    text-anchor="middle" dominant-baseline="central" letter-spacing="0.2em">CHAMATHZ DEV</text>
+
+  <!-- Top-left Live Status Pill -->
+  <g transform="translate(24, 15)">
+    <rect width="174" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="11" cy="10" r="3.2" fill="#2EA043">
+      <animate attributeName="fill"
+        values="#2EA043;#2EA043;#F85149;#F85149;#2EA043;#2EA043;#2EA043"
+        keyTimes="0.0000;0.1750;0.1814;0.2100;0.2164;0.3182;1"
+        dur="44s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="21" y="13.8" fill="#8B949E" font-family="'Fira Code', monospace"
+      font-size="8.5" font-weight="600" letter-spacing="0.04em">DEV_SIMULATOR // LIVE</text>
+  </g>
+
+  <!-- Top-right Mode Indicator -->
+  <g transform="translate(704, 15)">
+    <rect width="122" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1">
+      <animate attributeName="stroke"
+        values="#30363D;#30363D;#F85149;#F85149;#2EA043;#2EA043;#30363D;#30363D"
+        keyTimes="0.0000;0.1750;0.1814;0.2100;0.2164;0.2864;0.3182;1"
+        dur="44s" repeatCount="indefinite"/>
+    </rect>
+    <text x="61" y="13.8" fill="#58A6FF" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="600" text-anchor="middle" letter-spacing="0.05em">
+      MODE: WALKING
+      <animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0.0000;0.0668;0.0732;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    </text>
+    <text x="61" y="13.8" fill="#79C0FF" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="700" text-anchor="middle" letter-spacing="0.05em" opacity="0">
+      SUMMONING...
+      <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0.0000;0.0668;0.0732;0.0891;0.0955;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    </text>
+    <text x="61" y="13.8" fill="#58A6FF" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="600" text-anchor="middle" letter-spacing="0.05em" opacity="0">
+      MODE: CODING
+      <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0.0000;0.0891;0.0955;0.1750;0.1814;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    </text>
+    <text x="61" y="13.8" fill="#FF7B72" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="700" text-anchor="middle" letter-spacing="0.05em" opacity="0">
+      BUG DETECTED!
+      <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0.0000;0.1750;0.1814;0.2100;0.2164;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    </text>
+    <text x="61" y="13.8" fill="#7EE787" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="700" text-anchor="middle" letter-spacing="0.05em" opacity="0">
+      BUILD PASSED ✓
+      <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0.0000;0.2100;0.2164;0.2864;0.2991;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!--
+  ==============================================================
+  MASTER TIMELINE: dur="14s"
+  0.00 - 0.03 : Walk fade-in
+  0.03 - 0.21 : Smooth walk x=72 -> x=384
+  0.21 - 0.27 : SNAP POSE! Stops at x=384, raises arm & snaps fingers
+  0.24 - 0.30 : Hologram scan + Chair + Desk + Laptop materialize w/ bounce
+  0.27 - 0.90 : Sitting & Coding (chair compresses on sit, blinking visor)
+    - 0.32 - 0.54 : Bubble 1 "Works on my machine... 🤷‍♂️"
+    - 0.55 - 0.66 : Red BUG alert! Stickman jolts + leans in + red screen glow
+    - 0.67 - 0.89 : Green BUILD PASSED! Celebration sparks + Bubble 2
+  0.90 - 0.96 : Smooth fade-out
+  0.96 - 1.00 : Clean reset
+  ==============================================================
+  -->
+
+  <!-- ===================================================
+       1. WALKING STICKMAN (x=72 -> 384, floor y=138)
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      values="0;1;1;0;0;0"
+      keyTimes="0.0000;0.0095;0.0652;0.0700;0.3182;1"
+      dur="44s" repeatCount="indefinite"/>
+
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="72 138;72 138;384 138;384 138;72 138;72 138"
+        keyTimes="0.0000;0.0095;0.0668;0.3055;0.3182;1"
+        dur="44s" repeatCount="indefinite"
+        calcMode="spline"
+        keySplines="0 0 1 1;0.22 0.05 0.68 1;0 0 1 1;0 0 1 1;0 0 1 1"/>
+
+      <!-- Dynamic stride shadow -->
+      <ellipse cx="0" cy="1.5" rx="14" ry="2.6" fill="#58A6FF" fill-opacity="0.15">
+        <animate attributeName="rx" values="14;9.5;14;9.5;14" dur="0.66s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Walk vertical bob -->
+      <g>
+        <animateTransform attributeName="transform" type="translate"
+          values="0 0;0 -3.2;0 0;0 -3.2;0 0"
+          dur="0.66s" repeatCount="indefinite"
+          calcMode="spline"
+          keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+
+        <!-- FAR ARM -->
+        <g transform="translate(2, -64)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="26;-28;26" dur="0.66s" repeatCount="indefinite"
+              calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+            <line x1="0" y1="0" x2="0" y2="15" stroke="#6E7681" stroke-width="2.4" stroke-linecap="round"/>
+            <g transform="translate(0, 15)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate"
+                  values="-12;-42;-12" dur="0.66s" repeatCount="indefinite"
+                  calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+                <line x1="0" y1="0" x2="0" y2="14" stroke="#6E7681" stroke-width="2.2" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+
+        <!-- FAR LEG -->
+        <g transform="translate(0, -39)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="-26;28;-26" dur="0.66s" repeatCount="indefinite"
+              calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+            <line x1="0" y1="0" x2="0" y2="20" stroke="#1F6FEB" stroke-width="2.6" stroke-linecap="round"/>
+            <g transform="translate(0, 20)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate"
+                  values="8;45;8" dur="0.66s" repeatCount="indefinite"
+                  calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+                <line x1="0" y1="0" x2="0" y2="19" stroke="#1F6FEB" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="-1" y1="19" x2="7.5" y2="19" stroke="#388BFD" stroke-width="2.4" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+
+        <!-- TORSO (subtle rhythmic sway) -->
+        <g transform="translate(0, -39)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="3;6;3;6;3" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="-26" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+            <!-- HEAD attached to torso top -->
+            <g transform="translate(1, -37)">
+              <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#a1-glowSm)"/>
+              <!-- Visor with natural blink -->
+              <rect x="2.5" y="-2.5" width="5.5" height="2.6" rx="1.3" fill="#58A6FF">
+                <animate attributeName="height" values="2.6;2.6;0.4;2.6;2.6" keyTimes="0;0.88;0.92;0.96;1" dur="3.2s" repeatCount="indefinite"/>
+              </rect>
+              <circle cx="6.2" cy="-1.2" r="0.8" fill="#FFFFFF"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- NEAR LEG -->
+        <g transform="translate(0, -39)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="28;-26;28" dur="0.66s" repeatCount="indefinite"
+              calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+            <line x1="0" y1="0" x2="0" y2="20" stroke="#58A6FF" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="0" cy="20" r="1.8" fill="#0D1117" stroke="#79C0FF" stroke-width="1"/>
+            <g transform="translate(0, 20)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate"
+                  values="45;8;45" dur="0.66s" repeatCount="indefinite"
+                  calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+                <line x1="0" y1="0" x2="0" y2="19" stroke="#58A6FF" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="-1" y1="19" x2="8" y2="19" stroke="#79C0FF" stroke-width="2.5" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+
+        <!-- NEAR ARM -->
+        <g transform="translate(2, -64)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="-28;26;-28" dur="0.66s" repeatCount="indefinite"
+              calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+            <line x1="0" y1="0" x2="0" y2="15" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="0" cy="15" r="1.6" fill="#0D1117" stroke="#C9D1D9" stroke-width="1"/>
+            <g transform="translate(0, 15)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate"
+                  values="-42;-12;-42" dur="0.66s" repeatCount="indefinite"
+                  calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+                <line x1="0" y1="0" x2="0" y2="14" stroke="#C9D1D9" stroke-width="2.3" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       1B. SNAP POSE (Bridges Walk -> Sit smoothly! t=0.205-0.275)
+       Stands at x=384, raises arm & snaps fingers to summon setup
+  =================================================== -->
+  <g transform="translate(384, 138)" opacity="0">
+    <animate attributeName="opacity"
+      values="0;0;1;1;0;0;0"
+      keyTimes="0.0000;0.0652;0.0684;0.0843;0.0891;0.3182;1"
+      dur="44s" repeatCount="indefinite"/>
+
+    <ellipse cx="0" cy="1.5" rx="13" ry="2.5" fill="#58A6FF" fill-opacity="0.16"/>
+
+    <!-- Standing legs (planted) -->
+    <path d="M0 -39 L-4 -20 L-6 0 L2 0" stroke="#1F6FEB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M0 -39 L5 -20 L4 0 L12 0" stroke="#58A6FF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Torso -->
+    <line x1="0" y1="-39" x2="1" y2="-65" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+
+    <!-- Relaxed back arm -->
+    <path d="M1 -64 L-6 -49 L-3 -36" stroke="#6E7681" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- Head -->
+    <g transform="translate(2, -76)">
+      <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#a1-glowSm)"/>
+      <rect x="2.5" y="-2.5" width="5.5" height="2.6" rx="1.3" fill="#79C0FF"/>
+      <circle cx="6.2" cy="-1.2" r="0.8" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Snapping front arm — raises up & snaps! -->
+    <g transform="translate(1, -64)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate"
+          values="-20;-20;-105;-95;-95;-95"
+          keyTimes="0.0000;0.0668;0.0748;0.0843;0.3182;1"
+          dur="44s" repeatCount="indefinite"
+          calcMode="spline"
+          keySplines="0 0 1 1;0.2 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0 0 1 1"/>
+        <line x1="0" y1="0" x2="0" y2="15" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+        <g transform="translate(0, 15)">
+          <line x1="0" y1="0" x2="11" y2="8" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       2. HOLOGRAM SUMMON BURST + VERTICAL SCANLINE
+       t = 0.23 - 0.32
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      values="0;0;1;1;0;0;0"
+      keyTimes="0.0000;0.0732;0.0780;0.0923;0.1018;0.3182;1"
+      dur="44s" repeatCount="indefinite"/>
+
+    <!-- Snap star right at his raised fingers (408, 66) -->
+    <g transform="translate(408, 66)">
+      <g>
+        <animateTransform attributeName="transform" type="scale"
+          values="0.2;0.2;1.25;0.8;0.2;0.2"
+          keyTimes="0.0000;0.0732;0.0811;0.0923;0.3182;1"
+          dur="44s" repeatCount="indefinite"/>
+        <path d="M0 -13 L2.5 -2.5 L13 0 L2.5 2.5 L0 13 L-2.5 2.5 L-13 0 L-2.5 -2.5Z"
+          fill="#79C0FF" filter="url(#a1-glowMd)"/>
+        <circle r="3.5" fill="#FFFFFF"/>
+      </g>
+    </g>
+
+    <!-- Expanding floor hologram ring -->
+    <ellipse cx="436" cy="138" rx="12" ry="3.2" fill="none" stroke="#58A6FF" stroke-width="2" filter="url(#a1-glowSm)">
+      <animate attributeName="rx" values="12;12;96;112;112;112" keyTimes="0.0000;0.0748;0.0907;0.1018;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Vertical hologram scan bar sweeping up -->
+    <rect x="360" y="130" width="160" height="10" fill="url(#a1-holoScan)">
+      <animate attributeName="y" values="132;132;50;46;46;46" keyTimes="0.0000;0.0764;0.0939;0.1018;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+
+  <!-- ===================================================
+       3. GAMING CHAIR (Wheels ON y=138, compresses when sat on!)
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      values="0;0;1;1;0;0;0"
+      keyTimes="0.0000;0.0780;0.0907;0.2864;0.3023;0.3182;1"
+      dur="44s" repeatCount="indefinite"
+      calcMode="spline"
+      keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.4 0 0.6 1;0 0 1 1;0 0 1 1"/>
+
+    <!-- Chair base & wheels (anchored to floor y=138) -->
+    <ellipse cx="386" cy="139" rx="28" ry="3" fill="#1F6FEB" fill-opacity="0.14"/>
+    <path d="M366 135 L390 130 L414 135" stroke="#30363D" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <line x1="390" y1="130" x2="390" y2="135.5" stroke="#30363D" stroke-width="2.2"/>
+    <circle cx="366" cy="135.5" r="2.5" fill="#58A6FF" fill-opacity="0.75"/>
+    <circle cx="390" cy="135.5" r="2.5" fill="#58A6FF" fill-opacity="0.75"/>
+    <circle cx="414" cy="135.5" r="2.5" fill="#58A6FF" fill-opacity="0.75"/>
+    <rect x="387.5" y="111.5" width="4.5" height="20" rx="1.5" fill="#484F58"/>
+
+    <!-- Upper chair body (elastic materialize + 2.5px compression when stickman sits!) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 10;0 10;0 -2;0 0;0 2.5;0 0;0 0;0 8;0 8;0 8"
+        keyTimes="0.0000;0.0780;0.0875;0.0907;0.0955;0.1018;0.2864;0.3023;0.3182;1"
+        dur="44s" repeatCount="indefinite"/>
+
+      <!-- Backrest -->
+      <path d="M372 106 L365 62 Q364 54 371 54 L375 54 Q379 54 379 62 L380 106 Z"
+        fill="#161B22" stroke="#1F6FEB" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- RGB side strip -->
+      <line x1="368" y1="62" x2="373" y2="100" stroke="#58A6FF" stroke-width="1.5" stroke-linecap="round" filter="url(#a1-glowSm)">
+        <animate attributeName="stroke" values="#1F6FEB;#58A6FF;#7EE787;#1F6FEB" dur="3.5s" repeatCount="indefinite"/>
+      </line>
+      <!-- Headrest pillow -->
+      <rect x="373" y="57" width="8" height="10" rx="3" fill="#0D1117" stroke="#58A6FF" stroke-width="1.1"/>
+      <!-- Seat cushion -->
+      <rect x="368" y="104" width="44" height="7.5" rx="3.5" fill="#161B22" stroke="#1F6FEB" stroke-width="1.6"/>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       4. HOLOGRAPHIC DESK + LAPTOP + COFFEE MUG
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      values="0;0;1;1;0;0;0"
+      keyTimes="0.0000;0.0811;0.0939;0.2864;0.3023;0.3182;1"
+      dur="44s" repeatCount="indefinite"
+      calcMode="spline"
+      keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.4 0 0.6 1;0 0 1 1;0 0 1 1"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 9;0 9;0 -1.5;0 0;0 0;0 8;0 8;0 8"
+        keyTimes="0.0000;0.0811;0.0907;0.0955;0.2864;0.3023;0.3182;1"
+        dur="44s" repeatCount="indefinite"/>
+
+      <!-- Holo field under desk -->
+      <rect x="414" y="98" width="96" height="40" fill="url(#a1-holoDesk)"/>
+
+      <!-- Desk legs resting cleanly on floor y=138 -->
+      <line x1="418" y1="98" x2="414" y2="138" stroke="#30363D" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="506" y1="98" x2="510" y2="138" stroke="#30363D" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="416" y1="126" x2="508" y2="126" stroke="#30363D" stroke-width="1.3"/>
+
+      <!-- Desk tabletop -->
+      <rect x="410" y="94" width="104" height="4.5" rx="2" fill="#161B22" stroke="#58A6FF" stroke-width="1.2">
+        <animate attributeName="stroke"
+          values="#58A6FF;#58A6FF;#F85149;#F85149;#7EE787;#7EE787;#7EE787"
+          keyTimes="0.0000;0.1750;0.1814;0.2100;0.2164;0.3182;1"
+          dur="44s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- DYNAMIC SCREEN LIGHT BEAM (Blue -> Red on Bug -> Green on Pass!) -->
+      <!-- Blue beam -->
+      <polygon points="458,90 468,63 398,50 398,94" fill="url(#a1-screenBeamBlue)">
+        <animate attributeName="opacity"
+          values="0.85;0.85;0;0;0;0;0"
+          keyTimes="0.0000;0.1750;0.1814;0.2100;0.2164;0.3182;1"
+          dur="44s" repeatCount="indefinite"/>
+      </polygon>
+      <!-- Red alert beam -->
+      <polygon points="458,90 468,63 398,50 398,94" fill="url(#a1-screenBeamRed)" opacity="0">
+        <animate attributeName="opacity"
+          values="0;0;0.95;0.5;0.95;0;0;0"
+          keyTimes="0.0000;0.1750;0.1814;0.1941;0.2068;0.2132;0.3182;1"
+          dur="44s" repeatCount="indefinite"/>
+      </polygon>
+      <!-- Green success beam -->
+      <polygon points="458,90 468,63 398,50 398,94" fill="url(#a1-screenBeamGreen)" opacity="0">
+        <animate attributeName="opacity"
+          values="0;0;0.9;0.9;0;0;0"
+          keyTimes="0.0000;0.2100;0.2164;0.2864;0.2991;0.3182;1"
+          dur="44s" repeatCount="indefinite"/>
+      </polygon>
+
+      <!-- Laptop base / keyboard -->
+      <rect x="418" y="90.5" width="40" height="3.5" rx="1.5" fill="#C9D1D9"/>
+      <!-- Keystroke micro-sparks on keyboard -->
+      <circle cx="428" cy="89.5" r="1.4" fill="#79C0FF" filter="url(#a1-glowSm)">
+        <animate attributeName="opacity" values="0;1;0;0.8;0" dur="0.34s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="436" cy="89.5" r="1.2" fill="#58A6FF" filter="url(#a1-glowSm)">
+        <animate attributeName="opacity" values="0.8;0;1;0;0.8" dur="0.29s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Laptop screen lid (facing LEFT toward stickman) -->
+      <line x1="458" y1="92" x2="468" y2="63" stroke="#E6EDF3" stroke-width="3.2" stroke-linecap="round"/>
+      <!-- Glowing inner display strip -->
+      <line x1="456.5" y1="90" x2="465.8" y2="64.5" stroke="#58A6FF" stroke-width="2.1" stroke-linecap="round" filter="url(#a1-glowSm)">
+        <animate attributeName="stroke"
+          values="#58A6FF;#58A6FF;#F85149;#F85149;#7EE787;#7EE787;#7EE787"
+          keyTimes="0.0000;0.1750;0.1814;0.2100;0.2164;0.3182;1"
+          dur="44s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- COFFEE MUG + Rising Steam -->
+      <rect x="482" y="81" width="12" height="13" rx="2" fill="#161B22" stroke="#D18859" stroke-width="1.3"/>
+      <path d="M494 83.5 C499 83.5 499 91 494 91" stroke="#D18859" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      <!-- Rising steam wisp 1 -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -9" dur="2.2s" repeatCount="indefinite"/>
+        <path d="M485 80 Q483 75 486 71" stroke="#D18859" stroke-width="1.1" fill="none" stroke-linecap="round">
+          <animate attributeName="opacity" values="0;0.65;0" dur="2.2s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <!-- Rising steam wisp 2 -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -9" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+        <path d="M489 80 Q491 75 488 71" stroke="#D18859" stroke-width="1.1" fill="none" stroke-linecap="round">
+          <animate attributeName="opacity" values="0;0.6;0" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       5. SITTING STICKMAN (Drops gently onto chair, reacts to Bug!)
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      values="0;0;1;1;0;0;0"
+      keyTimes="0.0000;0.0859;0.0923;0.2864;0.3023;0.3182;1"
+      dur="44s" repeatCount="indefinite"/>
+
+    <!-- Smooth sit-down settle bounce -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 -7;0 -7;0 2.5;0 0;0 0;0 0"
+        keyTimes="0.0000;0.0859;0.0955;0.1018;0.3182;1"
+        dur="44s" repeatCount="indefinite"/>
+
+      <!-- FAR LEG -->
+      <path d="M385 102 L408 102 L409 136 L416 136"
+        stroke="#1F6FEB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+      <!-- NEAR LEG -->
+      <path d="M383 102 L405 102 L405 136.5 L413 136.5"
+        stroke="#58A6FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="405" cy="102" r="1.8" fill="#0D1117" stroke="#79C0FF" stroke-width="1"/>
+
+      <!-- UPPER BODY GROUP (Leans forward on bug, relaxes on pass!) -->
+      <g transform="translate(384, 102)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate"
+            values="0;0;0;-4;7;7;-3;0;0;0"
+            keyTimes="0.0000;0.1718;0.1750;0.1814;0.1909;0.2068;0.2164;0.2355;0.3182;1"
+            dur="44s" repeatCount="indefinite"
+            calcMode="spline"
+            keySplines="0 0 1 1;0 0 1 1;0.3 0 0.2 1;0.3 0 0.2 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0 0 1 1"/>
+
+          <!-- Torso (local: hip 0,0 -> shoulder 7,-26) -->
+          <line x1="0" y1="0" x2="7" y2="-26" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+
+          <!-- FAR TYPING ARM -->
+          <g transform="translate(7, -25)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate"
+                values="-40;-45;-39;-44;-40" dur="0.22s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="17" stroke="#6E7681" stroke-width="2.3" stroke-linecap="round"/>
+              <g transform="translate(0, 17)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate"
+                    values="-52;-40;-56;-42;-52" dur="0.22s" repeatCount="indefinite"/>
+                  <line x1="0" y1="0" x2="0" y2="21" stroke="#8B949E" stroke-width="2.1" stroke-linecap="round"/>
+                </g>
+              </g>
+            </g>
+          </g>
+
+          <!-- HEAD (nods while typing, blinks, visor changes color!) -->
+          <g transform="translate(10, -38)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate"
+                values="3;7;2;6;3" dur="2.1s" repeatCount="indefinite"
+                calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+              <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#a1-glowSm)">
+                <animate attributeName="stroke"
+                  values="#58A6FF;#58A6FF;#F85149;#F85149;#7EE787;#58A6FF;#58A6FF"
+                  keyTimes="0.0000;0.1750;0.1814;0.2100;0.2164;0.2609;1"
+                  dur="44s" repeatCount="indefinite"/>
+              </circle>
+              <!-- Visor with blink + state color -->
+              <rect x="2.5" y="-2.2" width="5.8" height="2.6" rx="1.3" fill="#58A6FF">
+                <animate attributeName="fill"
+                  values="#58A6FF;#58A6FF;#F85149;#F85149;#7EE787;#7EE787;#7EE787"
+                  keyTimes="0.0000;0.1750;0.1814;0.2100;0.2164;0.3182;1"
+                  dur="44s" repeatCount="indefinite"/>
+                <animate attributeName="height"
+                  values="2.6;2.6;0.4;2.6;2.6"
+                  keyTimes="0;0.88;0.92;0.96;1"
+                  dur="3.4s" repeatCount="indefinite"/>
+              </rect>
+              <circle cx="6.4" cy="-0.9" r="0.8" fill="#FFFFFF"/>
+            </g>
+
+            <!-- Comic "!" shock spark beside head on Bug! -->
+            <text x="-13" y="-7" fill="#FF7B72" font-family="'Fira Code', monospace"
+              font-size="11" font-weight="900" filter="url(#a1-glowSm)" opacity="0">!
+              <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0.0000;0.1750;0.1814;0.1973;0.2036;0.3182;1" dur="44s" repeatCount="indefinite"/>
+            </text>
+          </g>
+
+          <!-- NEAR TYPING ARM -->
+          <g transform="translate(7, -25)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate"
+                values="-45;-39;-44;-40;-45" dur="0.20s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="17" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="0" cy="17" r="1.6" fill="#0D1117" stroke="#C9D1D9" stroke-width="1"/>
+              <g transform="translate(0, 17)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate"
+                    values="-40;-54;-38;-52;-40" dur="0.20s" repeatCount="indefinite"/>
+                  <line x1="0" y1="0" x2="0" y2="21" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
+                  <circle cx="0" cy="21" r="2.2" fill="#58A6FF" fill-opacity="0.85" filter="url(#a1-glowSm)">
+                    <animate attributeName="fill"
+                      values="#58A6FF;#58A6FF;#F85149;#F85149;#7EE787;#7EE787;#7EE787"
+                      keyTimes="0.0000;0.1750;0.1814;0.2100;0.2164;0.3182;1"
+                      dur="44s" repeatCount="indefinite"/>
+                  </circle>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g><!-- /upper body -->
+
+      <!-- Chair armrest in foreground -->
+      <path d="M380 96 L402 96" stroke="#30363D" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="396" y1="96" x2="396" y2="104" stroke="#30363D" stroke-width="2"/>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       6. FLOATING CODE PARTICLES + BUG ALERT + CELEBRATION
+  =================================================== -->
+  <!-- </> -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0.7;0;0;0" keyTimes="0.0000;0.0986;0.1114;0.1368;0.1496;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="450 72;450 72;442 50;436 28;436 28;436 28" keyTimes="0.0000;0.0986;0.1241;0.1496;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    <text fill="#58A6FF" font-family="'Fira Code', monospace" font-size="10" font-weight="800" filter="url(#a1-glowSm)">&lt;/&gt;</text>
+  </g>
+
+  <!-- { } -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0.7;0;0;0" keyTimes="0.0000;0.1336;0.1464;0.1686;0.1782;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="460 70;460 70;468 48;474 26;474 26;474 26" keyTimes="0.0000;0.1336;0.1559;0.1782;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    <text fill="#7EE787" font-family="'Fira Code', monospace" font-size="11" font-weight="800" filter="url(#a1-glowSm)">{ }</text>
+  </g>
+
+  <!-- BUG ALERT! (t=0.55 - 0.66) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0.0000;0.1750;0.1814;0.2068;0.2132;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="442 56;442 56;442 40;442 36;442 36;442 36" keyTimes="0.0000;0.1750;0.1846;0.2132;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    <rect x="-4" y="-12" width="128" height="18" rx="6" fill="#2A1215" stroke="#F85149" stroke-width="1.2" filter="url(#a1-glowSm)"/>
+    <text x="60" y="0" fill="#FF7B72" font-family="'Fira Code', monospace" font-size="8.5" font-weight="700" text-anchor="middle">⚠ NullPointer!</text>
+  </g>
+
+  <!-- git push ✓ + Green Spark (t=0.68 - 0.86) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0.85;0;0;0" keyTimes="0.0000;0.2164;0.2259;0.2609;0.2737;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="448 70;448 70;454 44;458 24;458 24;458 24" keyTimes="0.0000;0.2164;0.2450;0.2737;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    <text fill="#7EE787" font-family="'Fira Code', monospace" font-size="9.5" font-weight="800" filter="url(#a1-glowSm)">git push ✓</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0;0;0" keyTimes="0.0000;0.2132;0.2227;0.2418;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="486 64;486 64;498 42;498 42;498 42" keyTimes="0.0000;0.2132;0.2418;0.3182;1" dur="44s" repeatCount="indefinite"/>
+    <text fill="#FFD600" font-family="'Fira Code', monospace" font-size="10" font-weight="900" filter="url(#a1-glowSm)">✦</text>
+  </g>
+
+
+  <!-- ===================================================
+       7. THOUGHT BUBBLES
+  =================================================== -->
+  <!-- Bubble 1: "Works on my machine... 🤷‍♂️" -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      values="0;0;1;1;0;0;0"
+      keyTimes="0.0000;0.1018;0.1114;0.1686;0.1750;0.3182;1"
+      dur="44s" repeatCount="indefinite"
+      calcMode="spline"
+      keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.3 0 0.7 1;0 0 1 1;0 0 1 1"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 6;0 6;0 0;0 0;0 6;0 6;0 6"
+      keyTimes="0.0000;0.1018;0.1114;0.1686;0.1750;0.3182;1"
+      dur="44s" repeatCount="indefinite"/>
+    <circle cx="384" cy="49" r="2.2" fill="#161B22" stroke="#58A6FF" stroke-width="1.2"/>
+    <circle cx="376" cy="42" r="3.2" fill="#161B22" stroke="#58A6FF" stroke-width="1.2"/>
+    <rect x="194" y="14" width="178" height="27" rx="11" fill="#161B22" stroke="#58A6FF" stroke-width="1.3" filter="url(#a1-glowSm)"/>
+    <text x="283" y="31.5" fill="#E6EDF3" font-family="Inter, system-ui, sans-serif"
+      font-size="10.5" font-weight="700" text-anchor="middle">"Works on my machine... 🤷‍♂️"</text>
+  </g>
+
+  <!-- Bubble 2: "Fixed! Deploying... 🚀" -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      values="0;0;1;1;0;0;0"
+      keyTimes="0.0000;0.2132;0.2227;0.2768;0.2864;0.3182;1"
+      dur="44s" repeatCount="indefinite"
+      calcMode="spline"
+      keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.3 0 0.7 1;0 0 1 1;0 0 1 1"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 6;0 6;0 0;0 0;0 6;0 6;0 6"
+      keyTimes="0.0000;0.2132;0.2227;0.2768;0.2864;0.3182;1"
+      dur="44s" repeatCount="indefinite"/>
+    <circle cx="384" cy="49" r="2.2" fill="#161B22" stroke="#7EE787" stroke-width="1.2"/>
+    <circle cx="376" cy="42" r="3.2" fill="#161B22" stroke="#7EE787" stroke-width="1.2"/>
+    <rect x="196" y="14" width="176" height="27" rx="11" fill="#161B22" stroke="#7EE787" stroke-width="1.3" filter="url(#a1-glowSm)"/>
+    <text x="284" y="31.5" fill="#7EE787" font-family="Inter, system-ui, sans-serif"
+      font-size="10.5" font-weight="800" text-anchor="middle">"Fixed! Deploying... 🚀"</text>
+  </g>
+
+  </g>
+  <!-- ==================== ACT: a2 ==================== -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3182;0.3222;0.6551;0.6591;1" dur="44s" repeatCount="indefinite"/>
+
+
+  <!-- Watermark -->
+  <text x="425" y="92" fill="none" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"
+    font-family="Inter, system-ui, sans-serif" font-size="54" font-weight="900"
+    text-anchor="middle" dominant-baseline="central" letter-spacing="0.2em">SAMSUNG 5.2 BASS</text>
+
+  <!-- Top-left Status Pill -->
+  <g transform="translate(24, 14)">
+    <rect width="184" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="11" cy="10" r="3.2" fill="#F59E0B">
+      <animate attributeName="fill" values="#2EA043;#2EA043;#2EA043;#F59E0B;#F85149;#F59E0B;#F59E0B" keyTimes="0;0.3182;0.4000;0.4205;0.4648;0.6591;1" dur="44s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="1.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="21" y="13.8" fill="#8B949E" font-family="'Fira Code', monospace"
+      font-size="8.4" font-weight="600" letter-spacing="0.04em">5.2_DUAL_SUB // LIVE</text>
+  </g>
+
+  <!-- Top-right Mode Pill -->
+  <g transform="translate(696, 14)">
+    <rect width="130" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1">
+      <animate attributeName="stroke" values="#30363D;#30363D;#30363D;#F59E0B;#F85149;#F85149;#F59E0B;#30363D;#30363D" keyTimes="0;0.3182;0.4000;0.4137;0.4648;0.5227;0.5432;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    </rect>
+    <text x="65" y="13.8" fill="#58A6FF" font-family="'Fira Code', monospace" font-size="8.2" font-weight="600" text-anchor="middle">
+      AUX 1 // STANDBY
+      <animate attributeName="opacity" values="1;1;1;0;0;0" keyTimes="0;0.3182;0.3966;0.4034;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    </text>
+    <text x="65" y="13.8" fill="#F59E0B" font-family="'Fira Code', monospace" font-size="8.2" font-weight="700" text-anchor="middle" opacity="0">
+      CHECKING SUB...
+      <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.3966;0.4068;0.4614;0.4682;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    </text>
+    <text x="65" y="13.8" fill="#FF7B72" font-family="'Fira Code', monospace" font-size="8.2" font-weight="800" text-anchor="middle" opacity="0">
+      6/8 BASS DROP!! 💥
+      <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.4614;0.4682;0.5364;0.5432;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    </text>
+    <text x="65" y="13.8" fill="#F59E0B" font-family="'Fira Code', monospace" font-size="8.2" font-weight="700" text-anchor="middle" opacity="0">
+      KO'D BY SUB 😵
+      <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.5364;0.5432;0.6284;0.6421;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+
+  <!-- =================================================================
+       SYMMETRICAL SAMSUNG 5.2 DUAL-SUBWOOFER HOME THEATER (x=422..804)
+       [Left Sub] [Left Tower] [Desk: Sur + Receiver + Center + Sur] [Right Tower] [Right Sub]
+  ================================================================= -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.3182;0.3284;0.6284;0.6455;0.6591;1" dur="44s" repeatCount="indefinite"/>
+
+    <!-- Bass Shake Container (Violent shake right at t=0.43 Punch!) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 0;0 0;4 0;-3 0;5 -1;-3 0;3 0;0 0;2 0;0 0;2 0;0 0;0 0"
+        keyTimes="0;0.3182;0.4631;0.4682;0.4750;0.4818;0.4921;0.5023;0.5125;0.5432;0.5602;0.5875;0.6591;1"
+        dur="44s" repeatCount="indefinite"/>
+
+      <!-- Floor ambient shadow under entire 5.2 rig -->
+      <ellipse cx="613" cy="149" rx="194" ry="4" fill="#F59E0B" fill-opacity="0.12">
+        <animate attributeName="fill-opacity" values="0.08;0.08;0.08;0.34;0.14;0.24;0.08;0.08" keyTimes="0;0.3182;0.4614;0.4716;0.5125;0.5568;0.6591;1" dur="44s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- ====== SLEEK MEDIA DESK (x=520..704, tabletop y=114, floor y=148) ====== -->
+      <rect x="526" y="119" width="172" height="29" fill="url(#a2-deskHolo)"/>
+      <rect x="526" y="118" width="6" height="30" rx="1.5" fill="#21262D" stroke="#30363D" stroke-width="0.8"/>
+      <rect x="692" y="118" width="6" height="30" rx="1.5" fill="#21262D" stroke="#30363D" stroke-width="0.8"/>
+      <rect x="530" y="135" width="164" height="4" rx="1.5" fill="#161B22" stroke="#30363D" stroke-width="0.9"/>
+      <rect x="520" y="113" width="184" height="6" rx="2.5" fill="url(#a2-deskTopGrad)" stroke="#484F58" stroke-width="1.1"/>
+      <line x1="524" y1="119.5" x2="700" y2="119.5" stroke="#58A6FF" stroke-width="1.3" stroke-opacity="0.55" filter="url(#a2-glowSm)">
+        <animate attributeName="stroke" values="#58A6FF;#58A6FF;#58A6FF;#F59E0B;#F85149;#F59E0B;#58A6FF;#58A6FF" keyTimes="0;0.3182;0.4000;0.4137;0.4648;0.5296;0.6591;1" dur="44s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- ====== 1. LEFT SUBWOOFER (x=420, y=64, 52x86) — 6/8 BASS SHAKE! ====== -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 0;-4.5 -2.2;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;-3.2 -1.6;1.5 0;-1.6 -0.8;-3 -1.4;1.2 0;-1.4 -0.6;0 0;0 0;0 0" keyTimes="0;0.3182;0.4631;0.4648;0.4696;0.4726;0.4757;0.4801;0.4829;0.4852;0.4900;0.4931;0.4961;0.5006;0.5033;0.5057;0.5105;0.5135;0.5166;0.5210;0.5238;0.5261;0.5309;0.5340;0.5371;0.5415;0.5442;0.5466;0.5514;0.5544;0.5575;0.5619;0.5647;0.5671;0.5718;0.5749;0.5780;0.5824;0.5851;0.5875;0.5923;0.5954;0.5984;0.6029;0.6056;0.6080;0.6127;0.6158;0.6189;0.6233;0.6260;0.6318;0.6591;1" dur="44s" repeatCount="indefinite"/>
+        <svg x="420" y="64" width="52" height="86" viewBox="0 0 160 260">
+          <use href="#a2-subwoofer-unit"/>
+        </svg>
+      </g>
+
+      <!-- ====== 2. LEFT TOWER SPEAKER (x=474, y=34, 46x116 — TALL!) ====== -->
+      <svg x="474" y="34" width="46" height="116" viewBox="0 0 120 280" preserveAspectRatio="none">
+        <use href="#a2-tower-unit"/>
+      </svg>
+
+      <!-- ====== 3. LEFT SURROUND SPEAKER ON DESK (x=521, y=84, 24x31) ====== -->
+      <svg x="521" y="84" width="24" height="31" viewBox="0 0 100 130">
+        <use href="#a2-surround-unit"/>
+      </svg>
+
+      <!-- ====== 4. RIGHT SURROUND SPEAKER ON DESK (x=679, y=84, 24x31) ====== -->
+      <svg x="679" y="84" width="24" height="31" viewBox="0 0 100 130">
+        <use href="#a2-surround-unit"/>
+      </svg>
+
+      <!-- ====== 5. SAMSUNG RECEIVER PLAYER ON DESK (x=546, y=92, 132x22) ====== -->
+      <svg x="546" y="92" width="132" height="22" viewBox="0 0 920 135">
+        <rect x="62" y="113" width="56" height="6" rx="2.5" fill="#070809"/>
+        <rect x="802" y="113" width="56" height="6" rx="2.5" fill="#070809"/>
+        <rect x="20" y="15" width="880" height="99" rx="5.5" fill="#0c0d10" stroke="#4b5260" stroke-width="1.3"/>
+        <line x1="25" y1="16" x2="895" y2="16" stroke="rgba(255,255,255,0.42)" stroke-width="1" stroke-linecap="round"/>
+        <path d="M 21 19 Q 21 16 24 16 L 896 16 Q 899 16 899 19 L 899 79 L 21 79 Z" fill="url(#a2-sam-gloss)"/>
+        <rect x="21" y="36" width="878" height="3.2" fill="#030304"/>
+        <rect x="22" y="33.5" width="292" height="8.5" rx="2" fill="url(#a2-sam-slot)" stroke="#23262d" stroke-width="0.8"/>
+        <rect x="26" y="36.2" width="284" height="3" rx="0.8" fill="#181a1f"/>
+        <text x="42" y="62.5" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="800" font-size="13.5" letter-spacing="2.2" fill="#c7cedb">SAMSUNG</text>
+        <rect x="382" y="44" width="136" height="29" rx="3.5" fill="#050709" stroke="#313642" stroke-width="1"/>
+        <g filter="url(#a2-sam-vfd-glow)">
+          <text x="450" y="63.5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-weight="700" font-size="14.5" letter-spacing="2.4" fill="#46e8c8">AUX 1
+            <animate attributeName="opacity" values="1;1;1;0;0;0" keyTimes="0;0.3182;0.4000;0.4068;0.6591;1" dur="44s" repeatCount="indefinite"/>
+          </text>
+          <text x="450" y="63.5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-weight="800" font-size="14.5" letter-spacing="2" fill="#f59e0b" opacity="0">VOL 99
+            <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.4000;0.4068;0.6284;0.6421;0.6591;1" dur="44s" repeatCount="indefinite"/>
+          </text>
+        </g>
+        <polygon points="383,45 456,45 426,72 383,72" fill="url(#a2-sam-vfd-glass)"/>
+        <g transform="translate(566, 51)" opacity="0.95">
+          <rect x="0" y="0" width="18" height="17" rx="3.5" fill="rgba(255,255,255,0.06)" stroke="#4c5260" stroke-width="0.8"/>
+          <path d="M 5.5 9.5 L 9 5 L 12.5 9.5 Z" fill="#d8dee8"/>
+          <rect x="38" y="0" width="18" height="17" rx="3.5" fill="rgba(255,255,255,0.06)" stroke="#4c5260" stroke-width="0.8"/>
+          <rect x="76" y="0" width="18" height="17" rx="3.5" fill="rgba(255,255,255,0.06)" stroke="#4c5260" stroke-width="0.8"/>
+          <rect x="114" y="0" width="18" height="17" rx="3.5" fill="rgba(255,255,255,0.06)" stroke="#4c5260" stroke-width="0.8"/>
+          <path d="M 119 5.2 L 123.5 8.5 L 119 11.8 Z" fill="#46e8c8"/>
+        </g>
+        <rect x="728" y="41" width="126" height="36" rx="2.5" fill="url(#a2-sam-curved)" stroke="#2c3038" stroke-width="0.9"/>
+        <rect x="862" y="41" width="32" height="36" rx="2.5" fill="#121419" stroke="#3c414d" stroke-width="0.9"/>
+        <polygon points="155,16 300,16 258,79 115,79" fill="url(#a2-sam-sheen)"/>
+        <path d="M 21 79 L 899 79 L 896 111 Q 895 113 891 113 L 29 113 Q 25 113 24 111 Z" fill="url(#a2-sam-matte)"/>
+        <g clip-path="url(#a2-sam-face-clip)" pointer-events="none">
+          <g class="sam-shine"><polygon points="0,12 110,12 60,118 -50,118" fill="url(#a2-sam-sweep-grad)"/></g>
+        </g>
+      </svg>
+
+      <!-- ====== 6. CENTER SPEAKER ON TOP OF RECEIVER (x=582, y=66, 60x30) ====== -->
+      <svg x="582" y="66" width="60" height="30" viewBox="0 0 200 100">
+        <rect x="10" y="15" width="180" height="70" rx="8" fill="url(#a2-cen-lacquer)" stroke="url(#a2-cen-rim)" stroke-width="2"/>
+        <rect x="13" y="18" width="174" height="64" rx="5.5" fill="url(#a2-cen-mesh)" stroke="rgba(255,255,255,0.14)" stroke-width="1.2"/>
+        <rect x="13" y="18" width="174" height="64" rx="5.5" fill="url(#a2-cen-mesh-depth)"/>
+        <circle cx="45" cy="50" r="15.5" fill="url(#a2-cen-side-cone)" stroke="rgba(255,255,255,0.22)" stroke-width="1.1"/>
+        <circle cx="155" cy="50" r="15.5" fill="url(#a2-cen-side-cone)" stroke="rgba(255,255,255,0.22)" stroke-width="1.1"/>
+        <circle cx="100" cy="50" r="24.5" fill="url(#a2-cen-waveguide)" stroke="rgba(255,255,255,0.24)" stroke-width="1.3"/>
+        <circle cx="100" cy="50" r="15.2" fill="url(#a2-cen-amber-orb)" filter="url(#a2-cen-audio-glow)"/>
+        <ellipse cx="94.5" cy="44.5" rx="4.6" ry="2.2" transform="rotate(-32 94.5 44.5)" fill="#ffffff" opacity="0.80"/>
+        <g clip-path="url(#a2-cen-body-clip)" pointer-events="none">
+          <polygon points="10,15 104,15 72,85 10,85" fill="url(#a2-cen-gloss-static)"/>
+          <g class="cen-shine"><polygon points="0,10 38,10 -10,90 -48,90" fill="url(#a2-cen-sweep-grad)"/></g>
+        </g>
+      </svg>
+
+      <!-- ====== 7. RIGHT TOWER SPEAKER (x=704, y=34, 46x116 — TALL!) ====== -->
+      <svg x="704" y="34" width="46" height="116" viewBox="0 0 120 280" preserveAspectRatio="none">
+        <use href="#a2-tower-unit"/>
+      </svg>
+
+      <!-- ====== 8. RIGHT SUBWOOFER (x=752, y=64, 52x86) — 6/8 BASS SHAKE! ====== -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 0;4.5 -2.2;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;3.2 -1.6;-1.5 0;1.6 -0.8;3 -1.4;-1.2 0;1.4 -0.6;0 0;0 0;0 0" keyTimes="0;0.3182;0.4631;0.4648;0.4696;0.4726;0.4757;0.4801;0.4829;0.4852;0.4900;0.4931;0.4961;0.5006;0.5033;0.5057;0.5105;0.5135;0.5166;0.5210;0.5238;0.5261;0.5309;0.5340;0.5371;0.5415;0.5442;0.5466;0.5514;0.5544;0.5575;0.5619;0.5647;0.5671;0.5718;0.5749;0.5780;0.5824;0.5851;0.5875;0.5923;0.5954;0.5984;0.6029;0.6056;0.6080;0.6127;0.6158;0.6189;0.6233;0.6260;0.6318;0.6591;1" dur="44s" repeatCount="indefinite"/>
+        <svg x="752" y="64" width="52" height="86" viewBox="0 0 160 260">
+          <use href="#a2-subwoofer-unit"/>
+        </svg>
+      </g>
+
+      <!-- Mini Equalizer Bars above Center Speaker (bursts to life at t=0.43!) -->
+      <g opacity="0">
+        <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.3182;0.4631;0.4682;0.6284;0.6591;1" dur="44s" repeatCount="indefinite"/>
+        <rect x="594" y="55" width="4" height="8" rx="1.5" fill="#F59E0B">
+          <animate attributeName="height" values="4;13;5;15;4" dur="0.32s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="59;50;58;48;59" dur="0.32s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="602" y="53" width="4" height="10" rx="1.5" fill="#58A6FF">
+          <animate attributeName="height" values="12;4;15;6;12" dur="0.28s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="51;59;48;57;51" dur="0.28s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="610" y="51" width="4" height="12" rx="1.5" fill="#F59E0B">
+          <animate attributeName="height" values="6;16;4;14;6" dur="0.25s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="57;47;59;49;57" dur="0.25s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="618" y="54" width="4" height="9" rx="1.5" fill="#F85149">
+          <animate attributeName="height" values="13;5;15;4;13" dur="0.30s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="50;58;48;59;50" dur="0.30s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="626" y="56" width="4" height="7" rx="1.5" fill="#58A6FF">
+          <animate attributeName="height" values="5;12;6;14;5" dur="0.35s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="58;51;57;49;58" dur="0.35s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       POINT-BLANK SUBWOOFER BASS PUNCH! (Blasts from Left Sub x=426!)
+       Hits him RIGHT IN THE FACE while he's bent down looking at it!
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;0.9;0;0;0" keyTimes="0;0.3182;0.4631;0.4682;0.4955;0.5091;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="424 102;424 102;424 102;165 102;105 102;105 102;105 102"
+        keyTimes="0;0.3182;0.4631;0.4955;0.5091;0.6591;1"
+        dur="44s" repeatCount="indefinite"/>
+      <path d="M0 -34 Q-24 0 0 34" stroke="#F59E0B" stroke-width="5" stroke-linecap="round" fill="none" filter="url(#a2-glowMd)"/>
+      <path d="M14 -24 Q-4 0 14 24" stroke="#F85149" stroke-width="3" stroke-linecap="round" fill="none" filter="url(#a2-glowSm)"/>
+      <path d="M26 -14 Q14 0 26 14" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;0.9;0;0;0" keyTimes="0;0.3182;0.4784;0.4852;0.5193;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="424 102;424 102;424 102;195 102;195 102;195 102"
+        keyTimes="0;0.3182;0.4784;0.5193;0.6591;1"
+        dur="44s" repeatCount="indefinite"/>
+      <path d="M0 -28 Q-18 0 0 28" stroke="#58A6FF" stroke-width="3" stroke-linecap="round" fill="none" filter="url(#a2-glowSm)"/>
+    </g>
+  </g>
+
+  <!-- Point-blank BOOM impact flash at Left Sub -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.4648;0.4699;0.4921;0.5023;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <text x="392" y="56" fill="#F59E0B" font-family="'Fira Code', monospace" font-size="16" font-weight="900"
+      text-anchor="middle" filter="url(#a2-glowMd)">💥 BOOM!!</text>
+  </g>
+
+
+  <!-- ===================================================
+       1. WALKING STICKMAN (x=72 -> x=392, floor y=148, t=0.00-0.21)
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.3182;0.3284;0.3864;0.3915;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="72 148;72 148;72 148;392 148;392 148;72 148;72 148"
+        keyTimes="0;0.3182;0.3284;0.3881;0.6455;0.6591;1"
+        dur="44s" repeatCount="indefinite"
+        calcMode="spline" keySplines="0 0 1 1;0 0 1 1;0.22 0.05 0.68 1;0 0 1 1;0 0 1 1;0 0 1 1"/>
+      <ellipse cx="0" cy="1.5" rx="14" ry="2.5" fill="#58A6FF" fill-opacity="0.14"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 -3;0 0" dur="0.66s" repeatCount="indefinite"/>
+        <!-- Far Arm -->
+        <g transform="translate(2, -64)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="26;-28;26" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="15" stroke="#6E7681" stroke-width="2.4" stroke-linecap="round"/>
+            <g transform="translate(0, 15)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="-12;-42;-12" dur="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="14" stroke="#6E7681" stroke-width="2.2" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <!-- Far Leg -->
+        <g transform="translate(0, -39)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-26;28;-26" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="20" stroke="#1F6FEB" stroke-width="2.6" stroke-linecap="round"/>
+            <g transform="translate(0, 20)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="8;44;8" dur="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="19" stroke="#1F6FEB" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="-1" y1="19" x2="7.5" y2="19" stroke="#388BFD" stroke-width="2.4" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <!-- Torso + Head -->
+        <line x1="0" y1="-39" x2="2" y2="-65" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+        <g transform="translate(3, -76)">
+          <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#a2-glowSm)"/>
+          <rect x="2.5" y="-2.5" width="5.5" height="2.6" rx="1.3" fill="#58A6FF"/>
+          <circle cx="6.2" cy="-1.2" r="0.8" fill="#FFFFFF"/>
+        </g>
+        <!-- Near Leg -->
+        <g transform="translate(0, -39)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="28;-26;28" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="20" stroke="#58A6FF" stroke-width="2.8" stroke-linecap="round"/>
+            <g transform="translate(0, 20)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="44;8;44" dur="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="19" stroke="#58A6FF" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="-1" y1="19" x2="8" y2="19" stroke="#79C0FF" stroke-width="2.5" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <!-- Near Arm -->
+        <g transform="translate(2, -64)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-28;26;-28" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="15" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+            <g transform="translate(0, 15)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="-42;-12;-42" dur="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="14" stroke="#C9D1D9" stroke-width="2.3" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       2. CRANK VOLUME UP (t=0.205-0.295) -> THEN BEND DOWN & PEER AT SUBWOOFER! (t=0.295-0.435)
+       Single continuous stickman at x=392 who smoothly bends forward toward Left Sub!
+  =================================================== -->
+  <g transform="translate(392, 148)" opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.3881;0.3915;0.4648;0.4682;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <ellipse cx="0" cy="1.5" rx="15" ry="2.5" fill="#F59E0B" fill-opacity="0.15"/>
+
+    <!-- Slightly bent standing legs (crouches slightly as he bends to look at subwoofer) -->
+    <path d="M-2 -38 L-7 -19 L-6 0 L2 0" stroke="#1F6FEB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M2 -38 L9 -19 L6 0 L14 0" stroke="#58A6FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <!-- UPPER BODY: stands upright to click remote (t=0.21-0.29), then BENDS WAY FORWARD (rotate 46 deg) to peer right into Left Subwoofer! -->
+    <g transform="translate(0, -38)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate"
+          values="2;2;2;4;46;49;46;46;46"
+          keyTimes="0;0.3182;0.3932;0.4154;0.4307;0.4477;0.4648;0.6591;1"
+          dur="44s" repeatCount="indefinite"
+          calcMode="spline"
+          keySplines="0 0 1 1;0 0 1 1;0.4 0 0.6 1;0.3 0 0.2 1;0.4 0 0.6 1;0.4 0 0.6 1;0 0 1 1;0 0 1 1"/>
+
+        <!-- Torso -->
+        <line x1="0" y1="0" x2="0" y2="-26" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+
+        <!-- Back arm resting on knee/hip when leaning -->
+        <path d="M0 -24 L-7 -10 L-2 2" stroke="#6E7681" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+        <!-- Head (tilts up slightly while bent over so he stares directly into the subwoofer cone!) -->
+        <g transform="translate(1, -37)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="0;0;0;0;-26;-22;-26;-26;-26"
+              keyTimes="0;0.3182;0.3932;0.4154;0.4307;0.4477;0.4648;0.6591;1"
+              dur="44s" repeatCount="indefinite"/>
+            <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#a2-glowSm)">
+              <animate attributeName="stroke" values="#58A6FF;#58A6FF;#58A6FF;#F59E0B;#F59E0B;#F59E0B" keyTimes="0;0.3182;0.4137;0.4307;0.6591;1" dur="44s" repeatCount="indefinite"/>
+            </circle>
+            <!-- Squinting curious visor -->
+            <rect x="2.5" y="-2.4" width="5.6" height="2.4" rx="1.2" fill="#F59E0B"/>
+            <circle cx="6.2" cy="-1.2" r="0.8" fill="#FFFFFF"/>
+          </g>
+        </g>
+
+        <!-- Front arm: aims remote to crank VOL 99 (t=0.22-0.28), then rests on knee while peering closely! -->
+        <g transform="translate(0, -24)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="-20;-20;-88;-88;-18;-18;-18"
+              keyTimes="0;0.3182;0.3966;0.4137;0.4307;0.6591;1"
+              dur="44s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="15" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="0" y1="15" x2="6" y2="27" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
+            <!-- Tiny remote control in hand while pressing vol+ -->
+            <rect x="4" y="25" width="7" height="3" rx="1" fill="#484F58" stroke="#79C0FF" stroke-width="0.6">
+              <animate attributeName="opacity" values="0;0;1;1;0;0;0" keyTimes="0;0.3182;0.3932;0.4137;0.4239;0.6591;1" dur="44s" repeatCount="indefinite"/>
+            </rect>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- Curious "?" floating above his bent head while inspecting subwoofer! -->
+    <text x="18" y="-66" fill="#F59E0B" font-family="'Fira Code', monospace" font-size="13" font-weight="900" filter="url(#a2-glowSm)" opacity="0">?
+      <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.4273;0.4341;0.4580;0.4648;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+
+  <!-- ===================================================
+       3. LAUNCHED FLYING BACKWARD BY SUB PUNCH! (400 -> 125, t=0.435-0.64)
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.4648;0.4682;0.5347;0.5398;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="400 108;400 108;400 108;265 60;175 94;125 134;125 134;125 134"
+        keyTimes="0;0.3182;0.4665;0.4921;0.5159;0.5364;0.6591;1"
+        dur="44s" repeatCount="indefinite"
+        calcMode="spline" keySplines="0 0 1 1;0 0 1 1;0.18 0.1 0.45 1;0.4 0 0.8 0.8;0.3 0 0.5 1;0 0 1 1;0 0 1 1"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate"
+          values="35;35;35;-140;-255;-270;-270;-270" keyTimes="0;0.3182;0.4665;0.4921;0.5193;0.5364;0.6591;1" dur="44s" repeatCount="indefinite"/>
+        <line x1="16" y1="-12" x2="40" y2="-12" stroke="#F59E0B" stroke-width="1.8" stroke-opacity="0.75" stroke-linecap="round"/>
+        <line x1="18" y1="6" x2="44" y2="6" stroke="#F85149" stroke-width="1.6" stroke-opacity="0.65" stroke-linecap="round"/>
+        <line x1="0" y1="12" x2="0" y2="-14" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+        <circle cx="0" cy="-25" r="9.5" fill="#0D1117" stroke="#FF7B72" stroke-width="2.3" filter="url(#a2-glowSm)"/>
+        <circle cx="4" cy="-25" r="2.8" fill="#FF7B72"/>
+        <path d="M0 -13 L-14 -24 L-22 -16" stroke="#E6EDF3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M0 -13 L15 -22 L22 -12" stroke="#8B949E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M0 12 L-13 24 L-22 18" stroke="#58A6FF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M0 12 L14 23 L22 30" stroke="#1F6FEB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       4. KNOCKED OUT / DIZZY ON FLOOR (x=125, y=148)
+  =================================================== -->
+  <g transform="translate(125, 148)" opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.5347;0.5398;0.6284;0.6421;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 -6;0 -6;0 -6;0 0;0 -2;0 0;0 0;0 0" keyTimes="0;0.3182;0.5364;0.5415;0.5466;0.5517;0.6591;1" dur="44s" repeatCount="indefinite"/>
+      <ellipse cx="4" cy="1.5" rx="36" ry="2.8" fill="#F59E0B" fill-opacity="0.14"/>
+      <path d="M12 -4 L34 -3 L36 -10" stroke="#1F6FEB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M12 -4 L24 -16 L32 -2 L39 -2" stroke="#58A6FF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <line x1="-14" y1="-5" x2="12" y2="-4" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+      <path d="M-11 -5 L-4 -16 L4 -14" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="-25" cy="-10" r="9.5" fill="#0D1117" stroke="#F59E0B" stroke-width="2.3" filter="url(#a2-glowSm)"/>
+      <path d="M-27 -13 L-23 -9 M-23 -13 L-27 -9" stroke="#FF7B72" stroke-width="1.6" stroke-linecap="round"/>
+      <!-- Dizzy stars -->
+      <g transform="translate(-25, -26)">
+        <ellipse cx="0" cy="0" rx="14" ry="4" fill="none" stroke="#F59E0B" stroke-width="0.8" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+        <text x="-14" y="2" fill="#F59E0B" font-size="9" font-weight="900">✦
+          <animate attributeName="x" values="-14;14;-14" dur="1.4s" repeatCount="indefinite"/>
+        </text>
+        <text x="14" y="2" fill="#58A6FF" font-size="8" font-weight="900">★
+          <animate attributeName="x" values="14;-14;14" dur="1.4s" repeatCount="indefinite"/>
+        </text>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       5. FUNNY THOUGHT BUBBLES
+  =================================================== -->
+  <!-- Bubble 1: Volume MAX (t=0.21-0.29) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.3898;0.3966;0.4137;0.4205;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <circle cx="384" cy="60" r="2.2" fill="#161B22" stroke="#58A6FF" stroke-width="1.2"/>
+    <circle cx="376" cy="52" r="3" fill="#161B22" stroke="#58A6FF" stroke-width="1.2"/>
+    <rect x="242" y="22" width="134" height="26" rx="11" fill="#161B22" stroke="#58A6FF" stroke-width="1.3" filter="url(#a2-glowSm)"/>
+    <text x="309" y="39" fill="#E6EDF3" font-family="Inter, system-ui, sans-serif"
+      font-size="10.2" font-weight="700" text-anchor="middle">"Volume: MAX! 🔊"</text>
+  </g>
+
+  <!-- Bubble 2: Bending down checking the sub! (t=0.31-0.425) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.4239;0.4307;0.4597;0.4648;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <circle cx="390" cy="68" r="2.2" fill="#161B22" stroke="#F59E0B" stroke-width="1.2"/>
+    <circle cx="380" cy="60" r="3" fill="#161B22" stroke="#F59E0B" stroke-width="1.2"/>
+    <rect x="216" y="28" width="166" height="26" rx="11" fill="#161B22" stroke="#F59E0B" stroke-width="1.3" filter="url(#a2-glowSm)"/>
+    <text x="299" y="45" fill="#FDE68A" font-family="Inter, system-ui, sans-serif"
+      font-size="10.2" font-weight="700" text-anchor="middle">"Wait... is it even on? 🤔"</text>
+  </g>
+
+  <!-- Bubble 3: Launched flying! (t=0.45-0.62) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.4716;0.4784;0.5227;0.5330;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <rect x="182" y="20" width="144" height="26" rx="11" fill="#2A1215" stroke="#F85149" stroke-width="1.3" filter="url(#a2-glowSm)"/>
+    <text x="254" y="37" fill="#FF7B72" font-family="Inter, system-ui, sans-serif"
+      font-size="10.5" font-weight="800" text-anchor="middle">"WHOAAAA!! 🔊💨"</text>
+  </g>
+
+  <!-- Bubble 4: Knocked out on floor (t=0.68-0.91) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0;0" keyTimes="0;0.3182;0.5500;0.5602;0.6216;0.6318;0.6591;1" dur="44s" repeatCount="indefinite"/>
+    <circle cx="102" cy="106" r="2.2" fill="#161B22" stroke="#F59E0B" stroke-width="1.2"/>
+    <circle cx="108" cy="98" r="3" fill="#161B22" stroke="#F59E0B" stroke-width="1.2"/>
+    <rect x="66" y="66" width="174" height="26" rx="11" fill="#161B22" stroke="#F59E0B" stroke-width="1.3" filter="url(#a2-glowSm)"/>
+    <text x="153" y="83" fill="#FDE68A" font-family="Inter, system-ui, sans-serif"
+      font-size="10" font-weight="800" text-anchor="middle">"Yep... definitely on 😵‍💫🎶"</text>
+  </g>
+
+  </g>
+  <!-- ==================== ACT: a3 ==================== -->
+  <g opacity="0" transform="translate(0, 10)">
+    <animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.6591;0.6631;1" dur="44s" repeatCount="indefinite"/>
+
+
+  <!-- Watermark -->
+  <text x="425" y="86" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"
+    font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="900"
+    text-anchor="middle" dominant-baseline="central" letter-spacing="0.2em">CHAMATHZ AFK</text>
+
+  <!-- Top-left Status Pill -->
+  <g transform="translate(24, 15)">
+    <rect width="174" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="11" cy="10" r="3.2" fill="#58A6FF">
+      <animate attributeName="fill" values="#58A6FF;#58A6FF;#58A6FF;#2EA043;#A371F7;#A371F7" keyTimes="0;0.6591;0.7409;0.7546;0.8296;1.0000" dur="44s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="21" y="13.8" fill="#8B949E" font-family="'Fira Code', monospace"
+      font-size="8.5" font-weight="600" letter-spacing="0.04em">AFK_SIMULATOR // LIVE</text>
+  </g>
+
+  <!-- Top-right Mode Pill -->
+  <g transform="translate(698, 15)">
+    <rect width="128" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1">
+      <animate attributeName="stroke" values="#30363D;#30363D;#30363D;#2EA043;#A371F7;#30363D" keyTimes="0;0.6591;0.7443;0.7546;0.8364;1.0000" dur="44s" repeatCount="indefinite"/>
+    </rect>
+    <text x="64" y="13.8" fill="#58A6FF" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="600" text-anchor="middle">
+      PC: STANDBY
+      <animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0;0.6591;0.7443;0.7511;1.0000" dur="44s" repeatCount="indefinite"/>
+    </text>
+    <text x="64" y="13.8" fill="#7EE787" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="700" text-anchor="middle" opacity="0">
+      PC: COMPILING...
+      <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.6591;0.7443;0.7546;0.8296;0.8364;1.0000" dur="44s" repeatCount="indefinite"/>
+    </text>
+    <text x="64" y="13.8" fill="#D2A8FF" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="700" text-anchor="middle" opacity="0">
+      DEV: SLEEPING 😴
+      <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.6591;0.8296;0.8364;0.9693;0.9830;1.0000" dur="44s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!--
+  ==============================================================
+  MASTER TIMELINE: dur="15s"
+  0.00 - 0.03 : Fade in (Bed on left, Desk + OFF PC on right)
+  0.03 - 0.22 : Stickman walks right (x=72 -> x=468) to the Desk
+  0.22 - 0.30 : Turns ON PC / Laptop on desk -> PC lights up & compiles!
+  0.30 - 0.44 : Walks back LEFT (x=468 -> x=396) to the Bed
+  0.44 - 0.50 : Hops/flops onto the Bed (mattress squishes!)
+  0.50 - 0.91 : Sleeping peacefully on Bed (Zzz) while PC keeps building!
+  0.91 - 0.96 : Smooth fade-out & reset
+  ==============================================================
+  -->
+
+  <!-- ===================================================
+       SCENE PROP 1: COZY CYBER BED (Left: x=208..396, floor y=138)
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6591;0.6693;0.9693;0.9864;1.0000" dur="44s" repeatCount="indefinite"/>
+
+    <!-- Floor shadow + legs -->
+    <ellipse cx="302" cy="139" rx="98" ry="3.2" fill="#1F6FEB" fill-opacity="0.14"/>
+    <rect x="214" y="128" width="6" height="10" rx="1.5" fill="#30363D"/>
+    <rect x="386" y="128" width="6" height="10" rx="1.5" fill="#30363D"/>
+
+    <!-- Mattress + frame (squishes 2.5px when stickman flops onto bed at t=0.49!) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 0;0 0;0 2.5;0 0;0 0"
+        keyTimes="0;0.6591;0.8227;0.8313;0.8415;1.0000"
+        dur="44s" repeatCount="indefinite"/>
+
+      <!-- Headboard on left -->
+      <rect x="208" y="78" width="12" height="52" rx="4" fill="#161B22" stroke="#30363D" stroke-width="1.6"/>
+      <!-- Soft sleep LED strip -->
+      <line x1="211" y1="84" x2="211" y2="112" stroke="#A371F7" stroke-width="2" stroke-linecap="round" filter="url(#a3-glowSm)">
+        <animate attributeName="stroke" values="#58A6FF;#A371F7;#58A6FF" dur="4s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- Footboard -->
+      <rect x="388" y="106" width="8" height="24" rx="3" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+      <!-- Frame -->
+      <rect x="212" y="120" width="182" height="10" rx="3" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+      <!-- Mattress -->
+      <rect x="218" y="110" width="172" height="11" rx="4" fill="#1B2230" stroke="#58A6FF" stroke-width="1.2" stroke-opacity="0.55"/>
+      <!-- Fluffy Pillow -->
+      <path d="M222 110 Q221 97 236 96 Q252 96 254 107 Q254 111 246 111 Z"
+        fill="#21262D" stroke="#79C0FF" stroke-width="1.2" stroke-opacity="0.65"/>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       SCENE PROP 2: CYBER DESK + PC / LAPTOP (Right: x=490..606, floor y=138)
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6591;0.6693;0.9693;0.9864;1.0000" dur="44s" repeatCount="indefinite"/>
+
+    <!-- Holo under-glow (lights up when PC turns ON!) -->
+    <rect x="496" y="98" width="102" height="40" fill="url(#a3-holoDesk)" opacity="0.2">
+      <animate attributeName="opacity" values="0.15;0.15;0.15;0.95;0.95;0.15" keyTimes="0;0.6591;0.7443;0.7546;0.9693;1.0000" dur="44s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Desk legs touching floor y=138 -->
+    <line x1="500" y1="98" x2="496" y2="138" stroke="#30363D" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="594" y1="98" x2="598" y2="138" stroke="#30363D" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="498" y1="126" x2="596" y2="126" stroke="#30363D" stroke-width="1.3"/>
+
+    <!-- Desk tabletop -->
+    <rect x="490" y="94" width="114" height="4.5" rx="2" fill="#161B22" stroke="#30363D" stroke-width="1.3">
+      <animate attributeName="stroke" values="#30363D;#30363D;#30363D;#58A6FF;#58A6FF;#30363D" keyTimes="0;0.6591;0.7443;0.7546;0.9693;1.0000" dur="44s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- PC / Laptop Screen Light Beam (OFF until t=0.26, then glows!) -->
+    <polygon points="544,90 555,61 462,50 462,94" fill="url(#a3-pcGlow)" opacity="0">
+      <animate attributeName="opacity" values="0;0;0;0.9;0.75;0.95;0.8;0" keyTimes="0;0.6591;0.7460;0.7546;0.8296;0.9045;0.9659;1.0000" dur="44s" repeatCount="indefinite"/>
+    </polygon>
+
+    <!-- Laptop / PC Base on Desk -->
+    <rect x="504" y="90.5" width="42" height="3.5" rx="1.5" fill="#C9D1D9"/>
+    <!-- Screen Lid (angled slightly left) -->
+    <line x1="544" y1="92" x2="555" y2="62" stroke="#E6EDF3" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- Display Strip: Dark when OFF, bright glowing cyan/green when ON! -->
+    <line x1="542.5" y1="90" x2="552.8" y2="63.5" stroke="#30363D" stroke-width="2.2" stroke-linecap="round" filter="url(#a3-glowSm)">
+      <animate attributeName="stroke"
+        values="#30363D;#30363D;#30363D;#58A6FF;#7EE787;#58A6FF;#7EE787;#30363D"
+        keyTimes="0;0.6591;0.7460;0.7546;0.8296;0.8977;0.9659;1.0000"
+        dur="44s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Power LED on PC -->
+    <circle cx="510" cy="92.2" r="1.3" fill="#484F58">
+      <animate attributeName="fill" values="#484F58;#484F58;#484F58;#2EA043;#2EA043;#484F58" keyTimes="0;0.6591;0.7460;0.7511;0.9693;1.0000" dur="44s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Coffee Mug on Desk (cooling off!) -->
+    <rect x="572" y="81" width="12" height="13" rx="2" fill="#161B22" stroke="#D18859" stroke-width="1.3"/>
+    <path d="M584 83.5 C589 83.5 589 91 584 91" stroke="#D18859" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -8" dur="2.5s" repeatCount="indefinite"/>
+      <path d="M576 80 Q574 75 577 71" stroke="#D18859" stroke-width="1" fill="none" stroke-linecap="round">
+        <animate attributeName="opacity" values="0;0.55;0" dur="2.5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- HOLOGRAPHIC "BUILDING..." HUD ABOVE PC (runs the whole time he sleeps!) -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.6591;0.7494;0.7580;0.9659;0.9795;1.0000" dur="44s" repeatCount="indefinite"/>
+      <rect x="498" y="34" width="106" height="23" rx="6" fill="#161B22" stroke="#58A6FF" stroke-width="1.1" filter="url(#a3-glowSm)"/>
+      <text x="506" y="44" fill="#79C0FF" font-family="'Fira Code', monospace" font-size="7.2" font-weight="700">BUILDING PROJECT...</text>
+      <!-- Progress bar track -->
+      <rect x="506" y="48.5" width="90" height="4" rx="2" fill="#0D1117"/>
+      <!-- Animated filling progress bar -->
+      <rect x="506" y="48.5" width="10" height="4" rx="2" fill="#2EA043">
+        <animate attributeName="width" values="6;6;6;28;56;78;86;86" keyTimes="0;0.6591;0.7511;0.8125;0.8807;0.9386;0.9693;1.0000" dur="44s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Floating </> particle rising from lonely working PC -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;0;0.9;0;0;0.9;0;0" keyTimes="0;0.6591;0.7750;0.7921;0.8364;0.8636;0.8841;0.9318;1.0000" dur="44s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="536 74;536 74;536 74;528 52;524 38;536 74;532 50;528 36;528 36" keyTimes="0;0.6591;0.7750;0.8091;0.8364;0.8636;0.8977;0.9318;1.0000" dur="44s" repeatCount="indefinite"/>
+      <text fill="#58A6FF" font-family="'Fira Code', monospace" font-size="9.5" font-weight="800" filter="url(#a3-glowSm)">&lt;/&gt;</text>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       1. WALKING RIGHT TO DESK (x=72 -> x=468, t=0.00-0.22)
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.6591;0.6693;0.7307;0.7358;1.0000" dur="44s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="72 138;72 138;72 138;468 138;468 138;72 138"
+        keyTimes="0;0.6591;0.6693;0.7324;0.9864;1.0000"
+        dur="44s" repeatCount="indefinite"
+        calcMode="spline" keySplines="0 0 1 1;0 0 1 1;0.22 0.05 0.72 1;0 0 1 1;0 0 1 1"/>
+
+      <ellipse cx="0" cy="1.5" rx="14" ry="2.5" fill="#58A6FF" fill-opacity="0.14"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -2.8;0 0;0 -2.8;0 0" dur="0.66s" repeatCount="indefinite"/>
+
+        <!-- Far Arm -->
+        <g transform="translate(2, -64)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="26;-28;26" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="15" stroke="#6E7681" stroke-width="2.4" stroke-linecap="round"/>
+            <g transform="translate(0, 15)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="-12;-42;-12" dur="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="14" stroke="#6E7681" stroke-width="2.2" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+
+        <!-- Far Leg -->
+        <g transform="translate(0, -39)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-26;28;-26" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="20" stroke="#1F6FEB" stroke-width="2.6" stroke-linecap="round"/>
+            <g transform="translate(0, 20)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="8;44;8" dur="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="19" stroke="#1F6FEB" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="-1" y1="19" x2="7.5" y2="19" stroke="#388BFD" stroke-width="2.4" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+
+        <!-- Torso + Head -->
+        <line x1="0" y1="-39" x2="2" y2="-65" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+        <g transform="translate(3, -76)">
+          <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#a3-glowSm)"/>
+          <rect x="2.5" y="-2.2" width="5.5" height="2.4" rx="1.2" fill="#58A6FF"/>
+          <circle cx="6.2" cy="-1" r="0.8" fill="#FFFFFF"/>
+        </g>
+
+        <!-- Near Leg -->
+        <g transform="translate(0, -39)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="28;-26;28" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="20" stroke="#58A6FF" stroke-width="2.8" stroke-linecap="round"/>
+            <g transform="translate(0, 20)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="44;8;44" dur="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="19" stroke="#58A6FF" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="-1" y1="19" x2="8" y2="19" stroke="#79C0FF" stroke-width="2.5" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+
+        <!-- Near Arm -->
+        <g transform="translate(2, -64)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate" values="-28;26;-28" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="15" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+            <g transform="translate(0, 15)">
+              <g>
+                <animateTransform attributeName="transform" type="rotate" values="-42;-12;-42" dur="0.66s" repeatCount="indefinite"/>
+                <line x1="0" y1="0" x2="0" y2="14" stroke="#C9D1D9" stroke-width="2.3" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       2. TURN ON PC POSE AT DESK (x=468, y=138, t=0.215-0.305)
+       Leans forward and presses key on laptop!
+  =================================================== -->
+  <g transform="translate(468, 138)" opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.6591;0.7324;0.7358;0.7597;0.7648;1.0000" dur="44s" repeatCount="indefinite"/>
+    <ellipse cx="0" cy="1.5" rx="13" ry="2.4" fill="#58A6FF" fill-opacity="0.16"/>
+    <!-- Legs planted -->
+    <path d="M0 -39 L-5 -20 L-6 0 L2 0" stroke="#1F6FEB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M0 -39 L6 -20 L5 0 L13 0" stroke="#58A6FF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <!-- Leaning torso toward desk -->
+    <line x1="0" y1="-39" x2="7" y2="-63" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M7 -62 L-2 -47 L1 -35" stroke="#6E7681" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <!-- Head looking down at laptop -->
+    <g transform="translate(10, -73)">
+      <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#a3-glowSm)"/>
+      <rect x="2.5" y="-1.5" width="5.5" height="2.4" rx="1.2" fill="#7EE787"/>
+      <circle cx="6.2" cy="-0.3" r="0.8" fill="#FFFFFF"/>
+    </g>
+    <!-- Arm reaches down to tap laptop key at (468+42, 138-46) = (510, 92)! -->
+    <g transform="translate(7, -62)">
+      <g>
+        <animateTransform attributeName="transform" type="rotate"
+          values="-25;-25;-25;-58;-50;-25" keyTimes="0;0.6591;0.7341;0.7460;0.7546;1.0000" dur="44s" repeatCount="indefinite"/>
+        <line x1="0" y1="0" x2="0" y2="18" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="0" y1="18" x2="12" y2="30" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       3. WALKING BACK LEFT TO BED (x=468 -> x=402, t=0.30-0.44)
+       Mirrored via scale(-1, 1) so he faces LEFT!
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.6591;0.7614;0.7648;0.8074;0.8125;1.0000" dur="44s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="468 138;468 138;468 138;402 138;402 138"
+        keyTimes="0;0.6591;0.7631;0.8091;1.0000"
+        dur="44s" repeatCount="indefinite"
+        calcMode="spline" keySplines="0 0 1 1;0 0 1 1;0.25 0.05 0.75 1;0 0 1 1"/>
+
+      <g transform="scale(-1, 1)">
+        <ellipse cx="0" cy="1.5" rx="13" ry="2.4" fill="#58A6FF" fill-opacity="0.14"/>
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="0 0;0 -2.4;0 0;0 -2.4;0 0" dur="0.68s" repeatCount="indefinite"/>
+          <!-- Far Arm -->
+          <g transform="translate(2, -64)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="24;-24;24" dur="0.68s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="15" stroke="#6E7681" stroke-width="2.4" stroke-linecap="round"/>
+              <g transform="translate(0, 15)">
+                <line x1="0" y1="0" x2="3" y2="14" stroke="#6E7681" stroke-width="2.2" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+          <!-- Far Leg -->
+          <g transform="translate(0, -39)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="-24;24;-24" dur="0.68s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="20" stroke="#1F6FEB" stroke-width="2.6" stroke-linecap="round"/>
+              <g transform="translate(0, 20)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" values="8;40;8" dur="0.68s" repeatCount="indefinite"/>
+                  <line x1="0" y1="0" x2="0" y2="19" stroke="#1F6FEB" stroke-width="2.4" stroke-linecap="round"/>
+                  <line x1="-1" y1="19" x2="7.5" y2="19" stroke="#388BFD" stroke-width="2.4" stroke-linecap="round"/>
+                </g>
+              </g>
+            </g>
+          </g>
+          <!-- Torso + Head -->
+          <line x1="0" y1="-39" x2="2" y2="-65" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+          <g transform="translate(3, -76)">
+            <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#a3-glowSm)"/>
+            <!-- Sleepy visor -->
+            <rect x="2.5" y="-1.6" width="5.5" height="1.6" rx="0.8" fill="#D2A8FF"/>
+          </g>
+          <!-- Near Leg -->
+          <g transform="translate(0, -39)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="24;-24;24" dur="0.68s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="20" stroke="#58A6FF" stroke-width="2.8" stroke-linecap="round"/>
+              <g transform="translate(0, 20)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate" values="40;8;40" dur="0.68s" repeatCount="indefinite"/>
+                  <line x1="0" y1="0" x2="0" y2="19" stroke="#58A6FF" stroke-width="2.5" stroke-linecap="round"/>
+                  <line x1="-1" y1="19" x2="8" y2="19" stroke="#79C0FF" stroke-width="2.5" stroke-linecap="round"/>
+                </g>
+              </g>
+            </g>
+          </g>
+          <!-- Near Arm -->
+          <g transform="translate(2, -64)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate" values="-24;24;-24" dur="0.68s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="15" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+              <g transform="translate(0, 15)">
+                <line x1="0" y1="0" x2="3" y2="14" stroke="#C9D1D9" stroke-width="2.3" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       4. DEAD ASLEEP ON THE BED! (t=0.44-0.95)
+       Hops onto bed (t=0.44-0.50), then snores peacefully!
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.6591;0.8091;0.8159;0.9693;0.9830;1.0000" dur="44s" repeatCount="indefinite"/>
+
+    <!-- Dive onto bed arc -> squish settle -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="55 -22;55 -22;55 -22;18 -26;0 2.5;0 0;0 0"
+        keyTimes="0;0.6591;0.8108;0.8210;0.8296;0.8398;1.0000"
+        dur="44s" repeatCount="indefinite"
+        calcMode="spline"
+        keySplines="0 0 1 1;0 0 1 1;0.25 0.1 0.5 1;0.4 0 0.2 1;0.3 0 0.6 1;0 0 1 1"/>
+
+      <!-- Head resting peacefully on the pillow (240, 100) -->
+      <g transform="translate(240, 100)">
+        <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#A371F7" stroke-width="2.2" filter="url(#a3-glowSm)"/>
+        <!-- Closed peaceful sleeping eye (curved U) -->
+        <path d="M-2 -1 Q1 2.2 4 -1" stroke="#D2A8FF" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+      </g>
+
+      <!-- Arm tucked cozily near pillow -->
+      <path d="M258 106 Q252 100 247 104" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round" fill="none"/>
+
+      <!-- Cozy Blanket covering sleeping body (rises & falls gently with breathing!) -->
+      <g>
+        <animateTransform attributeName="transform" type="translate"
+          values="0 0;0 -1.5;0 0" dur="2.8s" repeatCount="indefinite"
+          calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+        <path d="M254 105 Q295 96 346 102 Q374 105 386 111 L386 121 L252 121 Q248 112 254 105 Z"
+          fill="#161B22" stroke="#A371F7" stroke-width="1.4"/>
+        <!-- Subtle blanket fold line -->
+        <path d="M262 111 Q310 104 378 113" stroke="#D2A8FF" stroke-width="0.9" stroke-opacity="0.35" fill="none"/>
+      </g>
+
+      <!-- One lazy foot peeking out the blanket end! -->
+      <path d="M376 110 L384 104" stroke="#58A6FF" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+  </g>
+
+
+  <!-- ===================================================
+       5. FLOATING Zzz (Snoring peacefully while PC works!)
+  =================================================== -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;0.7;0;0" keyTimes="0;0.6591;0.8432;0.8602;0.9045;0.9216;1.0000" dur="44s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="244 86;244 86;244 86;254 64;262 42;262 42" keyTimes="0;0.6591;0.8432;0.8841;0.9216;1.0000" dur="44s" repeatCount="indefinite"/>
+    <text fill="#D2A8FF" font-family="'Fira Code', monospace" font-size="12" font-weight="900" filter="url(#a3-glowSm)">Zzz</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;0.95;0.6;0;0" keyTimes="0;0.6591;0.8977;0.9148;0.9523;0.9693;1.0000" dur="44s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="242 86;242 86;242 86;250 62;258 38;258 38" keyTimes="0;0.6591;0.8977;0.9352;0.9693;1.0000" dur="44s" repeatCount="indefinite"/>
+    <text fill="#79C0FF" font-family="'Fira Code', monospace" font-size="10" font-weight="800" filter="url(#a3-glowSm)">Zzz</text>
+  </g>
+
+
+  <!-- ===================================================
+       6. FUNNY THOUGHT BUBBLES
+  =================================================== -->
+  <!-- Bubble 1: "Starting the build... 💻" at desk (t=0.22-0.33) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.6591;0.7341;0.7409;0.7648;0.7716;1.0000" dur="44s" repeatCount="indefinite"/>
+    <circle cx="468" cy="54" r="2.2" fill="#161B22" stroke="#7EE787" stroke-width="1.2"/>
+    <circle cx="460" cy="47" r="3" fill="#161B22" stroke="#7EE787" stroke-width="1.2"/>
+    <rect x="304" y="18" width="154" height="26" rx="11" fill="#161B22" stroke="#7EE787" stroke-width="1.3" filter="url(#a3-glowSm)"/>
+    <text x="381" y="35" fill="#7EE787" font-family="Inter, system-ui, sans-serif"
+      font-size="10.2" font-weight="700" text-anchor="middle">"Starting the build... 💻"</text>
+  </g>
+
+  <!-- Bubble 2: "Build takes 20 mins anyway... 😴" on bed (t=0.54-0.90) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0" keyTimes="0;0.6591;0.8432;0.8534;0.9591;0.9693;1.0000" dur="44s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0 5;0 5;0 5;0 0;0 0;0 5;0 5" keyTimes="0;0.6591;0.8432;0.8534;0.9591;0.9693;1.0000" dur="44s" repeatCount="indefinite"/>
+    <circle cx="242" cy="78" r="2.2" fill="#161B22" stroke="#D2A8FF" stroke-width="1.2"/>
+    <circle cx="250" cy="70" r="3" fill="#161B22" stroke="#D2A8FF" stroke-width="1.2"/>
+    <rect x="256" y="40" width="194" height="26" rx="11" fill="#161B22" stroke="#D2A8FF" stroke-width="1.3" filter="url(#a3-glowSm)"/>
+    <text x="353" y="57" fill="#D2A8FF" font-family="Inter, system-ui, sans-serif"
+      font-size="10" font-weight="700" text-anchor="middle">"Build takes 20 mins anyway... 😴"</text>
+  </g>
+
+  </g>
+</svg>

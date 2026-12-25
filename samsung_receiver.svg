@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 135">
+  <defs>
+    <style>
+      .shine-sweep {
+        animation: sam-shine 5.2s cubic-bezier(0.25, 0.8, 0.25, 1) infinite;
+      }
+      @keyframes sam-shine {
+        0%, 58% { transform: translateX(-240px); opacity: 0; }
+        68% { opacity: 0.95; }
+        92% { opacity: 0.85; }
+        100% { transform: translateX(980px); opacity: 0; }
+      }
+    </style>
+
+    <linearGradient id="sam-gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#353a46" />
+      <stop offset="14%" stop-color="#14171d" />
+      <stop offset="46%" stop-color="#06070a" />
+      <stop offset="52%" stop-color="#2c313d" />
+      <stop offset="58%" stop-color="#090a0e" />
+      <stop offset="92%" stop-color="#161920" />
+      <stop offset="100%" stop-color="#282c36" />
+    </linearGradient>
+
+    <linearGradient id="sam-slot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5c6372" />
+      <stop offset="25%" stop-color="#a5adbd" />
+      <stop offset="55%" stop-color="#707787" />
+      <stop offset="85%" stop-color="#b4bccb" />
+      <stop offset="100%" stop-color="#555c69" />
+    </linearGradient>
+
+    <linearGradient id="sam-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="sam-matte" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#23262e" />
+      <stop offset="35%" stop-color="#16181e" />
+      <stop offset="100%" stop-color="#0d0e12" />
+    </linearGradient>
+
+    <linearGradient id="sam-curved" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#08090c" />
+      <stop offset="24%" stop-color="#404857" />
+      <stop offset="38%" stop-color="#161a21" />
+      <stop offset="84%" stop-color="#08090c" />
+      <stop offset="100%" stop-color="#22262e" />
+    </linearGradient>
+
+    <linearGradient id="sam-chrome" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d1d5db" />
+      <stop offset="50%" stop-color="#4b515c" />
+      <stop offset="100%" stop-color="#e5e7eb" />
+    </linearGradient>
+
+    <linearGradient id="sam-vfd-glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18" />
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.04" />
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="sam-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="sam-vfd-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="1.6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="sam-shadow" x="-5%" y="-12%" width="110%" height="135%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+
+    <clipPath id="sam-face-clip">
+      <rect x="20" y="15" width="880" height="99" rx="5.5" />
+    </clipPath>
+  </defs>
+
+  <!-- Rubber Isolation Feet -->
+  <rect x="62" y="113" width="56" height="6" rx="2.5" fill="#070809" />
+  <rect x="802" y="113" width="56" height="6" rx="2.5" fill="#070809" />
+
+  <g filter="url(#sam-shadow)">
+    <!-- Outer Glossy Chassis -->
+    <rect x="20" y="15" width="880" height="99" rx="5.5" fill="#0c0d10" stroke="#4b5260" stroke-width="1.3" />
+    <line x1="25" y1="16" x2="895" y2="16" stroke="rgba(255,255,255,0.42)" stroke-width="1" stroke-linecap="round" />
+
+    <!-- Piano-Black Upper Faceplate -->
+    <path d="M 21 19 Q 21 16 24 16 L 896 16 Q 899 16 899 19 L 899 79 L 21 79 Z" fill="url(#sam-gloss)" />
+
+    <!-- Upper Seam & Brushed Silver Slot Trim -->
+    <rect x="21" y="36" width="878" height="3.2" fill="#030304" />
+    <line x1="21" y1="39.5" x2="899" y2="39.5" stroke="#454a56" stroke-width="0.8" />
+    <rect x="22" y="33.5" width="292" height="8.5" rx="2" fill="url(#sam-slot)" stroke="#23262d" stroke-width="0.8" />
+    <rect x="26" y="36.2" width="284" height="3" rx="0.8" fill="#181a1f" />
+    <line x1="24" y1="34.2" x2="312" y2="34.2" stroke="rgba(255,255,255,0.45)" stroke-width="0.6" />
+
+    <!-- SAMSUNG Wordmark -->
+    <text x="42" y="62.5" font-family="ui-sans-serif, system-ui, sans-serif" font-weight="800" font-size="13.5" letter-spacing="2.2" fill="#c7cedb">SAMSUNG</text>
+
+    <!-- Center VFD Display + Glossy Glass Cover -->
+    <rect x="382" y="44" width="136" height="29" rx="3.5" fill="#050709" stroke="#313642" stroke-width="1" />
+    <g filter="url(#sam-vfd-glow)">
+      <text x="450" y="63.5" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-weight="700" font-size="14.5" letter-spacing="2.6" fill="#46e8c8">AUX 1</text>
+    </g>
+    <polygon points="383,45 456,45 426,72 383,72" fill="url(#sam-vfd-glass)" />
+
+    <!-- 4 Flush Capacitive Touch Icons -->
+    <g transform="translate(566, 51)" opacity="0.95">
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="18" height="17" rx="3.5" fill="rgba(255,255,255,0.06)" stroke="#4c5260" stroke-width="0.8" />
+        <path d="M 5.5 9.5 L 9 5 L 12.5 9.5 Z" fill="#d8dee8" />
+        <rect x="5.5" y="11" width="7" height="1.5" fill="#d8dee8" />
+      </g>
+      <g transform="translate(38, 0)">
+        <rect x="0" y="0" width="18" height="17" rx="3.5" fill="rgba(255,255,255,0.06)" stroke="#4c5260" stroke-width="0.8" />
+        <rect x="5" y="4.5" width="8" height="8" rx="1.2" fill="none" stroke="#d8dee8" stroke-width="1.1" />
+        <text x="9" y="10.8" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="6.8" fill="#d8dee8">F</text>
+      </g>
+      <g transform="translate(76, 0)">
+        <rect x="0" y="0" width="18" height="17" rx="3.5" fill="rgba(255,255,255,0.06)" stroke="#4c5260" stroke-width="0.8" />
+        <rect x="5.5" y="5" width="7" height="7" rx="1" fill="#d8dee8" />
+      </g>
+      <g transform="translate(114, 0)">
+        <rect x="0" y="0" width="18" height="17" rx="3.5" fill="rgba(255,255,255,0.06)" stroke="#4c5260" stroke-width="0.8" />
+        <path d="M 5 5.2 L 9.5 8.5 L 5 11.8 Z" fill="#d8dee8" />
+        <rect x="10.8" y="5.5" width="1.3" height="6" fill="#d8dee8" />
+        <rect x="13" y="5.5" width="1.3" height="6" fill="#d8dee8" />
+      </g>
+    </g>
+
+    <!-- Sculpted Curved Gloss Wave on Right -->
+    <g>
+      <rect x="728" y="41" width="126" height="36" rx="2.5" fill="url(#sam-curved)" stroke="#2c3038" stroke-width="0.9" />
+      <line x1="762" y1="42" x2="762" y2="76" stroke="#ffffff" stroke-width="1.5" opacity="0.26" />
+    </g>
+
+    <!-- Flush Power Button -->
+    <g transform="translate(862, 41)">
+      <rect x="0" y="0" width="32" height="36" rx="2.5" fill="#121419" stroke="#3c414d" stroke-width="0.9" />
+      <g transform="translate(16, 18)" stroke="#cdd3de" stroke-width="1.4" fill="none" stroke-linecap="round">
+        <path d="M -3.8 -3.2 A 5 5 0 1 0 3.8 -3.2" />
+        <line x1="0" y1="-5.5" x2="0" y2="-1" />
+      </g>
+    </g>
+
+    <!-- Static Sheen -->
+    <polygon points="155,16 300,16 258,79 115,79" fill="url(#sam-sheen)" />
+
+    <!-- Matte Charcoal Angled Lower Bevel -->
+    <path d="M 21 79 L 899 79 L 896 111 Q 895 113 891 113 L 29 113 Q 25 113 24 111 Z" fill="url(#sam-matte)" />
+    <line x1="21" y1="79" x2="899" y2="79" stroke="#050506" stroke-width="1.5" />
+    <line x1="21" y1="80.2" x2="899" y2="80.2" stroke="#3b404c" stroke-width="0.9" />
+
+    <!-- Left-Center Port / Sensor Lens -->
+    <g transform="translate(278, 96)">
+      <circle cx="0" cy="0" r="8.5" fill="#090a0c" stroke="#424754" stroke-width="1.2" />
+      <circle cx="0" cy="0" r="5" fill="#040405" />
+      <circle cx="-1.6" cy="-1.6" r="1.5" fill="#7c8ea8" opacity="0.85" />
+    </g>
+
+    <!-- Center-Right MIC 1 / MIC 2 / USB Pill Pod -->
+    <g transform="translate(458, 86)">
+      <rect x="0" y="0" width="166" height="20" rx="10" fill="#1a1c23" stroke="#434856" stroke-width="1.1" />
+      <text x="11" y="8" font-family="Arial, sans-serif" font-size="4.2" font-weight="bold" fill="#9ca3b0">MIC 1</text>
+      <g transform="translate(29, 10)">
+        <circle cx="0" cy="0" r="6.2" fill="#060708" stroke="url(#sam-chrome)" stroke-width="1.7" />
+        <circle cx="0" cy="0" r="3.3" fill="#000000" />
+      </g>
+      <text x="45" y="15" font-family="Arial, sans-serif" font-size="4.2" font-weight="bold" fill="#9ca3b0">MIC 2</text>
+      <g transform="translate(64, 10)">
+        <circle cx="0" cy="0" r="6.2" fill="#060708" stroke="url(#sam-chrome)" stroke-width="1.7" />
+        <circle cx="0" cy="0" r="3.3" fill="#000000" />
+      </g>
+      <g transform="translate(88, 4.5)">
+        <text x="14" y="-1.2" text-anchor="middle" font-family="Arial, sans-serif" font-size="3.8" fill="#9ca3b0">5V 500mA</text>
+        <rect x="0" y="0" width="28" height="11" rx="2" fill="#070809" stroke="url(#sam-chrome)" stroke-width="1.3" />
+        <rect x="3" y="4" width="22" height="3.2" rx="0.5" fill="#bcc2cc" />
+      </g>
+      <g transform="translate(126, 10)" stroke="#9ca3b0" stroke-width="0.9" fill="none" stroke-linecap="round">
+        <line x1="0" y1="0" x2="14" y2="0" />
+        <circle cx="0" cy="0" r="1.3" fill="#9ca3b0" />
+        <path d="M 14 0 L 11.5 -1.5 L 11.5 1.5 Z" fill="#9ca3b0" />
+        <path d="M 4 0 L 6.5 -2.5 L 9.5 -2.5" />
+        <circle cx="10" cy="-2.5" r="0.9" fill="#9ca3b0" />
+        <path d="M 6 0 L 8.5 2.5 L 11 2.5" />
+        <rect x="11" y="1.7" width="1.6" height="1.6" fill="#9ca3b0" />
+      </g>
+    </g>
+
+    <!-- Clipped Animated Shine Sweep Across Glossy Upper Faceplate -->
+    <g clip-path="url(#sam-face-clip)" pointer-events="none">
+      <g class="shine-sweep">
+        <polygon points="0,12 110,12 60,118 -50,118" fill="url(#sam-sweep-grad)" />
+      </g>
+    </g>
+  </g>
+</svg>

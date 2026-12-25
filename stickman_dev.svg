@@ -1,674 +1,690 @@
-<svg width="850" height="155" viewBox="0 0 850 155" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="850" height="165" viewBox="0 0 850 165" fill="none" xmlns="http://www.w3.org/2000/svg">
   <!--
     Copyright (c) 2026 Chamath Sandaru. All rights reserved.
     Unauthorized use, copying, or redistribution of this asset is strictly prohibited.
     Repository: https://github.com/ChamathSadaru/ChamathSadaru
   -->
   <defs>
-    <filter id="g1" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="2.5" result="b"/>
+    <filter id="glowSm" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
       <feComposite in="SourceGraphic" in2="b" operator="over"/>
     </filter>
-    <filter id="g2" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="5" result="b"/>
-      <feComposite in="SourceGraphic" in2="b" operator="over"/>
-    </filter>
-    <filter id="g3" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="1.5" result="b"/>
+    <filter id="glowMd" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
       <feComposite in="SourceGraphic" in2="b" operator="over"/>
     </filter>
 
-    <mask id="m"><rect width="850" height="155" rx="18" fill="white"/></mask>
+    <mask id="cardMask">
+      <rect width="850" height="165" rx="18" fill="white"/>
+    </mask>
 
-    <pattern id="gr" width="22" height="22" patternUnits="userSpaceOnUse">
-      <path d="M22 0L0 0 0 22" fill="none" stroke="#fff" stroke-opacity=".025" stroke-width=".5"/>
+    <pattern id="hudGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0L0 0 0 22" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="0.6"/>
     </pattern>
 
-    <linearGradient id="lz" x1="0" x2="1" y1="0" y2="0">
+    <linearGradient id="floorLaser" x1="0" x2="1" y1="0" y2="0">
       <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#58A6FF" stop-opacity=".9"/>
+      <stop offset="50%" stop-color="#58A6FF" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="screenBeamBlue" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="screenBeamRed" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#F85149" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#F85149" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="screenBeamGreen" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#7EE787" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#7EE787" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="holoDesk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="holoScan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#79C0FF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <!-- Background -->
-  <rect width="850" height="155" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
-  <rect width="850" height="155" rx="18" fill="url(#gr)" mask="url(#m)"/>
-  <text x="425" y="80" fill="none" stroke="#fff" stroke-opacity=".02" stroke-width="1"
-    font-family="Inter,sans-serif" font-size="60" font-weight="900"
-    text-anchor="middle" dominant-baseline="central" letter-spacing=".2em">CHAMATHZ DEV</text>
+  <!-- Card Background -->
+  <rect width="850" height="165" rx="18" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect width="850" height="165" rx="18" fill="url(#hudGrid)" mask="url(#cardMask)"/>
 
-  <!-- Floor line + laser sweep -->
-  <line x1="40" y1="126" x2="810" y2="126" stroke="#30363D" stroke-width="1.2"/>
-  <g mask="url(#m)">
-    <rect y="124.5" width="120" height="2" fill="url(#lz)">
-      <animate attributeName="x" from="-120" to="860" dur="3s" repeatCount="indefinite"/>
+  <!-- Watermark -->
+  <text x="425" y="86" fill="none" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="1"
+    font-family="Inter, system-ui, sans-serif" font-size="58" font-weight="900"
+    text-anchor="middle" dominant-baseline="central" letter-spacing="0.2em">CHAMATHZ DEV</text>
+
+  <!-- Floor line + animated laser pulse -->
+  <line x1="36" y1="138" x2="814" y2="138" stroke="#30363D" stroke-width="1.4"/>
+  <g mask="url(#cardMask)">
+    <rect y="137" width="140" height="2" fill="url(#floorLaser)">
+      <animate attributeName="x" from="-140" to="860" dur="3.4s" repeatCount="indefinite"/>
     </rect>
   </g>
 
-  <!-- Status pill -->
-  <g transform="translate(26,15)">
-    <rect width="165" height="19" rx="9.5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <circle cx="11" cy="9.5" r="3.2" fill="#2EA043">
-      <animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/>
+  <!-- Top-left Live Status Pill -->
+  <g transform="translate(24, 15)">
+    <rect width="174" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <circle cx="11" cy="10" r="3.2" fill="#2EA043">
+      <animate attributeName="fill"
+        values="#2EA043;#2EA043;#F85149;#F85149;#2EA043;#2EA043"
+        keyTimes="0;0.55;0.57;0.66;0.68;1"
+        dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <text x="20" y="13.5" fill="#8B949E" font-family="'Fira Code',monospace"
-      font-size="8.5" font-weight="600" letter-spacing=".04em">DEV_SIMULATOR // LIVE</text>
+    <text x="21" y="13.8" fill="#8B949E" font-family="'Fira Code', monospace"
+      font-size="8.5" font-weight="600" letter-spacing="0.04em">DEV_SIMULATOR // LIVE</text>
+  </g>
+
+  <!-- Top-right Mode Indicator -->
+  <g transform="translate(704, 15)">
+    <rect width="122" height="20" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1">
+      <animate attributeName="stroke"
+        values="#30363D;#30363D;#F85149;#F85149;#2EA043;#2EA043;#30363D"
+        keyTimes="0;0.55;0.57;0.66;0.68;0.90;1"
+        dur="14s" repeatCount="indefinite"/>
+    </rect>
+    <text x="61" y="13.8" fill="#58A6FF" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="600" text-anchor="middle" letter-spacing="0.05em">
+      MODE: WALKING
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.21;0.23;1" dur="14s" repeatCount="indefinite"/>
+    </text>
+    <text x="61" y="13.8" fill="#79C0FF" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="700" text-anchor="middle" letter-spacing="0.05em" opacity="0">
+      SUMMONING...
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.21;0.23;0.28;0.30;1" dur="14s" repeatCount="indefinite"/>
+    </text>
+    <text x="61" y="13.8" fill="#58A6FF" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="600" text-anchor="middle" letter-spacing="0.05em" opacity="0">
+      MODE: CODING
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.30;0.55;0.57;1" dur="14s" repeatCount="indefinite"/>
+    </text>
+    <text x="61" y="13.8" fill="#FF7B72" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="700" text-anchor="middle" letter-spacing="0.05em" opacity="0">
+      BUG DETECTED!
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.55;0.57;0.66;0.68;1" dur="14s" repeatCount="indefinite"/>
+    </text>
+    <text x="61" y="13.8" fill="#7EE787" font-family="'Fira Code', monospace"
+      font-size="8.2" font-weight="700" text-anchor="middle" letter-spacing="0.05em" opacity="0">
+      BUILD PASSED ✓
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.66;0.68;0.90;0.94;1" dur="14s" repeatCount="indefinite"/>
+    </text>
   </g>
 
   <!--
-  ======================================================
-  MASTER TIMELINE: dur="13s"
-  0.0s–0.3s  : Walk fade-in
-  0.3s–3.1s  : Walk (x=60→415)
-  3.1s–3.5s  : Walk fade-out
-  3.3s–4.0s  : Sparkle snap
-  3.5s–4.0s  : Chair + Sitting spawn
-  4.0s–11.5s : Typing, laptop, particles, bubbles
-  11.5s–12.5s: All fade-out
-  12.5s–13.0s: Reset
-  ======================================================
-  Keyframe fractions (X/13):
-  0.023 = 0.3s  | 0.046 = 0.6s  | 0.238 = 3.1s
-  0.254 = 3.3s  | 0.269 = 3.5s  | 0.292 = 3.8s
-  0.308 = 4.0s  | 0.338 = 4.4s  | 0.885 = 11.5s
-  0.923 = 12.0s | 0.962 = 12.5s
+  ==============================================================
+  MASTER TIMELINE: dur="14s"
+  0.00 - 0.03 : Walk fade-in
+  0.03 - 0.21 : Smooth walk x=72 -> x=384
+  0.21 - 0.27 : SNAP POSE! Stops at x=384, raises arm & snaps fingers
+  0.24 - 0.30 : Hologram scan + Chair + Desk + Laptop materialize w/ bounce
+  0.27 - 0.90 : Sitting & Coding (chair compresses on sit, blinking visor)
+    - 0.32 - 0.54 : Bubble 1 "Works on my machine... 🤷‍♂️"
+    - 0.55 - 0.66 : Red BUG alert! Stickman jolts + leans in + red screen glow
+    - 0.67 - 0.89 : Green BUILD PASSED! Celebration sparks + Bubble 2
+  0.90 - 0.96 : Smooth fade-out
+  0.96 - 1.00 : Clean reset
+  ==============================================================
   -->
 
   <!-- ===================================================
-       WALKING STICKMAN
+       1. WALKING STICKMAN (x=72 -> 384, floor y=138)
   =================================================== -->
   <g opacity="0">
     <animate attributeName="opacity"
-      values="0;0;1;1;0;0"
-      keyTimes="0;.023;.046;.238;.269;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines=".4 0 .6 1;.4 0 .6 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/>
+      values="0;1;1;0;0"
+      keyTimes="0;0.03;0.205;0.22;1"
+      dur="14s" repeatCount="indefinite"/>
 
-    <!-- X track: walk 60→415 -->
     <g>
       <animateTransform attributeName="transform" type="translate"
-        values="60 126;60 126;415 126;415 126;415 126;60 126"
-        keyTimes="0;.046;.238;.269;.962;1"
-        dur="13s" repeatCount="indefinite"
+        values="72 138;72 138;384 138;384 138;72 138"
+        keyTimes="0;0.03;0.21;0.96;1"
+        dur="14s" repeatCount="indefinite"
         calcMode="spline"
-        keySplines="0 0 1 1;.25 0 .75 1;0 0 1 1;0 0 1 1;0 0 1 1"/>
+        keySplines="0 0 1 1;0.22 0.05 0.68 1;0 0 1 1;0 0 1 1"/>
 
-      <!-- Y head-bob (half stride period) -->
+      <!-- Dynamic stride shadow -->
+      <ellipse cx="0" cy="1.5" rx="14" ry="2.6" fill="#58A6FF" fill-opacity="0.15">
+        <animate attributeName="rx" values="14;9.5;14;9.5;14" dur="0.66s" repeatCount="indefinite"/>
+      </ellipse>
+
+      <!-- Walk vertical bob -->
       <g>
         <animateTransform attributeName="transform" type="translate"
-          values="0 0;0 -2;0 0;0 -2;0 0"
-          dur=".65s" repeatCount="indefinite"
+          values="0 0;0 -3.2;0 0;0 -3.2;0 0"
+          dur="0.66s" repeatCount="indefinite"
           calcMode="spline"
-          keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
+          keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
 
-        <!-- Ground shadow -->
-        <ellipse cx="0" cy="2" rx="12" ry="2.5" fill="#1F6FEB" fill-opacity=".12"/>
-
-        <!-- HEAD -->
-        <circle cx="0" cy="-66" r="10"
-          stroke="#58A6FF" stroke-width="2.2" fill="#0D1117" filter="url(#g3)"/>
-        <!-- Eye (face right) -->
-        <circle cx="4" cy="-67" r="1.6" fill="#58A6FF"/>
-        <!-- Highlight -->
-        <circle cx="5.5" cy="-68.5" r=".7" fill="#FFFFFF" fill-opacity=".8"/>
-
-        <!-- NECK -->
-        <line x1="0" y1="-56" x2="0" y2="-50"
-          stroke="#E6EDF3" stroke-width="1.8" stroke-linecap="round"/>
-
-        <!-- TORSO -->
-        <line x1="0" y1="-50" x2="0" y2="-30"
-          stroke="#E6EDF3" stroke-width="2.2" stroke-linecap="round"/>
-
-        <!-- Hip disc -->
-        <ellipse cx="0" cy="-30" rx="4" ry="2" fill="#1F6FEB" fill-opacity=".35"/>
-
-        <!-- LEFT ARM – pivot at (-9, -46) -->
-        <g transform="translate(-9,-46)">
+        <!-- FAR ARM -->
+        <g transform="translate(2, -64)">
           <g>
             <animateTransform attributeName="transform" type="rotate"
-              values="-24;24;-24" dur=".65s" repeatCount="indefinite"
-              calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1"/>
-            <line x1="0" y1="0" x2="0" y2="17"
-              stroke="#E6EDF3" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="0" cy="17" r="1.8" fill="#161B22" stroke="#8B949E" stroke-width="1"/>
-            <g transform="translate(0,17)">
+              values="26;-28;26" dur="0.66s" repeatCount="indefinite"
+              calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+            <line x1="0" y1="0" x2="0" y2="15" stroke="#6E7681" stroke-width="2.4" stroke-linecap="round"/>
+            <g transform="translate(0, 15)">
               <g>
                 <animateTransform attributeName="transform" type="rotate"
-                  values="9;-5;9" dur=".65s" repeatCount="indefinite"
-                  calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1"/>
-                <line x1="0" y1="0" x2="0" y2="14"
-                  stroke="#8B949E" stroke-width="1.8" stroke-linecap="round"/>
+                  values="-12;-42;-12" dur="0.66s" repeatCount="indefinite"
+                  calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+                <line x1="0" y1="0" x2="0" y2="14" stroke="#6E7681" stroke-width="2.2" stroke-linecap="round"/>
               </g>
             </g>
           </g>
         </g>
 
-        <!-- RIGHT ARM – pivot at (9, -46) -->
-        <g transform="translate(9,-46)">
+        <!-- FAR LEG -->
+        <g transform="translate(0, -39)">
           <g>
             <animateTransform attributeName="transform" type="rotate"
-              values="24;-24;24" dur=".65s" repeatCount="indefinite"
-              calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1"/>
-            <line x1="0" y1="0" x2="0" y2="17"
-              stroke="#E6EDF3" stroke-width="2" stroke-linecap="round"/>
-            <circle cx="0" cy="17" r="1.8" fill="#161B22" stroke="#8B949E" stroke-width="1"/>
-            <g transform="translate(0,17)">
+              values="-26;28;-26" dur="0.66s" repeatCount="indefinite"
+              calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+            <line x1="0" y1="0" x2="0" y2="20" stroke="#1F6FEB" stroke-width="2.6" stroke-linecap="round"/>
+            <g transform="translate(0, 20)">
               <g>
                 <animateTransform attributeName="transform" type="rotate"
-                  values="-5;9;-5" dur=".65s" repeatCount="indefinite"
-                  calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1"/>
-                <line x1="0" y1="0" x2="0" y2="14"
-                  stroke="#8B949E" stroke-width="1.8" stroke-linecap="round"/>
+                  values="8;45;8" dur="0.66s" repeatCount="indefinite"
+                  calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+                <line x1="0" y1="0" x2="0" y2="19" stroke="#1F6FEB" stroke-width="2.4" stroke-linecap="round"/>
+                <line x1="-1" y1="19" x2="7.5" y2="19" stroke="#388BFD" stroke-width="2.4" stroke-linecap="round"/>
               </g>
             </g>
           </g>
         </g>
 
-        <!-- LEFT LEG – pivot at (-5, -30) -->
-        <g transform="translate(-5,-30)">
+        <!-- TORSO (subtle rhythmic sway) -->
+        <g transform="translate(0, -39)">
           <g>
             <animateTransform attributeName="transform" type="rotate"
-              values="-32;32;-32" dur=".65s" repeatCount="indefinite"
-              calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1"/>
-            <line x1="0" y1="0" x2="0" y2="22"
-              stroke="#58A6FF" stroke-width="2.2" stroke-linecap="round"/>
-            <circle cx="0" cy="22" r="2" fill="#161B22" stroke="#58A6FF" stroke-width="1"/>
-            <g transform="translate(0,22)">
+              values="3;6;3;6;3" dur="0.66s" repeatCount="indefinite"/>
+            <line x1="0" y1="0" x2="0" y2="-26" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+            <!-- HEAD attached to torso top -->
+            <g transform="translate(1, -37)">
+              <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#glowSm)"/>
+              <!-- Visor with natural blink -->
+              <rect x="2.5" y="-2.5" width="5.5" height="2.6" rx="1.3" fill="#58A6FF">
+                <animate attributeName="height" values="2.6;2.6;0.4;2.6;2.6" keyTimes="0;0.88;0.92;0.96;1" dur="3.2s" repeatCount="indefinite"/>
+              </rect>
+              <circle cx="6.2" cy="-1.2" r="0.8" fill="#FFFFFF"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- NEAR LEG -->
+        <g transform="translate(0, -39)">
+          <g>
+            <animateTransform attributeName="transform" type="rotate"
+              values="28;-26;28" dur="0.66s" repeatCount="indefinite"
+              calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+            <line x1="0" y1="0" x2="0" y2="20" stroke="#58A6FF" stroke-width="2.8" stroke-linecap="round"/>
+            <circle cx="0" cy="20" r="1.8" fill="#0D1117" stroke="#79C0FF" stroke-width="1"/>
+            <g transform="translate(0, 20)">
               <g>
                 <animateTransform attributeName="transform" type="rotate"
-                  values="24;3;24" dur=".65s" repeatCount="indefinite"
-                  calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1"/>
-                <line x1="0" y1="0" x2="0" y2="21"
-                  stroke="#1F6FEB" stroke-width="2" stroke-linecap="round"/>
-                <g transform="translate(0,21)">
-                  <circle cx="0" cy="0" r="1.5" fill="#161B22" stroke="#58A6FF" stroke-width=".8"/>
-                  <line x1="-2" y1="0" x2="9" y2="0"
-                    stroke="#58A6FF" stroke-width="2" stroke-linecap="round"/>
-                </g>
+                  values="45;8;45" dur="0.66s" repeatCount="indefinite"
+                  calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+                <line x1="0" y1="0" x2="0" y2="19" stroke="#58A6FF" stroke-width="2.5" stroke-linecap="round"/>
+                <line x1="-1" y1="19" x2="8" y2="19" stroke="#79C0FF" stroke-width="2.5" stroke-linecap="round"/>
               </g>
             </g>
           </g>
         </g>
 
-        <!-- RIGHT LEG – pivot at (5, -30) -->
-        <g transform="translate(5,-30)">
+        <!-- NEAR ARM -->
+        <g transform="translate(2, -64)">
           <g>
             <animateTransform attributeName="transform" type="rotate"
-              values="32;-32;32" dur=".65s" repeatCount="indefinite"
-              calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1"/>
-            <line x1="0" y1="0" x2="0" y2="22"
-              stroke="#58A6FF" stroke-width="2.2" stroke-linecap="round"/>
-            <circle cx="0" cy="22" r="2" fill="#161B22" stroke="#58A6FF" stroke-width="1"/>
-            <g transform="translate(0,22)">
+              values="-28;26;-28" dur="0.66s" repeatCount="indefinite"
+              calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+            <line x1="0" y1="0" x2="0" y2="15" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="0" cy="15" r="1.6" fill="#0D1117" stroke="#C9D1D9" stroke-width="1"/>
+            <g transform="translate(0, 15)">
               <g>
                 <animateTransform attributeName="transform" type="rotate"
-                  values="3;24;3" dur=".65s" repeatCount="indefinite"
-                  calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1"/>
-                <line x1="0" y1="0" x2="0" y2="21"
-                  stroke="#1F6FEB" stroke-width="2" stroke-linecap="round"/>
-                <g transform="translate(0,21)">
-                  <circle cx="0" cy="0" r="1.5" fill="#161B22" stroke="#58A6FF" stroke-width=".8"/>
-                  <line x1="-2" y1="0" x2="9" y2="0"
-                    stroke="#58A6FF" stroke-width="2" stroke-linecap="round"/>
-                </g>
+                  values="-42;-12;-42" dur="0.66s" repeatCount="indefinite"
+                  calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+                <line x1="0" y1="0" x2="0" y2="14" stroke="#C9D1D9" stroke-width="2.3" stroke-linecap="round"/>
               </g>
             </g>
           </g>
         </g>
-
-      </g><!-- /y-bounce -->
-    </g><!-- /x-track -->
-  </g><!-- /walk scene -->
-
-  <!-- ===================================================
-       SPARKLE SNAP — at absolute (415, 63)
-       t=3.2s–4.0s → .246–.308
-  =================================================== -->
-  <g transform="translate(415,63)" opacity="0">
-    <animate attributeName="opacity"
-      values="0;0;0;1;1;0;0"
-      keyTimes="0;.240;.246;.265;.285;.308;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;0 0 1 1;.2 0 .8 1;0 0 1 1;.2 0 .8 1;0 0 1 1"/>
-    <!-- 8-point star -->
-    <path d="M0 -14 L2.5 -2.5 L14 0 L2.5 2.5 L0 14 L-2.5 2.5 L-14 0 L-2.5 -2.5Z"
-      fill="#58A6FF" filter="url(#g1)"/>
-    <circle r="4" fill="#FFFFFF"/>
-    <!-- Cardinal rays -->
-    <line x1="0" y1="-19" x2="0" y2="-23" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" opacity=".7"/>
-    <line x1="19" y1="0" x2="23" y2="0" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" opacity=".7"/>
-    <line x1="-19" y1="0" x2="-23" y2="0" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" opacity=".7"/>
-    <line x1="0" y1="19" x2="0" y2="23" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" opacity=".7"/>
-    <!-- Diagonal rays -->
-    <line x1="13" y1="-13" x2="16" y2="-16" stroke="#79C0FF" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
-    <line x1="-13" y1="-13" x2="-16" y2="-16" stroke="#79C0FF" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
-    <line x1="13" y1="13" x2="16" y2="16" stroke="#79C0FF" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
-    <line x1="-13" y1="13" x2="-16" y2="16" stroke="#79C0FF" stroke-width="1.5" stroke-linecap="round" opacity=".5"/>
+      </g>
+    </g>
   </g>
 
-  <!-- ===================================================
-       GAMING CHAIR — centered at (415, 126)
-       Spawn: slides up 10px, t=3.4s–4.0s → .262–.308
-  =================================================== -->
-  <g transform="translate(415,126)">
-    <g opacity="0">
-      <animate attributeName="opacity"
-        values="0;0;0;1;1;0;0"
-        keyTimes="0;.246;.262;.292;.885;.923;1"
-        dur="13s" repeatCount="indefinite"
-        calcMode="spline"
-        keySplines="0 0 1 1;0 0 1 1;.4 0 .2 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/>
-      <g>
-        <animateTransform attributeName="transform" type="translate"
-          values="0 10;0 10;0 10;0 0;0 0;0 10;0 10"
-          keyTimes="0;.246;.262;.292;.885;.923;1"
-          dur="13s" repeatCount="indefinite"
-          calcMode="spline"
-          keySplines="0 0 1 1;0 0 1 1;.3 0 .1 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/>
-
-        <!-- Chair body – local: feet=0 origin, chair centered -->
-        <!-- Tall gaming backrest on left side of seat -->
-        <path d="M-20 -2 L-20 -60 Q-20 -70 -13 -70 Q-6 -70 -6 -60 L-6 -2Z"
-          stroke="#1F6FEB" stroke-width="1.5" fill="#0E1319" stroke-linejoin="round"/>
-        <!-- Headrest wings -->
-        <path d="M-20 -56 Q-25 -65 -18 -70" stroke="#58A6FF" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-        <path d="M-6 -56 Q-1 -65 -8 -70"   stroke="#58A6FF" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-        <!-- Seat cushion -->
-        <rect x="-22" y="-8" width="48" height="12" rx="4"
-          fill="#0E1319" stroke="#1F6FEB" stroke-width="1.5"/>
-        <line x1="-18" y1="-4" x2="22" y2="-4" stroke="#1F6FEB" stroke-width=".5" stroke-opacity=".3"/>
-        <!-- Armrests -->
-        <line x1="-22" y1="-30" x2="-28" y2="-30" stroke="#1F6FEB" stroke-width="2" stroke-linecap="round"/>
-        <line x1="-28" y1="-30" x2="-28" y2="-20" stroke="#1F6FEB" stroke-width="2" stroke-linecap="round"/>
-        <line x1="26" y1="-30" x2="32" y2="-30" stroke="#1F6FEB" stroke-width="2" stroke-linecap="round"/>
-        <line x1="32" y1="-30" x2="32" y2="-20" stroke="#1F6FEB" stroke-width="2" stroke-linecap="round"/>
-        <!-- Piston/gas lift -->
-        <line x1="10" y1="4" x2="10" y2="24" stroke="#484F58" stroke-width="4" stroke-linecap="round"/>
-        <!-- 5-star base -->
-        <line x1="10" y1="24" x2="-18" y2="30" stroke="#30363D" stroke-width="2" stroke-linecap="round"/>
-        <line x1="10" y1="24" x2="36" y2="30" stroke="#30363D" stroke-width="2" stroke-linecap="round"/>
-        <line x1="10" y1="24" x2="10" y2="33" stroke="#30363D" stroke-width="2" stroke-linecap="round"/>
-        <line x1="10" y1="24" x2="-12" y2="33" stroke="#30363D" stroke-width="2" stroke-linecap="round"/>
-        <line x1="10" y1="24" x2="30" y2="33" stroke="#30363D" stroke-width="2" stroke-linecap="round"/>
-        <!-- Wheels -->
-        <circle cx="-18" cy="30" r="3" fill="#1F6FEB" fill-opacity=".5"/>
-        <circle cx="36"  cy="30" r="3" fill="#1F6FEB" fill-opacity=".5"/>
-        <circle cx="10"  cy="33" r="3" fill="#1F6FEB" fill-opacity=".5"/>
-        <circle cx="-12" cy="33" r="3" fill="#1F6FEB" fill-opacity=".5"/>
-        <circle cx="30"  cy="33" r="3" fill="#1F6FEB" fill-opacity=".5"/>
-        <!-- RGB glow strips -->
-        <line x1="-20" y1="-15" x2="-20" y2="-48" stroke="#1F6FEB"
-          stroke-width="1.5" stroke-opacity=".7" filter="url(#g3)">
-          <animate attributeName="stroke" values="#1F6FEB;#58A6FF;#7EE787;#1F6FEB" dur="3s" repeatCount="indefinite"/>
-        </line>
-        <line x1="-6" y1="-15" x2="-6" y2="-48" stroke="#7EE787"
-          stroke-width="1.5" stroke-opacity=".7" filter="url(#g3)">
-          <animate attributeName="stroke" values="#7EE787;#1F6FEB;#58A6FF;#7EE787" dur="3s" repeatCount="indefinite"/>
-        </line>
-      </g>
-    </g>
-  </g><!-- /chair -->
 
   <!-- ===================================================
-       SITTING STICKMAN — origin (415, 126)
-       Visible: t=3.7s–12.0s → .285–.923
+       1B. SNAP POSE (Bridges Walk -> Sit smoothly! t=0.205-0.275)
+       Stands at x=384, raises arm & snaps fingers to summon setup
   =================================================== -->
-  <g transform="translate(415,126)" opacity="0">
+  <g transform="translate(384, 138)" opacity="0">
     <animate attributeName="opacity"
       values="0;0;1;1;0;0"
-      keyTimes="0;.277;.308;.885;.923;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;.4 0 .6 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/>
+      keyTimes="0;0.205;0.215;0.265;0.28;1"
+      dur="14s" repeatCount="indefinite"/>
 
-    <!-- Shadow -->
-    <ellipse cx="0" cy="2" rx="28" ry="3" fill="#1F6FEB" fill-opacity=".1"/>
+    <ellipse cx="0" cy="1.5" rx="13" ry="2.5" fill="#58A6FF" fill-opacity="0.16"/>
 
-    <!-- SHINS (vertical, feet flat) -->
-    <line x1="-15" y1="-30" x2="-15" y2="0"
-      stroke="#1F6FEB" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="-15" cy="0" r="1.5" fill="#161B22" stroke="#58A6FF" stroke-width=".8"/>
-    <line x1="-21" y1="0" x2="-8" y2="0"
-      stroke="#58A6FF" stroke-width="2" stroke-linecap="round"/>
+    <!-- Standing legs (planted) -->
+    <path d="M0 -39 L-4 -20 L-6 0 L2 0" stroke="#1F6FEB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M0 -39 L5 -20 L4 0 L12 0" stroke="#58A6FF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 
-    <line x1="19" y1="-30" x2="19" y2="0"
-      stroke="#1F6FEB" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="19" cy="0" r="1.5" fill="#161B22" stroke="#58A6FF" stroke-width=".8"/>
-    <line x1="13" y1="0" x2="26" y2="0"
-      stroke="#58A6FF" stroke-width="2" stroke-linecap="round"/>
+    <!-- Torso -->
+    <line x1="0" y1="-39" x2="1" y2="-65" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
 
-    <!-- THIGHS (knees at ±15, -30; hips at 0,-35) -->
-    <circle cx="-15" cy="-30" r="2" fill="#161B22" stroke="#58A6FF" stroke-width="1"/>
-    <line x1="0" y1="-35" x2="-15" y2="-30"
-      stroke="#58A6FF" stroke-width="2.2" stroke-linecap="round"/>
-    <circle cx="19" cy="-30" r="2" fill="#161B22" stroke="#58A6FF" stroke-width="1"/>
-    <line x1="0" y1="-35" x2="19" y2="-30"
-      stroke="#58A6FF" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Relaxed back arm -->
+    <path d="M1 -64 L-6 -49 L-3 -36" stroke="#6E7681" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 
-    <!-- HIP -->
-    <circle cx="0" cy="-35" r="2.5" fill="#1F6FEB" fill-opacity=".5"/>
-
-    <!-- TORSO (slightly reclined) -->
-    <line x1="0" y1="-35" x2="-3" y2="-59"
-      stroke="#E6EDF3" stroke-width="2.2" stroke-linecap="round"/>
-
-    <!-- NECK -->
-    <line x1="-3" y1="-59" x2="-4" y2="-64"
-      stroke="#E6EDF3" stroke-width="1.8" stroke-linecap="round"/>
-
-    <!-- HEAD (gentle tilt towards screen while typing) -->
-    <g>
-      <animateTransform attributeName="transform" type="rotate"
-        values="6;4;6;4;6" dur="3s" repeatCount="indefinite"
-        calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
-      <circle cx="-4" cy="-74" r="10"
-        stroke="#58A6FF" stroke-width="2.2" fill="#0D1117" filter="url(#g3)"/>
-      <!-- Eye looking at screen (right) -->
-      <circle cx="0" cy="-74.5" r="1.6" fill="#58A6FF"/>
-      <!-- Screen reflection highlight -->
-      <circle cx="1.5" cy="-76" r=".7" fill="#FFFFFF" fill-opacity=".9"/>
+    <!-- Head -->
+    <g transform="translate(2, -76)">
+      <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#glowSm)"/>
+      <rect x="2.5" y="-2.5" width="5.5" height="2.6" rx="1.3" fill="#79C0FF"/>
+      <circle cx="6.2" cy="-1.2" r="0.8" fill="#FFFFFF"/>
     </g>
 
-    <!-- LEFT TYPING ARM — pivot (-12, -56) -->
-    <g transform="translate(-12,-56)">
+    <!-- Snapping front arm — raises up & snaps! -->
+    <g transform="translate(1, -64)">
       <g>
         <animateTransform attributeName="transform" type="rotate"
-          values="60;72;58;75;60;68;60" dur=".2s" repeatCount="indefinite"
+          values="-20;-20;-105;-95;-95"
+          keyTimes="0;0.21;0.235;0.265;1"
+          dur="14s" repeatCount="indefinite"
           calcMode="spline"
-          keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
-        <line x1="0" y1="0" x2="0" y2="16"
-          stroke="#E6EDF3" stroke-width="2" stroke-linecap="round"/>
-        <circle cx="0" cy="16" r="1.8" fill="#161B22" stroke="#8B949E" stroke-width="1"/>
-        <g transform="translate(0,16)">
-          <g>
-            <animateTransform attributeName="transform" type="rotate"
-              values="22;34;18;36;22;30;22" dur=".2s" repeatCount="indefinite"
-              calcMode="spline"
-              keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
-            <line x1="0" y1="0" x2="0" y2="14"
-              stroke="#8B949E" stroke-width="1.8" stroke-linecap="round"/>
-            <!-- Fingertip glow -->
-            <circle cx="0" cy="14" r="2.2" fill="#58A6FF" fill-opacity=".7" filter="url(#g3)"/>
-          </g>
+          keySplines="0 0 1 1;0.2 0 0.2 1;0.4 0 0.6 1;0 0 1 1"/>
+        <line x1="0" y1="0" x2="0" y2="15" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+        <g transform="translate(0, 15)">
+          <line x1="0" y1="0" x2="11" y2="8" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
         </g>
       </g>
     </g>
+  </g>
 
-    <!-- RIGHT TYPING ARM — pivot (5, -56) -->
-    <g transform="translate(5,-56)">
-      <g>
-        <animateTransform attributeName="transform" type="rotate"
-          values="72;60;75;58;72;65;72" dur=".2s" repeatCount="indefinite"
-          calcMode="spline"
-          keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
-        <line x1="0" y1="0" x2="0" y2="16"
-          stroke="#E6EDF3" stroke-width="2" stroke-linecap="round"/>
-        <circle cx="0" cy="16" r="1.8" fill="#161B22" stroke="#8B949E" stroke-width="1"/>
-        <g transform="translate(0,16)">
-          <g>
-            <animateTransform attributeName="transform" type="rotate"
-              values="30;20;34;16;30;24;30" dur=".2s" repeatCount="indefinite"
-              calcMode="spline"
-              keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/>
-            <line x1="0" y1="0" x2="0" y2="14"
-              stroke="#8B949E" stroke-width="1.8" stroke-linecap="round"/>
-            <circle cx="0" cy="14" r="2.2" fill="#58A6FF" fill-opacity=".7" filter="url(#g3)"/>
-          </g>
-        </g>
-      </g>
-    </g>
-
-  </g><!-- /sitting stickman -->
 
   <!-- ===================================================
-       LAPTOP — absolute coords x=430–485, y=88–105
-       Visible: t=4.0s–12.0s → .308–.923
+       2. HOLOGRAM SUMMON BURST + VERTICAL SCANLINE
+       t = 0.23 - 0.32
   =================================================== -->
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0;1;1;0;0"
-      keyTimes="0;.300;.323;.885;.923;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;.4 0 .6 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/>
-    <animateTransform attributeName="transform" type="translate"
-      values="0 8;0 8;0 0;0 0;0 8;0 8"
-      keyTimes="0;.300;.323;.885;.923;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;.3 0 .1 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/>
+      keyTimes="0;0.23;0.245;0.29;0.32;1"
+      dur="14s" repeatCount="indefinite"/>
 
-    <!-- Keyboard base -->
-    <rect x="430" y="97" width="56" height="8" rx="2"
-      fill="#161B22" stroke="#E6EDF3" stroke-width="1.3"/>
-    <!-- Key column lines -->
-    <line x1="437" y1="97" x2="437" y2="105" stroke="#30363D" stroke-width=".5"/>
-    <line x1="445" y1="97" x2="445" y2="105" stroke="#30363D" stroke-width=".5"/>
-    <line x1="453" y1="97" x2="453" y2="105" stroke="#30363D" stroke-width=".5"/>
-    <line x1="461" y1="97" x2="461" y2="105" stroke="#30363D" stroke-width=".5"/>
-    <line x1="469" y1="97" x2="469" y2="105" stroke="#30363D" stroke-width=".5"/>
-    <line x1="430" y1="101" x2="486" y2="101" stroke="#30363D" stroke-width=".5"/>
-    <!-- Touchpad -->
-    <rect x="448" y="102" width="18" height="4" rx="1"
-      fill="#0D1117" stroke="#30363D" stroke-width=".7"/>
+    <!-- Snap star right at his raised fingers (408, 66) -->
+    <g transform="translate(408, 66)">
+      <g>
+        <animateTransform attributeName="transform" type="scale"
+          values="0.2;0.2;1.25;0.8;0.2"
+          keyTimes="0;0.23;0.255;0.29;1"
+          dur="14s" repeatCount="indefinite"/>
+        <path d="M0 -13 L2.5 -2.5 L13 0 L2.5 2.5 L0 13 L-2.5 2.5 L-13 0 L-2.5 -2.5Z"
+          fill="#79C0FF" filter="url(#glowMd)"/>
+        <circle r="3.5" fill="#FFFFFF"/>
+      </g>
+    </g>
 
-    <!-- Hinge -->
-    <line x1="430" y1="97" x2="486" y2="97" stroke="#484F58" stroke-width="1.5"/>
+    <!-- Expanding floor hologram ring -->
+    <ellipse cx="436" cy="138" rx="12" ry="3.2" fill="none" stroke="#58A6FF" stroke-width="2" filter="url(#glowSm)">
+      <animate attributeName="rx" values="12;12;96;112;112" keyTimes="0;0.235;0.285;0.32;1" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
 
-    <!-- Screen lid (opened ~120°) -->
-    <path d="M430 97 L415 62 L471 62 L486 97Z"
-      fill="#161B22" stroke="#E6EDF3" stroke-width="1.3" stroke-linejoin="round"/>
-
-    <!-- Screen viewport -->
-    <rect x="418" y="65" width="64" height="29" rx="1" fill="#060A10"/>
-    <!-- Terminal line: green prompt -->
-    <text x="422" y="73" fill="#2EA043" font-family="'Fira Code',monospace"
-      font-size="5" font-weight="700">$ run --god-mode</text>
-    <!-- Code bars -->
-    <rect x="422" y="76" width="42" height="3" rx="1" fill="#58A6FF" fill-opacity=".5"/>
-    <rect x="422" y="81" width="34" height="3" rx="1" fill="#79C0FF" fill-opacity=".4"/>
-    <rect x="422" y="86" width="38" height="3" rx="1" fill="#7EE787" fill-opacity=".4"/>
-    <!-- Cursor blink -->
-    <rect x="460" y="86" width="4" height="5" rx=".5" fill="#58A6FF">
-      <animate attributeName="opacity" values="1;0;1" dur=".75s" repeatCount="indefinite"/>
+    <!-- Vertical hologram scan bar sweeping up -->
+    <rect x="360" y="130" width="160" height="10" fill="url(#holoScan)">
+      <animate attributeName="y" values="132;132;50;46;46" keyTimes="0;0.24;0.295;0.32;1" dur="14s" repeatCount="indefinite"/>
     </rect>
+  </g>
 
-    <!-- Screen edge glow -->
-    <rect x="418" y="65" width="64" height="29" rx="1" fill="none"
-      stroke="#58A6FF" stroke-width=".8" stroke-opacity=".3" filter="url(#g1)"/>
-    <!-- Ambient light cone from screen onto face -->
-    <ellipse cx="443" cy="78" rx="42" ry="22" fill="#58A6FF" fill-opacity=".04" filter="url(#g2)"/>
-
-    <!-- Brand dot (lid back) -->
-    <circle cx="456" cy="80" r="3.5" fill="none" stroke="#58A6FF" stroke-width=".8" stroke-opacity=".4"/>
-    <circle cx="456" cy="80" r="1.5" fill="#1F6FEB" fill-opacity=".4">
-      <animate attributeName="fill-opacity" values=".3;.7;.3" dur="2.5s" repeatCount="indefinite"/>
-    </circle>
-  </g><!-- /laptop -->
 
   <!-- ===================================================
-       COFFEE MUG — absolute x=492–510, y=113–126
+       3. GAMING CHAIR (Wheels ON y=138, compresses when sat on!)
   =================================================== -->
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0;1;1;0;0"
-      keyTimes="0;.300;.323;.885;.923;1"
-      dur="13s" repeatCount="indefinite"
+      keyTimes="0;0.245;0.285;0.90;0.95;1"
+      dur="14s" repeatCount="indefinite"
       calcMode="spline"
-      keySplines="0 0 1 1;.4 0 .6 1;0 0 1 1;.4 0 .6 1;0 0 1 1"/>
-    <!-- Mug body -->
-    <rect x="493" y="113" width="14" height="13" rx="2"
-      fill="#161B22" stroke="#D18859" stroke-width="1.2"/>
-    <!-- Handle -->
-    <path d="M507 115 C513 115 513 124 507 124"
-      stroke="#D18859" stroke-width="1.2" fill="none" stroke-linecap="round"/>
-    <!-- Coffee surface -->
-    <rect x="495" y="114.5" width="10" height="2.5" rx="1"
-      fill="#D18859" fill-opacity=".35"/>
-    <!-- Steam (3 wisps, staggered) -->
-    <path d="M497 113 Q495 107 498 101"
-      stroke="#D18859" stroke-width="1" fill="none" stroke-linecap="round">
-      <animate attributeName="stroke-opacity" values=".5;0;.5" dur="2.2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M500 113 Q502 107 499 101"
-      stroke="#D18859" stroke-width="1" fill="none" stroke-linecap="round">
-      <animate attributeName="stroke-opacity" values="0;.35;0" dur="2.2s" begin=".8s" repeatCount="indefinite"/>
-    </path>
-    <path d="M503 113 Q501 108 504 101"
-      stroke="#D18859" stroke-width="1" fill="none" stroke-linecap="round">
-      <animate attributeName="stroke-opacity" values=".25;0;.25" dur="2.2s" begin="1.6s" repeatCount="indefinite"/>
-    </path>
+      keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.4 0 0.6 1;0 0 1 1"/>
+
+    <!-- Chair base & wheels (anchored to floor y=138) -->
+    <ellipse cx="386" cy="139" rx="28" ry="3" fill="#1F6FEB" fill-opacity="0.14"/>
+    <path d="M366 135 L390 130 L414 135" stroke="#30363D" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <line x1="390" y1="130" x2="390" y2="135.5" stroke="#30363D" stroke-width="2.2"/>
+    <circle cx="366" cy="135.5" r="2.5" fill="#58A6FF" fill-opacity="0.75"/>
+    <circle cx="390" cy="135.5" r="2.5" fill="#58A6FF" fill-opacity="0.75"/>
+    <circle cx="414" cy="135.5" r="2.5" fill="#58A6FF" fill-opacity="0.75"/>
+    <rect x="387.5" y="111.5" width="4.5" height="20" rx="1.5" fill="#484F58"/>
+
+    <!-- Upper chair body (elastic materialize + 2.5px compression when stickman sits!) -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 10;0 10;0 -2;0 0;0 2.5;0 0;0 0;0 8;0 8"
+        keyTimes="0;0.245;0.275;0.285;0.30;0.32;0.90;0.95;1"
+        dur="14s" repeatCount="indefinite"/>
+
+      <!-- Backrest -->
+      <path d="M372 106 L365 62 Q364 54 371 54 L375 54 Q379 54 379 62 L380 106 Z"
+        fill="#161B22" stroke="#1F6FEB" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- RGB side strip -->
+      <line x1="368" y1="62" x2="373" y2="100" stroke="#58A6FF" stroke-width="1.5" stroke-linecap="round" filter="url(#glowSm)">
+        <animate attributeName="stroke" values="#1F6FEB;#58A6FF;#7EE787;#1F6FEB" dur="3.5s" repeatCount="indefinite"/>
+      </line>
+      <!-- Headrest pillow -->
+      <rect x="373" y="57" width="8" height="10" rx="3" fill="#0D1117" stroke="#58A6FF" stroke-width="1.1"/>
+      <!-- Seat cushion -->
+      <rect x="368" y="104" width="44" height="7.5" rx="3.5" fill="#161B22" stroke="#1F6FEB" stroke-width="1.6"/>
+    </g>
   </g>
+
 
   <!-- ===================================================
-       FLOATING CODE PARTICLES (staggered, rise & fade)
-  =================================================== -->
-
-  <!-- Particle 1: </> — t=4.4s–5.8s -->
-  <g opacity="0">
-    <animate attributeName="opacity"
-      values="0;0;0;1;.7;0;0"
-      keyTimes="0;.330;.338;.377;.446;.485;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;0 0 1 1;.4 0 .6 1;.2 0 .8 1;.4 0 .6 1;0 0 1 1"/>
-    <animateTransform attributeName="transform" type="translate"
-      values="448 95;448 95;448 95;448 82;448 52;448 35;448 35"
-      keyTimes="0;.330;.338;.377;.446;.485;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;0 0 1 1;.4 0 .6 1;.2 0 .8 1;.4 0 .6 1;0 0 1 1"/>
-    <text fill="#58A6FF" font-family="'Fira Code',monospace"
-      font-size="10" font-weight="900" filter="url(#g3)">&lt;/&gt;</text>
-  </g>
-
-  <!-- Particle 2: { } — t=5.8s–7.2s -->
-  <g opacity="0">
-    <animate attributeName="opacity"
-      values="0;0;0;1;.7;0;0"
-      keyTimes="0;.438;.446;.485;.554;.592;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;0 0 1 1;.4 0 .6 1;.2 0 .8 1;.4 0 .6 1;0 0 1 1"/>
-    <animateTransform attributeName="transform" type="translate"
-      values="436 92;436 92;436 92;436 80;436 50;436 33;436 33"
-      keyTimes="0;.438;.446;.485;.554;.592;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;0 0 1 1;.4 0 .6 1;.2 0 .8 1;.4 0 .6 1;0 0 1 1"/>
-    <text fill="#2EA043" font-family="'Fira Code',monospace"
-      font-size="11" font-weight="900" filter="url(#g3)">{ }</text>
-  </g>
-
-  <!-- Particle 3: 0101 — t=7.2s–8.6s -->
-  <g opacity="0">
-    <animate attributeName="opacity"
-      values="0;0;0;1;.7;0;0"
-      keyTimes="0;.546;.554;.592;.662;.700;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;0 0 1 1;.4 0 .6 1;.2 0 .8 1;.4 0 .6 1;0 0 1 1"/>
-    <animateTransform attributeName="transform" type="translate"
-      values="456 90;456 90;456 90;456 77;456 48;456 30;456 30"
-      keyTimes="0;.546;.554;.592;.662;.700;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;0 0 1 1;.4 0 .6 1;.2 0 .8 1;.4 0 .6 1;0 0 1 1"/>
-    <text fill="#FFD600" font-family="'Fira Code',monospace" font-size="9" font-weight="900">0101</text>
-  </g>
-
-  <!-- Particle 4: => — t=8.6s–10.0s -->
-  <g opacity="0">
-    <animate attributeName="opacity"
-      values="0;0;0;1;.7;0;0"
-      keyTimes="0;.654;.662;.700;.769;.808;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;0 0 1 1;.4 0 .6 1;.2 0 .8 1;.4 0 .6 1;0 0 1 1"/>
-    <animateTransform attributeName="transform" type="translate"
-      values="443 88;443 88;443 88;443 75;443 45;443 27;443 27"
-      keyTimes="0;.654;.662;.700;.769;.808;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;0 0 1 1;.4 0 .6 1;.2 0 .8 1;.4 0 .6 1;0 0 1 1"/>
-    <text fill="#A371F7" font-family="'Fira Code',monospace"
-      font-size="9" font-weight="900" filter="url(#g3)">=&gt;</text>
-  </g>
-
-  <!-- ===================================================
-       THOUGHT BUBBLE 1 — "It worked locally... 🚀"
-       t=5.2s–8.4s → .400–.646
-       Cloud at x=220–395, y=12–40
-       Tail tip points to head at ~(411, 53)
+       4. HOLOGRAPHIC DESK + LAPTOP + COFFEE MUG
   =================================================== -->
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0;1;1;0;0"
-      keyTimes="0;.392;.415;.623;.646;1"
-      dur="13s" repeatCount="indefinite"
+      keyTimes="0;0.255;0.295;0.90;0.95;1"
+      dur="14s" repeatCount="indefinite"
       calcMode="spline"
-      keySplines="0 0 1 1;.35 0 .15 1;0 0 1 1;.35 0 .65 1;0 0 1 1"/>
-    <animateTransform attributeName="transform" type="translate"
-      values="0 7;0 7;0 0;0 0;0 7;0 7"
-      keyTimes="0;.392;.415;.623;.646;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;.35 0 .15 1;0 0 1 1;.35 0 .65 1;0 0 1 1"/>
-    <!-- Thought bubble tail (dot chain) -->
-    <circle cx="405" cy="50" r="2.5" fill="#161B22" stroke="#58A6FF" stroke-width="1.2"/>
-    <circle cx="398" cy="43" r="3.5" fill="#161B22" stroke="#58A6FF" stroke-width="1.2"/>
-    <circle cx="389" cy="35" r="4.5" fill="#161B22" stroke="#58A6FF" stroke-width="1.2"/>
-    <!-- Cloud bumps (top) -->
-    <circle cx="267" cy="12" r="8"  fill="#161B22" stroke="#58A6FF" stroke-width="1.3"/>
-    <circle cx="305" cy="11" r="10" fill="#161B22" stroke="#58A6FF" stroke-width="1.3"/>
-    <circle cx="344" cy="12" r="8"  fill="#161B22" stroke="#58A6FF" stroke-width="1.3"/>
-    <!-- Main bubble rect (covers bottom of circles) -->
-    <rect x="220" y="14" width="172" height="26" rx="10"
-      fill="#161B22" stroke="#58A6FF" stroke-width="1.3" filter="url(#g1)"/>
-    <!-- Text -->
-    <text x="306" y="31" fill="#FFFFFF" font-family="Inter,system-ui,sans-serif"
-      font-size="11" font-weight="700" text-anchor="middle">
-      "It worked locally... 🚀"
-    </text>
+      keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.4 0 0.6 1;0 0 1 1"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 9;0 9;0 -1.5;0 0;0 0;0 8;0 8"
+        keyTimes="0;0.255;0.285;0.30;0.90;0.95;1"
+        dur="14s" repeatCount="indefinite"/>
+
+      <!-- Holo field under desk -->
+      <rect x="414" y="98" width="96" height="40" fill="url(#holoDesk)"/>
+
+      <!-- Desk legs resting cleanly on floor y=138 -->
+      <line x1="418" y1="98" x2="414" y2="138" stroke="#30363D" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="506" y1="98" x2="510" y2="138" stroke="#30363D" stroke-width="2.6" stroke-linecap="round"/>
+      <line x1="416" y1="126" x2="508" y2="126" stroke="#30363D" stroke-width="1.3"/>
+
+      <!-- Desk tabletop -->
+      <rect x="410" y="94" width="104" height="4.5" rx="2" fill="#161B22" stroke="#58A6FF" stroke-width="1.2">
+        <animate attributeName="stroke"
+          values="#58A6FF;#58A6FF;#F85149;#F85149;#7EE787;#7EE787"
+          keyTimes="0;0.55;0.57;0.66;0.68;1"
+          dur="14s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- DYNAMIC SCREEN LIGHT BEAM (Blue -> Red on Bug -> Green on Pass!) -->
+      <!-- Blue beam -->
+      <polygon points="458,90 468,63 398,50 398,94" fill="url(#screenBeamBlue)">
+        <animate attributeName="opacity"
+          values="0.85;0.85;0;0;0;0"
+          keyTimes="0;0.55;0.57;0.66;0.68;1"
+          dur="14s" repeatCount="indefinite"/>
+      </polygon>
+      <!-- Red alert beam -->
+      <polygon points="458,90 468,63 398,50 398,94" fill="url(#screenBeamRed)" opacity="0">
+        <animate attributeName="opacity"
+          values="0;0;0.95;0.5;0.95;0;0"
+          keyTimes="0;0.55;0.57;0.61;0.65;0.67;1"
+          dur="14s" repeatCount="indefinite"/>
+      </polygon>
+      <!-- Green success beam -->
+      <polygon points="458,90 468,63 398,50 398,94" fill="url(#screenBeamGreen)" opacity="0">
+        <animate attributeName="opacity"
+          values="0;0;0.9;0.9;0;0"
+          keyTimes="0;0.66;0.68;0.90;0.94;1"
+          dur="14s" repeatCount="indefinite"/>
+      </polygon>
+
+      <!-- Laptop base / keyboard -->
+      <rect x="418" y="90.5" width="40" height="3.5" rx="1.5" fill="#C9D1D9"/>
+      <!-- Keystroke micro-sparks on keyboard -->
+      <circle cx="428" cy="89.5" r="1.4" fill="#79C0FF" filter="url(#glowSm)">
+        <animate attributeName="opacity" values="0;1;0;0.8;0" dur="0.34s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="436" cy="89.5" r="1.2" fill="#58A6FF" filter="url(#glowSm)">
+        <animate attributeName="opacity" values="0.8;0;1;0;0.8" dur="0.29s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Laptop screen lid (facing LEFT toward stickman) -->
+      <line x1="458" y1="92" x2="468" y2="63" stroke="#E6EDF3" stroke-width="3.2" stroke-linecap="round"/>
+      <!-- Glowing inner display strip -->
+      <line x1="456.5" y1="90" x2="465.8" y2="64.5" stroke="#58A6FF" stroke-width="2.1" stroke-linecap="round" filter="url(#glowSm)">
+        <animate attributeName="stroke"
+          values="#58A6FF;#58A6FF;#F85149;#F85149;#7EE787;#7EE787"
+          keyTimes="0;0.55;0.57;0.66;0.68;1"
+          dur="14s" repeatCount="indefinite"/>
+      </line>
+
+      <!-- COFFEE MUG + Rising Steam -->
+      <rect x="482" y="81" width="12" height="13" rx="2" fill="#161B22" stroke="#D18859" stroke-width="1.3"/>
+      <path d="M494 83.5 C499 83.5 499 91 494 91" stroke="#D18859" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      <!-- Rising steam wisp 1 -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -9" dur="2.2s" repeatCount="indefinite"/>
+        <path d="M485 80 Q483 75 486 71" stroke="#D18859" stroke-width="1.1" fill="none" stroke-linecap="round">
+          <animate attributeName="opacity" values="0;0.65;0" dur="2.2s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <!-- Rising steam wisp 2 -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -9" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+        <path d="M489 80 Q491 75 488 71" stroke="#D18859" stroke-width="1.1" fill="none" stroke-linecap="round">
+          <animate attributeName="opacity" values="0;0.6;0" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
   </g>
 
+
   <!-- ===================================================
-       THOUGHT BUBBLE 2 — "Bug Fixed! Deploying... 🕶️"
-       t=8.4s–11.5s → .646–.885
+       5. SITTING STICKMAN (Drops gently onto chair, reacts to Bug!)
   =================================================== -->
   <g opacity="0">
     <animate attributeName="opacity"
       values="0;0;1;1;0;0"
-      keyTimes="0;.638;.661;.862;.885;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;.35 0 .15 1;0 0 1 1;.35 0 .65 1;0 0 1 1"/>
-    <animateTransform attributeName="transform" type="translate"
-      values="0 7;0 7;0 0;0 0;0 7;0 7"
-      keyTimes="0;.638;.661;.862;.885;1"
-      dur="13s" repeatCount="indefinite"
-      calcMode="spline"
-      keySplines="0 0 1 1;.35 0 .15 1;0 0 1 1;.35 0 .65 1;0 0 1 1"/>
-    <!-- Tail -->
-    <circle cx="405" cy="50" r="2.5" fill="#161B22" stroke="#7EE787" stroke-width="1.2"/>
-    <circle cx="398" cy="43" r="3.5" fill="#161B22" stroke="#7EE787" stroke-width="1.2"/>
-    <circle cx="389" cy="35" r="4.5" fill="#161B22" stroke="#7EE787" stroke-width="1.2"/>
-    <!-- Cloud bumps -->
-    <circle cx="269" cy="12" r="8"  fill="#161B22" stroke="#7EE787" stroke-width="1.3"/>
-    <circle cx="310" cy="11" r="10" fill="#161B22" stroke="#7EE787" stroke-width="1.3"/>
-    <circle cx="350" cy="12" r="8"  fill="#161B22" stroke="#7EE787" stroke-width="1.3"/>
-    <!-- Main bubble -->
-    <rect x="222" y="14" width="178" height="26" rx="10"
-      fill="#161B22" stroke="#7EE787" stroke-width="1.3" filter="url(#g1)"/>
-    <!-- Text -->
-    <text x="311" y="31" fill="#7EE787" font-family="Inter,system-ui,sans-serif"
-      font-size="11" font-weight="800" text-anchor="middle">
-      "Bug Fixed! Deploying... 🕶️"
-    </text>
+      keyTimes="0;0.27;0.29;0.90;0.95;1"
+      dur="14s" repeatCount="indefinite"/>
+
+    <!-- Smooth sit-down settle bounce -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 -7;0 -7;0 2.5;0 0;0 0"
+        keyTimes="0;0.27;0.30;0.32;1"
+        dur="14s" repeatCount="indefinite"/>
+
+      <!-- FAR LEG -->
+      <path d="M385 102 L408 102 L409 136 L416 136"
+        stroke="#1F6FEB" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+      <!-- NEAR LEG -->
+      <path d="M383 102 L405 102 L405 136.5 L413 136.5"
+        stroke="#58A6FF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <circle cx="405" cy="102" r="1.8" fill="#0D1117" stroke="#79C0FF" stroke-width="1"/>
+
+      <!-- UPPER BODY GROUP (Leans forward on bug, relaxes on pass!) -->
+      <g transform="translate(384, 102)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate"
+            values="0;0;0;-4;7;7;-3;0;0"
+            keyTimes="0;0.54;0.55;0.57;0.60;0.65;0.68;0.74;1"
+            dur="14s" repeatCount="indefinite"
+            calcMode="spline"
+            keySplines="0 0 1 1;0 0 1 1;0.3 0 0.2 1;0.3 0 0.2 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1"/>
+
+          <!-- Torso (local: hip 0,0 -> shoulder 7,-26) -->
+          <line x1="0" y1="0" x2="7" y2="-26" stroke="#E6EDF3" stroke-width="2.8" stroke-linecap="round"/>
+
+          <!-- FAR TYPING ARM -->
+          <g transform="translate(7, -25)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate"
+                values="-40;-45;-39;-44;-40" dur="0.22s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="17" stroke="#6E7681" stroke-width="2.3" stroke-linecap="round"/>
+              <g transform="translate(0, 17)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate"
+                    values="-52;-40;-56;-42;-52" dur="0.22s" repeatCount="indefinite"/>
+                  <line x1="0" y1="0" x2="0" y2="21" stroke="#8B949E" stroke-width="2.1" stroke-linecap="round"/>
+                </g>
+              </g>
+            </g>
+          </g>
+
+          <!-- HEAD (nods while typing, blinks, visor changes color!) -->
+          <g transform="translate(10, -38)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate"
+                values="3;7;2;6;3" dur="2.1s" repeatCount="indefinite"
+                calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1;0.4 0 0.6 1"/>
+              <circle cx="0" cy="0" r="9.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2.3" filter="url(#glowSm)">
+                <animate attributeName="stroke"
+                  values="#58A6FF;#58A6FF;#F85149;#F85149;#7EE787;#58A6FF"
+                  keyTimes="0;0.55;0.57;0.66;0.68;0.82"
+                  dur="14s" repeatCount="indefinite"/>
+              </circle>
+              <!-- Visor with blink + state color -->
+              <rect x="2.5" y="-2.2" width="5.8" height="2.6" rx="1.3" fill="#58A6FF">
+                <animate attributeName="fill"
+                  values="#58A6FF;#58A6FF;#F85149;#F85149;#7EE787;#7EE787"
+                  keyTimes="0;0.55;0.57;0.66;0.68;1"
+                  dur="14s" repeatCount="indefinite"/>
+                <animate attributeName="height"
+                  values="2.6;2.6;0.4;2.6;2.6"
+                  keyTimes="0;0.88;0.92;0.96;1"
+                  dur="3.4s" repeatCount="indefinite"/>
+              </rect>
+              <circle cx="6.4" cy="-0.9" r="0.8" fill="#FFFFFF"/>
+            </g>
+
+            <!-- Comic "!" shock spark beside head on Bug! -->
+            <text x="-13" y="-7" fill="#FF7B72" font-family="'Fira Code', monospace"
+              font-size="11" font-weight="900" filter="url(#glowSm)" opacity="0">!
+              <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.55;0.57;0.62;0.64;1" dur="14s" repeatCount="indefinite"/>
+            </text>
+          </g>
+
+          <!-- NEAR TYPING ARM -->
+          <g transform="translate(7, -25)">
+            <g>
+              <animateTransform attributeName="transform" type="rotate"
+                values="-45;-39;-44;-40;-45" dur="0.20s" repeatCount="indefinite"/>
+              <line x1="0" y1="0" x2="0" y2="17" stroke="#E6EDF3" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="0" cy="17" r="1.6" fill="#0D1117" stroke="#C9D1D9" stroke-width="1"/>
+              <g transform="translate(0, 17)">
+                <g>
+                  <animateTransform attributeName="transform" type="rotate"
+                    values="-40;-54;-38;-52;-40" dur="0.20s" repeatCount="indefinite"/>
+                  <line x1="0" y1="0" x2="0" y2="21" stroke="#E6EDF3" stroke-width="2.3" stroke-linecap="round"/>
+                  <circle cx="0" cy="21" r="2.2" fill="#58A6FF" fill-opacity="0.85" filter="url(#glowSm)">
+                    <animate attributeName="fill"
+                      values="#58A6FF;#58A6FF;#F85149;#F85149;#7EE787;#7EE787"
+                      keyTimes="0;0.55;0.57;0.66;0.68;1"
+                      dur="14s" repeatCount="indefinite"/>
+                  </circle>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g><!-- /upper body -->
+
+      <!-- Chair armrest in foreground -->
+      <path d="M380 96 L402 96" stroke="#30363D" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="396" y1="96" x2="396" y2="104" stroke="#30363D" stroke-width="2"/>
+    </g>
   </g>
 
+
+  <!-- ===================================================
+       6. FLOATING CODE PARTICLES + BUG ALERT + CELEBRATION
+  =================================================== -->
+  <!-- </> -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0.7;0;0" keyTimes="0;0.31;0.35;0.43;0.47;1" dur="14s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="450 72;450 72;442 50;436 28;436 28" keyTimes="0;0.31;0.39;0.47;1" dur="14s" repeatCount="indefinite"/>
+    <text fill="#58A6FF" font-family="'Fira Code', monospace" font-size="10" font-weight="800" filter="url(#glowSm)">&lt;/&gt;</text>
+  </g>
+
+  <!-- { } -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0.7;0;0" keyTimes="0;0.42;0.46;0.53;0.56;1" dur="14s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="460 70;460 70;468 48;474 26;474 26" keyTimes="0;0.42;0.49;0.56;1" dur="14s" repeatCount="indefinite"/>
+    <text fill="#7EE787" font-family="'Fira Code', monospace" font-size="11" font-weight="800" filter="url(#glowSm)">{ }</text>
+  </g>
+
+  <!-- BUG ALERT! (t=0.55 - 0.66) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.55;0.57;0.65;0.67;1" dur="14s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="442 56;442 56;442 40;442 36;442 36" keyTimes="0;0.55;0.58;0.67;1" dur="14s" repeatCount="indefinite"/>
+    <rect x="-4" y="-12" width="128" height="18" rx="6" fill="#2A1215" stroke="#F85149" stroke-width="1.2" filter="url(#glowSm)"/>
+    <text x="60" y="0" fill="#FF7B72" font-family="'Fira Code', monospace" font-size="8.5" font-weight="700" text-anchor="middle">⚠ NullPointer!</text>
+  </g>
+
+  <!-- git push ✓ + Green Spark (t=0.68 - 0.86) -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0.85;0;0" keyTimes="0;0.68;0.71;0.82;0.86;1" dur="14s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="448 70;448 70;454 44;458 24;458 24" keyTimes="0;0.68;0.77;0.86;1" dur="14s" repeatCount="indefinite"/>
+    <text fill="#7EE787" font-family="'Fira Code', monospace" font-size="9.5" font-weight="800" filter="url(#glowSm)">git push ✓</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.67;0.70;0.76;1" dur="14s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="486 64;486 64;498 42;498 42" keyTimes="0;0.67;0.76;1" dur="14s" repeatCount="indefinite"/>
+    <text fill="#FFD600" font-family="'Fira Code', monospace" font-size="10" font-weight="900" filter="url(#glowSm)">✦</text>
+  </g>
+
+
+  <!-- ===================================================
+       7. THOUGHT BUBBLES
+  =================================================== -->
+  <!-- Bubble 1: "Works on my machine... 🤷‍♂️" -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      values="0;0;1;1;0;0"
+      keyTimes="0;0.32;0.35;0.53;0.55;1"
+      dur="14s" repeatCount="indefinite"
+      calcMode="spline"
+      keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.3 0 0.7 1;0 0 1 1"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 6;0 6;0 0;0 0;0 6;0 6"
+      keyTimes="0;0.32;0.35;0.53;0.55;1"
+      dur="14s" repeatCount="indefinite"/>
+    <circle cx="384" cy="49" r="2.2" fill="#161B22" stroke="#58A6FF" stroke-width="1.2"/>
+    <circle cx="376" cy="42" r="3.2" fill="#161B22" stroke="#58A6FF" stroke-width="1.2"/>
+    <rect x="194" y="14" width="178" height="27" rx="11" fill="#161B22" stroke="#58A6FF" stroke-width="1.3" filter="url(#glowSm)"/>
+    <text x="283" y="31.5" fill="#E6EDF3" font-family="Inter, system-ui, sans-serif"
+      font-size="10.5" font-weight="700" text-anchor="middle">"Works on my machine... 🤷‍♂️"</text>
+  </g>
+
+  <!-- Bubble 2: "Fixed! Deploying... 🚀" -->
+  <g opacity="0">
+    <animate attributeName="opacity"
+      values="0;0;1;1;0;0"
+      keyTimes="0;0.67;0.70;0.87;0.90;1"
+      dur="14s" repeatCount="indefinite"
+      calcMode="spline"
+      keySplines="0 0 1 1;0.3 0 0.2 1;0 0 1 1;0.3 0 0.7 1;0 0 1 1"/>
+    <animateTransform attributeName="transform" type="translate"
+      values="0 6;0 6;0 0;0 0;0 6;0 6"
+      keyTimes="0;0.67;0.70;0.87;0.90;1"
+      dur="14s" repeatCount="indefinite"/>
+    <circle cx="384" cy="49" r="2.2" fill="#161B22" stroke="#7EE787" stroke-width="1.2"/>
+    <circle cx="376" cy="42" r="3.2" fill="#161B22" stroke="#7EE787" stroke-width="1.2"/>
+    <rect x="196" y="14" width="176" height="27" rx="11" fill="#161B22" stroke="#7EE787" stroke-width="1.3" filter="url(#glowSm)"/>
+    <text x="284" y="31.5" fill="#7EE787" font-family="Inter, system-ui, sans-serif"
+      font-size="10.5" font-weight="800" text-anchor="middle">"Fixed! Deploying... 🚀"</text>
+  </g>
 </svg>

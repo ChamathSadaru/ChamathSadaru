@@ -1,0 +1,142 @@
+<svg viewBox="0 0 160 260" xmlns="http://www.w3.org/2000/svg" style="font-family: monospace;">
+  <defs>
+    <style>
+      .shine-sweep {
+        animation: sub-shine 5.0s cubic-bezier(0.25, 0.8, 0.25, 1) infinite;
+      }
+      @keyframes sub-shine {
+        0%, 55% { transform: translateX(-180px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(200px); opacity: 0; }
+      }
+    </style>
+
+    <pattern id="sub-mesh" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#464857" />
+      <circle cx="2" cy="2" r="0.55" fill="#14151c" />
+    </pattern>
+
+    <filter id="sub-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <linearGradient id="sub-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48" />
+      <stop offset="25%" stop-color="#6e7387" />
+      <stop offset="72%" stop-color="#353846" />
+      <stop offset="100%" stop-color="#1e2028" />
+    </linearGradient>
+
+    <linearGradient id="sub-cabinet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c2f3b" />
+      <stop offset="14%" stop-color="#101117" />
+      <stop offset="50%" stop-color="#050508" />
+      <stop offset="86%" stop-color="#0d0e13" />
+      <stop offset="100%" stop-color="#222530" />
+    </linearGradient>
+
+    <linearGradient id="sub-bezel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7b8194" />
+      <stop offset="45%" stop-color="#2a2d36" />
+      <stop offset="100%" stop-color="#121318" />
+    </linearGradient>
+
+    <radialGradient id="sub-mesh-shade" cx="42%" cy="40%" r="58%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.06)" />
+      <stop offset="75%" stop-color="rgba(0,0,0,0.45)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0.88)" />
+    </radialGradient>
+
+    <radialGradient id="sub-inner-cone" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#2b2e3b" />
+      <stop offset="55%" stop-color="#0f1016" />
+      <stop offset="100%" stop-color="#030305" />
+    </radialGradient>
+
+    <radialGradient id="sub-funnel" cx="48%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#010102" />
+      <stop offset="38%" stop-color="#07070a" />
+      <stop offset="62%" stop-color="#171822" />
+      <stop offset="78%" stop-color="#303342" />
+      <stop offset="90%" stop-color="#4e5266" />
+      <stop offset="96%" stop-color="#171820" />
+      <stop offset="100%" stop-color="#07070a" />
+    </radialGradient>
+
+    <linearGradient id="sub-cab-hi" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="5%" stop-color="#ffffff" stop-opacity="0.03" />
+      <stop offset="95%" stop-color="#ffffff" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.16" />
+    </linearGradient>
+
+    <linearGradient id="sub-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="38%" stop-color="#ffffff" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="sub-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.25" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="sub-body-clip">
+      <rect x="20" y="10" width="120" height="240" rx="8" />
+    </clipPath>
+  </defs>
+
+  <!-- Main Piano-Black Cabinet -->
+  <rect x="20" y="10" width="120" height="240" rx="8"
+    fill="url(#sub-cabinet)" stroke="url(#sub-rim)" stroke-width="2" />
+  <rect x="21.5" y="11.5" width="117" height="237" rx="7" fill="none"
+    stroke="url(#sub-cab-hi)" stroke-width="1.4" />
+  <line x1="26" y1="12" x2="134" y2="12" stroke="#ffffff" stroke-opacity="0.42" stroke-width="1.1" stroke-linecap="round" />
+
+  <!-- Upper Woofer Assembly -->
+  <g id="cone-subwoofer" style="transform-origin: 80px 72px;">
+    <circle cx="80" cy="72" r="52.5" fill="url(#sub-bezel)" stroke="rgba(255,255,255,0.22)" stroke-width="1.4" />
+    <circle cx="80" cy="72" r="50.5" fill="#060609" />
+    <!-- Subtle Inner Driver Silhouette Beneath Mesh -->
+    <circle cx="80" cy="72" r="38" fill="url(#sub-inner-cone)" opacity="0.65" />
+    <circle cx="80" cy="72" r="16" fill="#151720" stroke="rgba(245,158,11,0.28)" stroke-width="1" />
+    <ellipse cx="73" cy="65" rx="6" ry="3.2" transform="rotate(-32 73 65)" fill="#ffffff" opacity="0.22" />
+    <!-- Fine Acoustic Mesh Overlay -->
+    <circle cx="80" cy="72" r="50" fill="url(#sub-mesh)" />
+    <circle cx="80" cy="72" r="50" fill="url(#sub-mesh-shade)" />
+    <!-- Top-Left Rim Specular Arc -->
+    <path d="M 43,36 A 51,51 0 0 1 116,35" fill="none" stroke="rgba(255,255,255,0.38)" stroke-width="1.2" stroke-linecap="round" />
+    <!-- Bass Reactive Neon Ring -->
+    <circle id="subwoofer-neon-ring" cx="80" cy="72" r="51" fill="none"
+      stroke="#f59e0b" stroke-width="1.6" filter="url(#sub-audio-glow)" opacity="0.45" />
+  </g>
+
+  <!-- Lower Flared Bass Reflex Port -->
+  <circle cx="80" cy="192" r="42" fill="url(#sub-funnel)" stroke="url(#sub-rim)" stroke-width="1.8" />
+  <path d="M 48,165 A 41,41 0 0 1 112,165" fill="none" stroke="rgba(255,255,255,0.32)" stroke-width="1.3" stroke-linecap="round" />
+  <circle cx="80" cy="192" r="20" fill="#020204" stroke="rgba(255,255,255,0.20)" stroke-width="1" />
+  <ellipse cx="72" cy="184" rx="5" ry="2.2" transform="rotate(-30 72 184)" fill="#ffffff" opacity="0.16" />
+
+  <!-- Bass Reactive Air Compression Ripples -->
+  <g id="subwoofer-air-ripples">
+    <path id="air-ripple-1" d="M 62,204 Q 80,215 98,204" fill="none"
+      stroke="#f59e0b" stroke-width="1.6" stroke-linecap="round" opacity="0.4" />
+    <path id="air-ripple-2" d="M 52,212 Q 80,227 108,212" fill="none"
+      stroke="#f59e0b" stroke-width="2" stroke-linecap="round" opacity="0.25" />
+  </g>
+
+  <!-- Clipped Static Softbox Gloss & Animated Shine Sweep -->
+  <g clip-path="url(#sub-body-clip)" pointer-events="none">
+    <polygon points="20,10 92,10 54,250 20,250" fill="url(#sub-gloss-static)" />
+    <g class="shine-sweep">
+      <polygon points="10,0 56,0 -4,260 -50,260" fill="url(#sub-sweep-grad)" />
+    </g>
+  </g>
+</svg>

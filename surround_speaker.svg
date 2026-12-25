@@ -1,0 +1,153 @@
+<svg viewBox="0 0 100 130" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .shine-sweep {
+        animation: sur-shine 4.6s cubic-bezier(0.25, 0.8, 0.25, 1) infinite;
+      }
+      @keyframes sur-shine {
+        0%, 55% { transform: translateX(-140px); opacity: 0; }
+        65% { opacity: 0.95; }
+        90% { opacity: 0.85; }
+        100% { transform: translateX(160px); opacity: 0; }
+      }
+    </style>
+
+    <pattern id="sur-mesh" width="3.5" height="3.5" patternUnits="userSpaceOnUse">
+      <circle cx="1.75" cy="1.75" r="0.95" fill="#464857" />
+      <circle cx="1.75" cy="1.75" r="0.45" fill="#13141a" />
+    </pattern>
+
+    <filter id="sur-audio-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <linearGradient id="sur-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.48" />
+      <stop offset="28%" stop-color="#6b7082" />
+      <stop offset="72%" stop-color="#353845" />
+      <stop offset="100%" stop-color="#22242e" />
+    </linearGradient>
+
+    <linearGradient id="sur-lacquer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2d3a" />
+      <stop offset="22%" stop-color="#111218" />
+      <stop offset="65%" stop-color="#060609" />
+      <stop offset="100%" stop-color="#1b1d26" />
+    </linearGradient>
+
+    <linearGradient id="sur-top-cap" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#3c4052" />
+      <stop offset="45%" stop-color="#1d1f28" />
+      <stop offset="100%" stop-color="#0e0f14" />
+    </linearGradient>
+
+    <linearGradient id="sur-side-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b2e3b" />
+      <stop offset="100%" stop-color="#0c0d12" />
+    </linearGradient>
+
+    <linearGradient id="sur-side-r" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#232530" />
+      <stop offset="100%" stop-color="#090a0e" />
+    </linearGradient>
+
+    <radialGradient id="sur-mesh-depth" cx="42%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.05)" />
+      <stop offset="65%" stop-color="rgba(0,0,0,0.38)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0.85)" />
+    </radialGradient>
+
+    <radialGradient id="sur-cushion" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#242733" />
+      <stop offset="65%" stop-color="#101117" />
+      <stop offset="100%" stop-color="#050507" />
+    </radialGradient>
+
+    <radialGradient id="sur-dome" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#2e3140" />
+      <stop offset="55%" stop-color="#111218" />
+      <stop offset="100%" stop-color="#050507" />
+    </radialGradient>
+
+    <linearGradient id="sur-amber-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="45%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+
+    <linearGradient id="sur-gloss-static" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24" />
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="sur-sweep-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="sur-body-clip">
+      <path d="M 32,18 L 68,18 L 88,34 L 88,112 L 80,118 L 20,118 L 12,112 L 12,34 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Base Plinth -->
+  <path d="M 12,109 L 20,115 L 80,115 L 88,109 L 88,112 L 80,118 L 20,118 L 12,112 Z"
+    fill="#07070a" stroke="url(#sur-rim)" stroke-width="1.8" stroke-linejoin="round" />
+
+  <!-- Side Bevels -->
+  <path d="M 20,40 L 12,34 L 12,109 L 20,115 Z"
+    fill="url(#sur-side-l)" stroke="url(#sur-rim)" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M 80,40 L 88,34 L 88,109 L 80,115 Z"
+    fill="url(#sur-side-r)" stroke="url(#sur-rim)" stroke-width="1.8" stroke-linejoin="round" />
+
+  <!-- Main Front Cabinet -->
+  <rect x="20" y="40" width="60" height="75" rx="2.5"
+    fill="url(#sur-lacquer)" stroke="url(#sur-rim)" stroke-width="1.8" stroke-linejoin="round" />
+
+  <!-- Front Acoustic Mesh -->
+  <rect x="22" y="42" width="56" height="71" rx="2"
+    fill="url(#sur-mesh)" stroke="rgba(255,255,255,0.14)" stroke-width="1.1" />
+  <rect x="22" y="42" width="56" height="71" rx="2"
+    fill="url(#sur-mesh-depth)" />
+
+  <!-- Driver Outer Cushion Ring -->
+  <circle cx="50" cy="65" r="20.5" fill="url(#sur-cushion)" stroke="rgba(255,255,255,0.22)" stroke-width="1" />
+  <circle cx="50" cy="65" r="16.5" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="0.9" />
+
+  <!-- Animated Cone Group -->
+  <g id="cone-surroundL" style="transform-origin: 50px 65px;">
+    <circle cx="50" cy="65" r="12" fill="none" stroke="url(#sur-amber-ring)" stroke-width="2.2"
+      filter="url(#sur-audio-glow)" />
+    <circle cx="50" cy="65" r="9.2" fill="url(#sur-dome)" stroke="rgba(255,255,255,0.15)" stroke-width="0.7" />
+    <!-- Cute Jewel Catchlight -->
+    <ellipse cx="46.6" cy="61.5" rx="3.4" ry="1.8" transform="rotate(-30 46.6 61.5)" fill="#ffffff" opacity="0.72" />
+    <circle cx="53" cy="68.5" r="1" fill="#ffffff" opacity="0.32" />
+  </g>
+
+  <!-- Glossy Flared Bass Reflex Port -->
+  <rect x="30" y="93" width="40" height="12" rx="5" fill="#050508"
+    stroke="rgba(255,255,255,0.24)" stroke-width="1" />
+  <rect x="32.5" y="95.2" width="35" height="7.6" rx="3.5" fill="#000000" />
+  <path d="M 34,95.4 L 66,95.4" stroke="rgba(255,255,255,0.28)" stroke-width="0.7" stroke-linecap="round" />
+
+  <!-- Sculpted Trapezoid Top Cap -->
+  <path d="M 20,40 L 80,40 L 88,34 L 68,18 L 32,18 L 12,34 Z"
+    fill="url(#sur-top-cap)" stroke="url(#sur-rim)" stroke-width="1.8" stroke-linejoin="round" />
+  <line x1="20" y1="40" x2="80" y2="40" stroke="rgba(255,255,255,0.42)" stroke-width="1" stroke-linecap="round" />
+  <line x1="33" y1="19" x2="67" y2="19" stroke="rgba(255,255,255,0.22)" stroke-width="0.8" stroke-linecap="round" />
+
+  <!-- Static Studio Softbox Gloss & Animated Shine Sweep -->
+  <g clip-path="url(#sur-body-clip)" pointer-events="none">
+    <polygon points="10,20 44,18 28,118 10,118" fill="url(#sur-gloss-static)" />
+    <g class="shine-sweep">
+      <polygon points="10,10 34,10 10,124 -14,124" fill="url(#sur-sweep-grad)" />
+    </g>
+  </g>
+</svg>
